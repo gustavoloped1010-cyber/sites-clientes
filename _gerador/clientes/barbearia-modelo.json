@@ -1,0 +1,30 @@
+{
+  "slug": "barbearia-modelo",
+  "nome": "Barbearia Modelo",
+  "categoria": "Barbearia",
+  "tema": "barbearia",
+  "produto": "agenda",
+  "modo": "demo",
+  "cidade": "Curitiba",
+  "bairro": "Centro",
+  "endereco": "Rua Exemplo, 123 – Centro, Curitiba – PR",
+  "maps_url": "",
+  "whatsapp": "5541996942912",
+  "instagram": "",
+  "nota": 4.9,
+  "avaliacoes": 187,
+  "slogan": "Corte, barba e acabamento no capricho. Agende em 30 segundos, sem precisar ligar.",
+  "sobre": "Ambiente confortável, profissionais experientes e horário marcado de verdade: você chega e é atendido.",
+  "horarios": { "seg": ["09:00","19:00"], "ter": ["09:00","19:00"], "qua": ["09:00","19:00"], "qui": ["09:00","20:00"], "sex": ["09:00","20:00"], "sab": ["08:00","17:00"], "dom": null },
+  "intervalo_min": 30,
+  "servicos": [
+    { "nome": "Corte", "preco": 40, "duracao": 30 },
+    { "nome": "Barba", "preco": 30, "duracao": 30 },
+    { "nome": "Corte + Barba", "preco": 65, "duracao": 60, "descricao": "O combo mais pedido." },
+    { "nome": "Pezinho / acabamento", "preco": 15, "duracao": 15 },
+    { "nome": "Sobrancelha", "preco": 15, "duracao": 15 },
+    { "nome": "Platinado", "preco": 120, "duracao": 90 }
+  ],
+  "fotos": [],
+  "painel": { "usuario": "barbeariamodelo", "senha_demo": "demo2026" }
+}

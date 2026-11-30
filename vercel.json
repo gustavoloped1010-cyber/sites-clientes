@@ -1,0 +1,1 @@
+{ "cleanUrls": true, "headers": [ { "source": "/_gerador/(.*)", "headers": [ { "key": "X-Robots-Tag", "value": "noindex" } ] } ] }

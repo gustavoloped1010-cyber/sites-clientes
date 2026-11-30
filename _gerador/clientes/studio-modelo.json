@@ -1,0 +1,29 @@
+{
+  "slug": "studio-modelo",
+  "nome": "Studio Bella Modelo",
+  "categoria": "Nail designer & lash",
+  "tema": "beleza",
+  "produto": "vitrine",
+  "modo": "demo",
+  "cidade": "Curitiba",
+  "bairro": "Água Verde",
+  "endereco": "Rua Exemplo, 456 – Água Verde, Curitiba – PR",
+  "maps_url": "",
+  "whatsapp": "5541996942912",
+  "instagram": "",
+  "nota": 5.0,
+  "avaliacoes": 96,
+  "slogan": "Unhas e cílios impecáveis, com cuidado em cada detalhe.",
+  "sobre": "Atendimento com hora marcada, materiais esterilizados e um espaço pensado para você relaxar.",
+  "horarios": { "seg": null, "ter": ["09:00","19:00"], "qua": ["09:00","19:00"], "qui": ["09:00","19:00"], "sex": ["09:00","19:00"], "sab": ["09:00","16:00"], "dom": null },
+  "intervalo_min": 30,
+  "servicos": [
+    { "nome": "Alongamento em gel", "preco": 150, "duracao": 120 },
+    { "nome": "Manutenção do gel", "preco": 100, "duracao": 90 },
+    { "nome": "Esmaltação em gel", "preco": 60, "duracao": 60 },
+    { "nome": "Manicure + pedicure", "preco": 55, "duracao": 60 },
+    { "nome": "Extensão de cílios fio a fio", "preco": 140, "duracao": 120 },
+    { "nome": "Lash lifting", "preco": 110, "duracao": 60 }
+  ],
+  "fotos": []
+}
