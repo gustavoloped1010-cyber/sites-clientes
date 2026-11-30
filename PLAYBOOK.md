@@ -30,7 +30,8 @@ O dono é **Gustavo**, da **RK Marketing Growth**. Você vende sites pelo WhatsA
 ## 4. Quem prospectar
 - Barbearias; esmalterias, nail designers, lash designers, manicures e estúdios de sobrancelha.
 - Filtro no Google Maps: **nota ≥ 4,5**, **≥ 30 avaliações**, **sem site próprio** (só Instagram/Facebook/nada), **com celular (WhatsApp)**.
-- Ordem das cidades: Curitiba → São José dos Pinhais → Colombo → Pinhais → Araucária → Londrina → Maringá → Ponta Grossa → Cascavel → Joinville. Esgotou uma, passe para a próxima.
+- **Nunca prospectar em capitais** (Curitiba, Florianópolis, São Paulo etc.): são as praças mais disputadas para venda de sites. Foco em cidades grandes do interior/região metropolitana.
+- Ordem das cidades: Londrina → Maringá → Joinville → Ponta Grossa → Cascavel → São José dos Pinhais → Colombo → Blumenau → Foz do Iguaçu → Itajaí → Chapecó. Esgotou uma, passe para a próxima.
 - Antes de qualquer contato, confira em `crm/leads.csv` e `crm/optout.txt` se o telefone já existe. **Nunca contate duas vezes alguém que não respondeu ou que recusou.**
 
 ## 5. Montagem do site de cada lead (antes de mandar a 1ª mensagem)
