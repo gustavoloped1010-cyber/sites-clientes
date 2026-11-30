@@ -168,6 +168,7 @@ if(!isDemo&&isAgenda&&window.supabase&&CFG.supabase&&CFG.supabase.url){sb=window
 
 document.querySelectorAll('[data-f]').forEach(el=>el.textContent=CFG[el.dataset.f]||'');
 $('#demoBar').hidden=!isDemo;
+if(isDemo&&CFG.precos_ilustrativos){$('#demoBar').append(' Preços ilustrativos.')}
 $('#eyebrow').textContent=(CFG.categoria||'')+' · '+(CFG.bairro?CFG.bairro+', ':'')+(CFG.cidade||'');
 $('#slogan').textContent=CFG.slogan||'';
 $('#sobre').textContent=CFG.sobre||'';
