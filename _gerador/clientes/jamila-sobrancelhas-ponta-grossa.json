@@ -1,0 +1,82 @@
+{
+ "slug": "jamila-sobrancelhas-ponta-grossa",
+ "nome": "Jamila Sobrancelhas",
+ "categoria": "Design de sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Centro",
+ "endereco": "R. Quinze de Novembro, 308 – Centro, Ponta Grossa – PR, 84010-020",
+ "maps_url": "https://www.google.com/maps/place/JAMILA+SOBRANCELHAS+PONTA+GROSSA/data=!4m7!3m6!1s0x94e81bd0306c87a9:0xfa69d8a7494e83dc",
+ "whatsapp": "5542998045505",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 125,
+ "slogan": "Nota 5 com 125 avaliações no Google. Agora suas clientes agendam o design de sobrancelha online.",
+ "sobre": "Estúdio de sobrancelhas no Centro de Ponta Grossa, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "17:00"
+  ],
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 60,
+   "duracao": 45,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Micropigmentação fio a fio",
+   "preco": 450,
+   "duracao": 120
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 110,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeD1z5pcQ_mRdK4OOeyR2sWkqjHv0gJjJsaBUErfSYCRf2-dDyq3MqjZr8_IGDzcyGh_aJAXVwiDsU0LtQiWxUPkU_q_hhLfJZa6jXXbvpDWhqtf3hGtstH5Dum8_Yikt4qicEOoQ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "jamilasobrancelhas",
+  "senha_demo": "demo3804"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "barbearia-oliveira-ponta-grossa",
+ "nome": "Barbearia Oliveira",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Ronda",
+ "endereco": "Av. Visconde de Taunay, 1625 – Ronda, Ponta Grossa – PR, 84051-902",
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Oliveira+PG/data=!4m7!3m6!1s0x94e81b56f2bdf35b:0x7132ade504ffae98",
+ "whatsapp": "5542999493297",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 96,
+ "slogan": "Corte e barba no capricho, nota 4,9 no Google. Agende em 30 segundos, sem precisar ligar.",
+ "sobre": "Barbearia de bairro com atendimento caprichado e horário marcado de verdade.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "20:00"
+  ],
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 30,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 65,
+   "duracao": 60,
+   "descricao": "O combo mais pedido."
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLe0Wcw3OF2_d7hXR0AyHPl7W8nej8VQniTugbSyBBxHUz6GupNZAspMoeLybRQbq3JRtCd7KxEg-K8lbD6q9rbwLegeNPPPk5VSU0zOjW4IDZ2YRCzPIdlWr4G_P7f7-WSfPAUzTw=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "barbeariaoliveira",
+  "senha_demo": "demo8820"
+ }
+}

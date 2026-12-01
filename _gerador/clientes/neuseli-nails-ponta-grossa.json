@@ -1,0 +1,82 @@
+{
+ "slug": "neuseli-nails-ponta-grossa",
+ "nome": "Neuseli Barbosa Nails",
+ "categoria": "Manicure & alongamento em fibra",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Centro",
+ "endereco": "R. Gen. Carneiro, 548 – Centro, Ponta Grossa – PR",
+ "maps_url": "https://www.google.com/maps/place/Neuseli+Barbosa/data=!4m7!3m6!1s0x94e81b0edd7e7669:0xb5e96325c30b8568",
+ "whatsapp": "5542984043087",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 53,
+ "slogan": "Alongamento em fibra e manicure no Centro, nota 5 no Google. Agende seu horário online.",
+ "sobre": "Atendimento individual e com hora marcada, de segunda a sábado.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Alongamento em fibra de vidro",
+   "preco": 160,
+   "duracao": 120,
+   "descricao": "Especialidade da casa."
+  },
+  {
+   "nome": "Manutenção da fibra",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcEeDPUtB_0ETmkmGcXszz-B1mrvdS6fSt-jX0NPA0a_uJASlJjsuBbnxwtXZDVKcf7CcAVI9_xC-pYCjvyOxIhMteigVKkx2LBC_x-hWa8Ek9AHvsp-WFfS6euoUFZTY_Qt30X=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "neuselinails",
+  "senha_demo": "demo5376"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "pina-concept-beauty-ponta-grossa",
+ "nome": "Pina Concept Beauty",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Jardim Carvalho",
+ "endereco": "R. Raul Pompéia, 31 – Jardim Carvalho, Ponta Grossa – PR, 84016-100",
+ "maps_url": "https://www.google.com/maps/place/Pina+Concept+Beauty/data=!4m7!3m6!1s0x94e81b0573b133c5:0xc96aca95aacdbac",
+ "whatsapp": "5542998144294",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 145,
+ "slogan": "Nota 5 com 145 avaliações no Google. Escolha o serviço e agende seu horário online.",
+ "sobre": "Studio de beleza no Jardim Carvalho, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "10:00",
+   "18:00"
+  ],
+  "qua": [
+   "10:00",
+   "18:00"
+  ],
+  "qui": [
+   "10:00",
+   "18:00"
+  ],
+  "sex": [
+   "10:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  },
+  {
+   "nome": "Extensão de cílios",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 110,
+   "duracao": 60
+  },
+  {
+   "nome": "Manicure + pedicure",
+   "preco": 55,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcsjM9UtEfFzVZYqOu4Jy9BO1NQIXbJVEmkbmJ-t__JEhsEeiqZ6WwppcBOGCYaAH-MFvi3nE5pAjbybRQivV1uloNnTlp5dAe0LQwGVofcRfuiUWhQYacHzfBbR-Y_VtDUe7mfhg=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "pinaconcept",
+  "senha_demo": "demo7149"
+ }
+}

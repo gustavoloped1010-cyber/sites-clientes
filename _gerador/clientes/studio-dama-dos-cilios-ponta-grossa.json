@@ -1,0 +1,82 @@
+{
+ "slug": "studio-dama-dos-cilios-ponta-grossa",
+ "nome": "Studio Dama dos Cílios",
+ "categoria": "Studio de cílios",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Boa Vista",
+ "endereco": "R. Antônio Saad, 2832 – Boa Vista, Ponta Grossa – PR, 84073-170",
+ "maps_url": "https://www.google.com/maps/place/Studio+Dama+dos+C%C3%ADlios/data=!4m7!3m6!1s0x94e819eb1f1ee84d:0xb8aaec22a0c7b21d",
+ "whatsapp": "5542988325191",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 43,
+ "slogan": "Extensão de cílios em Ponta Grossa, nota 5 no Google. Escolha a técnica e agende online.",
+ "sobre": "Studio de cílios com atendimento individual e hora marcada, de segunda a sábado.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão fio a fio",
+   "preco": 140,
+   "duracao": 120
+  },
+  {
+   "nome": "Volume brasileiro",
+   "preco": 160,
+   "duracao": 120,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Volume russo",
+   "preco": 180,
+   "duracao": 150
+  },
+  {
+   "nome": "Manutenção",
+   "preco": 90,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 110,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLe1AQNSfJD9Y0WkbmtAIhaYpp_7OX7HLjyaVfKfP0htfkthYioLXtE_lgRumrdPb8YlGtC9g5M9aembtCTgn2LhqYCqOrOvY9rELne1zmsXtLU0VXsCeofYZQFQJSDKILEP0BCcWP_Emek8=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "damadoscilios",
+  "senha_demo": "demo2915"
+ }
+}
