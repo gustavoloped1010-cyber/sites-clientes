@@ -1,0 +1,83 @@
+{
+ "slug": "ami-esmalteria-maringa",
+ "nome": "Ami Esmalteria",
+ "categoria": "Esmalteria",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Zona 01",
+ "endereco": "R. Santos Dumont, 1660 – Sala 02 – Zona 01, Maringá – PR, 87013-050",
+ "maps_url": "https://www.google.com/maps/place/Ami+Esmalteria/data=!4m7!3m6!1s0x94ecd17d75c82bc9:0xb4c5f908f45e5b7a",
+ "whatsapp": "5544991790637",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 98,
+ "slogan": "Nota 5 com 98 avaliações no Google. Agora suas clientes agendam online, até as 20h.",
+ "sobre": "Esmalteria na Zona 01 com atendimento caprichado e hora marcada, de terça a sábado.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "20:00"
+  ],
+  "qua": [
+   "08:00",
+   "20:00"
+  ],
+  "qui": [
+   "08:00",
+   "20:00"
+  ],
+  "sex": [
+   "08:00",
+   "20:00"
+  ],
+  "sab": [
+   "08:00",
+   "16:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcWaBnqrrQk4IXpLPoqKcomzvvMq-h6XRq9jwz98IgyW5wXS4I4dBH61Q5cehvk3hwCLmsERoMOC8tBSvfhCLElaGpu6bSMPZkeNABxhcwgse0y87xu8-Q0TqVVS-1VZH1pZbaXSjMFSg1m=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "amiesmalteria",
+  "senha_demo": "demo7720"
+ }
+}

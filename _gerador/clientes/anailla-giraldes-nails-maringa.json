@@ -1,0 +1,83 @@
+{
+ "slug": "anailla-giraldes-nails-maringa",
+ "nome": "Anailla Giraldes Nails",
+ "categoria": "Designer de unhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Zona 3",
+ "endereco": "Av. Riachuelo, 44 – Sala 09 – Zona 3, Maringá – PR, 87050-220",
+ "maps_url": "https://www.google.com/maps/place/ANAILLA+GIRALDES+-+Designer+de+Unhas/data=!4m7!3m6!1s0x9492978d42c04977:0x8480352a50499f99",
+ "whatsapp": "5544988029559",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 62,
+ "slogan": "Designer de unhas em Maringá, nota 4,9 no Google. Agende seu horário online em poucos toques.",
+ "sobre": "Atendimento individual e com hora marcada, de terça a sábado.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "10:00",
+   "18:30"
+  ],
+  "qua": [
+   "10:00",
+   "18:30"
+  ],
+  "qui": [
+   "10:00",
+   "18:30"
+  ],
+  "sex": [
+   "10:00",
+   "18:30"
+  ],
+  "sab": [
+   "10:00",
+   "14:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfxWFBFZIvbrce-nxAOC8O12MQSTojEdmeQ83c9a-Y0k7wn0XCSCC4Yjo8nMXEZw-5Po4zCBOPfdZSqQcI8AImhavukCGRhUy3PaZx_8n0V4sjBU9JIj7cvLiZpVttdBMkOjRNdzA=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "anaillagiraldes",
+  "senha_demo": "demo9135"
+ }
+}

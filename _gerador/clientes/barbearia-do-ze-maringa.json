@@ -1,0 +1,87 @@
+{
+ "slug": "barbearia-do-ze-maringa",
+ "nome": "Barbearia do Zé",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Vila Nova",
+ "endereco": "R. Mitsuzo Taguchi, 521 – Vila Nova, Maringá – PR, 87045-110",
+ "maps_url": "https://www.google.com/maps/place/Barbearia+do+Z%C3%A9/data=!4m7!3m6!1s0x94ecd0ec493d8f5b:0xf47c2b686362507a",
+ "whatsapp": "5544999326572",
+ "instagram": "",
+ "nota": 4.8,
+ "avaliacoes": 540,
+ "slogan": "540 avaliações no Google e nota 4,8. Agende seu corte em 30 segundos, sem precisar ligar.",
+ "sobre": "Barbearia tradicional da Vila Nova, com atendimento caprichado e horário marcado de verdade.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "20:00"
+  ],
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 45,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 35,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 75,
+   "duracao": 60,
+   "descricao": "O combo mais pedido."
+  },
+  {
+   "nome": "Corte infantil",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R3dpMboPp4bvkJbKn4LyJovKxG8E0jniT-HuDnIa7pwG_L3v1CNhgy_IC4rDHpxn5N8T59MjRn4stDy5y4VXhvkmQ3jaI-3JV8YqyvKlmVBxYgeen8zmJlEGB7yq_WpHlS06gAuQ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "barbeariadoze",
+  "senha_demo": "demo3381"
+ }
+}
