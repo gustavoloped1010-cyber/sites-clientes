@@ -1,0 +1,84 @@
+{
+ "slug": "lindsay-beauty-studio-ponta-grossa",
+ "nome": "Lindsay Beauty Studio",
+ "categoria": "Manicure & nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Oficinas",
+ "endereco": "R. Aldo Vergani, 334 – Sala 02 – Oficinas, Ponta Grossa – PR, 84036-150",
+ "maps_url": "https://www.google.com/maps/place/Lindsay+Beauty+Studio/data=!4m7!3m6!1s0x94e81bf54138c199:0x5ea5fbfed590046a",
+ "whatsapp": "5542998680049",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 59,
+ "slogan": "Nota 4,9 no Google. Escolha o serviço e agende seu horário online, sem esperar resposta no WhatsApp.",
+ "sobre": "Studio de unhas em Oficinas, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "18:30"
+  ],
+  "qua": [
+   "08:00",
+   "18:30"
+  ],
+  "qui": [
+   "08:00",
+   "18:30"
+  ],
+  "sex": [
+   "08:00",
+   "18:30"
+  ],
+  "sab": [
+   "08:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120,
+   "descricao": "Especialidade da casa."
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeJVxAzCa49aZbFOmcg_OyxCnTnqcqNnpSH7des_658E-RAFMDWWtaBnAjhbRdpvrtBQvDaoESSvKONpXUdfQLvFe4Y2hJnq8O-MCNv8z2cCowDVZOOmdaP7Bv1yaBu2-vBDpyzzw=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "lindsaybeauty",
+  "senha_demo": "demo6630"
+ }
+}

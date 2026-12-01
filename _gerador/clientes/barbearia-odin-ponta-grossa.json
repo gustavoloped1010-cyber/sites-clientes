@@ -1,0 +1,79 @@
+{
+ "slug": "barbearia-odin-ponta-grossa",
+ "nome": "Barbearia Odin",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Uvaranas",
+ "endereco": "Av. Bispo Dom Geraldo Pellanda, 335 – Uvaranas, Ponta Grossa – PR, 84025-007",
+ "maps_url": "https://www.google.com/maps/place/Barbearia+Odin+-+Ponta+Grossa/data=!4m7!3m6!1s0x94e81b132cc35127:0xf742c3c0bab5bab7",
+ "whatsapp": "5542998010137",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 103,
+ "slogan": "Nota 5 com 103 avaliações no Google. Agende seu corte em 30 segundos, sem precisar ligar.",
+ "sobre": "Barbearia em Uvaranas com atendimento caprichado e horário marcado de verdade.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 30,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 65,
+   "duracao": 60,
+   "descricao": "O combo mais pedido."
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcCxXFjb5XjWkdZD4kkEQ-UiRfvkKQPD0u60bVJMHNKyTEDSOYwldTu-C97HDUSnRrb50g-pGF0FI2nt0j2kSIqjo9f5Fe_NS5-5crafgh_rHzj1gbtc_YYdVK-fzgrrU3psqDU=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "barbeariaodin",
+  "senha_demo": "demo3021"
+ }
+}
