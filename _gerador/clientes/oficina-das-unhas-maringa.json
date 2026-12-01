@@ -1,0 +1,83 @@
+{
+ "slug": "oficina-das-unhas-maringa",
+ "nome": "Oficina das Unhas – Michelle Campos",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Vila Progresso",
+ "endereco": "R. Moóca, 175 – Vila Progresso, Maringá – PR, 87080-030",
+ "maps_url": "https://www.google.com/maps/place/Oficina+das+unhas:Michelle+Campos/data=!4m7!3m6!1s0x94ecd7d319891e3f:0xa9507b5a3327d260",
+ "whatsapp": "5544998531235",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 38,
+ "slogan": "Nota 5 no Google. Escolha o serviço e agende seu horário online, sem esperar resposta no WhatsApp.",
+ "sobre": "Atendimento individual e com hora marcada, de terça a sábado.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Alongamento em fibra de vidro",
+   "preco": 170,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeVGq7gH66nP-KZxTmT2J4KSKAOTVzbKtaNjnqHGZVqjbbWjfielEpnCtlhubANgY3FqX0zVadM3KEKuPRjEJ0veJqSpPAjxogUpZOtk-GH892O1EgpDfMCxXHhTDNytKMaaCwa2mCTr-rF=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "oficinadasunhas",
+  "senha_demo": "demo6218"
+ }
+}

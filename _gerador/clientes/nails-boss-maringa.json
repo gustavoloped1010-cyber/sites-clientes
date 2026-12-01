@@ -1,0 +1,86 @@
+{
+ "slug": "nails-boss-maringa",
+ "nome": "Nails Boss",
+ "categoria": "Boutique de unhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Zona 01",
+ "endereco": "Rua Joubert de Carvalho, 62 – Loja 23 – Zona 01, Maringá – PR, 87013-200",
+ "maps_url": "https://www.google.com/maps/place/NAILS+BOSS+%7C+BOUTIQUE+DE+UNHAS/data=!4m7!3m6!1s0x94ecd15dc5653483:0x1781da7f5f73aa4b",
+ "whatsapp": "5544991212324",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 39,
+ "slogan": "Boutique de unhas na Zona 01, nota 4,9 no Google. Agende seu horário online em poucos toques.",
+ "sobre": "Atendimento com hora marcada, de segunda a sábado, no coração de Maringá.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Alongamento em fibra de vidro",
+   "preco": 170,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfryBrXdDmACfSmndQqYhPDYkYeiYlkh0Jort73UwsqNgRWKGW3uvQTFGzSyjLkgfshL-F57MCRSn943vziHNQsOdJjSZpSf5AfLn1uZMaG61LihTKPz-orx3n-mroQDpodRz7-=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "nailsboss",
+  "senha_demo": "demo3570"
+ }
+}
