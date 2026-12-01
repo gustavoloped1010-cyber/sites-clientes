@@ -1,0 +1,87 @@
+{
+ "slug": "yasmin-lima-cilios-maringa",
+ "nome": "Yasmin Lima Cílios",
+ "categoria": "Studio de cílios",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Champagnat",
+ "endereco": "R. Rio San Martin, 642 – Champagnat, Maringá – PR, 87043-475",
+ "maps_url": "https://www.google.com/maps/place/Extens%C3%A3o+de+C%C3%ADlios+-+Yasmin+Lima/data=!4m7!3m6!1s0x94ecd1813c45d621:0x3383539ed935082e",
+ "whatsapp": "5544991834941",
+ "instagram": "yasminlimalash",
+ "nota": 4.8,
+ "avaliacoes": 49,
+ "slogan": "Extensão de cílios com horários até as 21h. Agende online, sem esperar resposta no WhatsApp.",
+ "sobre": "Studio de cílios com atendimento individual e hora marcada, de segunda a sábado.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "21:00"
+  ],
+  "ter": [
+   "08:00",
+   "21:00"
+  ],
+  "qua": [
+   "08:00",
+   "21:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "21:00"
+  ],
+  "sab": [
+   "08:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Volume brasileiro",
+   "preco": 170,
+   "duracao": 120,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Volume russo",
+   "preco": 190,
+   "duracao": 150
+  },
+  {
+   "nome": "Manutenção",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfacUpOnELcdvw3T-Dzi7ft3IiLfTFV_emgtvLYiAuQQtYp5UTJFpnKQVFDWZxX_6wlEm1MZDRI4Ea_DvU3UQhFJirDho5zmDw03jvDEpxLi4uhO3MvtrX2Aufi0yjgwozmgyD7MQ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "yasminlima",
+  "senha_demo": "demo5402"
+ }
+}

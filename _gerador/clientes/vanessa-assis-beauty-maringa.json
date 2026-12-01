@@ -1,0 +1,79 @@
+{
+ "slug": "vanessa-assis-beauty-maringa",
+ "nome": "Vanessa Assis Beauty",
+ "categoria": "Design de sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Zona 01",
+ "endereco": "R. Piratininga, 343 – Sala 09 – Zona 01, Maringá – PR, 87013-100",
+ "maps_url": "https://www.google.com/maps/place/Vanessa+Assis+Beauty/data=!4m7!3m6!1s0x94ecd7a49a2786b9:0xcb8077ef4f24d0db",
+ "whatsapp": "5544997217023",
+ "instagram": "vanessaassisbeauty",
+ "nota": 5.0,
+ "avaliacoes": 93,
+ "slogan": "Design personalizado, nanopigmentação e brow lamination. Nota 5 com 93 avaliações. Agende online.",
+ "sobre": "Estúdio de sobrancelhas na Zona 01, com atendimento individual e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 65,
+   "duracao": 45,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Nanopigmentação",
+   "preco": 450,
+   "duracao": 120
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeJdmH_5G30Mi37gLy5z5NP-v8n7hYO-h1KRrDabf9vRc3Zp6HMfLyo25wSC0X2L2sq8m8yTnLKelcw1wesHqJ56rl_vTwoleq9W0rVhHeGjBaKFe8-y6igpmRya2rABE_Ua-8fbFqj1BTy=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "vanessaassis",
+  "senha_demo": "demo2287"
+ }
+}

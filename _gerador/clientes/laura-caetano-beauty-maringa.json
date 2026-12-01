@@ -1,0 +1,82 @@
+{
+ "slug": "laura-caetano-beauty-maringa",
+ "nome": "Laura Caetano Beauty Studio",
+ "categoria": "Designer de sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Jardim Alvorada",
+ "endereco": "R. Uruguai, 275 – Jardim Alvorada, Maringá – PR, 87033-270",
+ "maps_url": "https://www.google.com/maps/place/Laura+Caetano+Beauty+Studio/data=!4m7!3m6!1s0x94ecd13bc492438d:0x3b2c967902eb65d9",
+ "whatsapp": "5544984421366",
+ "instagram": "lauracaetanobeauty",
+ "nota": 5.0,
+ "avaliacoes": 49,
+ "slogan": "Design de sobrancelhas no Jardim Alvorada, nota 5 no Google. Agende seu horário online.",
+ "sobre": "Studio de sobrancelhas com atendimento individual e hora marcada.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 65,
+   "duracao": 45,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Nanopigmentação",
+   "preco": 450,
+   "duracao": 120
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLe64JVNC8NaJLLZyaIzdsO_wea-aYIUrZ404XTgBn6qyyaHiK3XO2NrFLrB_-1A6uxgywjJ1883MOOAuYpxJRL2wKBNPwzw7n2Rx2_wxhESq1zhfEUjy4BYtrQX9A38BeAieboq=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "lauracaetano",
+  "senha_demo": "demo6637"
+ }
+}

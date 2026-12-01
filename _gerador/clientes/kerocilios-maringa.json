@@ -1,0 +1,87 @@
+{
+ "slug": "kerocilios-maringa",
+ "nome": "Kerocílios",
+ "categoria": "Studio de cílios",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Zona 07",
+ "endereco": "Av. Herval, 1232 – Sala 2 – Zona 07, Maringá – PR, 87030-090",
+ "maps_url": "https://www.google.com/maps/place/Cilios+Kerocilios/data=!4m7!3m6!1s0x94ecd12557d86f6b:0x4635d2319d5c9d70",
+ "whatsapp": "5544998085730",
+ "instagram": "kerociliosoficial",
+ "nota": 5.0,
+ "avaliacoes": 51,
+ "slogan": "Extensão de cílios na Zona 07, nota 5 no Google. Escolha a técnica e agende online.",
+ "sobre": "Studio de cílios com atendimento individual e hora marcada, de segunda a sábado.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:00"
+  ],
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Volume brasileiro",
+   "preco": 170,
+   "duracao": 120,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Volume russo",
+   "preco": 190,
+   "duracao": 150
+  },
+  {
+   "nome": "Manutenção",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLc3xXZ4ozsVnff-2sgXKjWY59mgnaXHQwiaoxpjZbc5RT2t19ckrQiS9Dh-t6WZDxoLZyR0f2W_K55iC8xMHZkMzkHupjHriEQOC8cFiQu2AF1D78NXU3FiCAjpBJs6hSy8cFg=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "kerocilios",
+  "senha_demo": "demo1194"
+ }
+}

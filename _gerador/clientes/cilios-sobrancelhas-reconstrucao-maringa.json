@@ -1,0 +1,83 @@
+{
+ "slug": "cilios-sobrancelhas-reconstrucao-maringa",
+ "nome": "Cílios, Sobrancelhas e Reconstrução",
+ "categoria": "Cílios & sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Maringá",
+ "bairro": "Parque das Grevíleas",
+ "endereco": "Av. Kakogawa, 377 – Parque das Grevíleas, Maringá – PR, 87023-123",
+ "maps_url": "https://www.google.com/maps/place/Cilios,+Sobrancelhas+e+Reconstru%C3%A7%C3%A3o/data=!4m7!3m6!1s0x94ecd15fb377c239:0x1aa9f3a4b054326f",
+ "whatsapp": "5544999444566",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 52,
+ "slogan": "Cílios, sobrancelhas e reconstrução, nota 5 no Google. Agende seu horário online em poucos toques.",
+ "sobre": "Atendimento individual e com hora marcada, de terça a sábado.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão de cílios",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção de cílios",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Reconstrução de sobrancelha",
+   "preco": 150,
+   "duracao": 60
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfIxvhPHx88yDOciYsPH40k0dPXARZiE8inTSLtP6A0iO-oc62bV9coNoawf7S0u-UpPQlcNdDqR4fY2yGqRXltDhihZmoBlXTNauMv33kmpGihu57uARuftQBf347zC2MISKYuHlX8rT7_=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "ciliosreconstrucao",
+  "senha_demo": "demo8851"
+ }
+}
