@@ -1,0 +1,86 @@
+{
+ "slug": "sos-nails-studio-londrina",
+ "nome": "S.O.S Nails Studio",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Centro",
+ "endereco": "Av. Rio de Janeiro, 929 – Centro, Londrina – PR, 86020-040",
+ "maps_url": "https://www.google.com/maps/place/S.O.S+Nails+Studio/data=!4m7!3m6!1s0x94eb45bdef56cbef:0x3167df9d517c6fe1",
+ "whatsapp": "5541992660707",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 122,
+ "slogan": "Nota 5 com 122 avaliações no Google. Escolha o serviço e agende seu horário online.",
+ "sobre": "Estúdio de unhas no Centro de Londrina, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": [
+   "13:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "13:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "13:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdi_MWzt9dH0iZvTxkcoChchXsobgbwPzAoB0OeqUeuBoxlFNnVleju2BVm01fBWBoVCajaOBp1y39Oep9Szq4Ks0bO2CQpsPaFnaGtjy9B5tnBHVlZ8DDSpXHh9LKkYjnZ5Smm=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "sosnails",
+  "senha_demo": "demo6142"
+ }
+}

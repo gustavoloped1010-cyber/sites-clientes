@@ -1,0 +1,83 @@
+{
+ "slug": "esmalteria-jana-araujo-londrina",
+ "nome": "Esmalteria Jana Araújo",
+ "categoria": "Esmalteria",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Jardim Hedy",
+ "endereco": "R. Mal. Hermes da Fonseca, 194 – Jardim Hedy, Londrina – PR, 86060-232",
+ "maps_url": "https://www.google.com/maps/place/Esmalteria+Jana+Ara%C3%BAjo/data=!4m7!3m6!1s0x94eb45b30d694301:0xaf339699421ca0f9",
+ "whatsapp": "5543996685500",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 170,
+ "slogan": "Nota 5 com 170 avaliações no Google. Agora suas clientes agendam online, sem esperar resposta no WhatsApp.",
+ "sobre": "Esmalteria com atendimento caprichado e hora marcada, de terça a sábado.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLe_UA-xp8NYVPUHJJrB3JOCtJqNE-0nu1mYqAT1613J8GxFO_95zZwdLo0yQE8T0iZD2ArerV92uSrXByuFeWxsbJpJZ87PanNUGoYYxPt6-ZlSkOgg-DdTMtGE0dXTFDHxEiWZWmH42h2J=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "janaaraujo",
+  "senha_demo": "demo3958"
+ }
+}

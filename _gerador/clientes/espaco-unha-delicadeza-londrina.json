@@ -1,0 +1,83 @@
+{
+ "slug": "espaco-unha-delicadeza-londrina",
+ "nome": "Espaço Unha & Delicadeza",
+ "categoria": "Manicure & nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Universidade",
+ "endereco": "R. Renato Fabretti, 661 – Universidade, Londrina – PR, 86056-730",
+ "maps_url": "https://www.google.com/maps/place/Espa%C3%A7o+Unha+%26+Delicadeza/data=!4m7!3m6!1s0x94eb5da3f1302923:0xc88300af45cccfea",
+ "whatsapp": "5543999793957",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 144,
+ "slogan": "Unhas lindas e bem cuidadas, nota 5 no Google. Agende seu horário online, inclusive à noite.",
+ "sobre": "Atendimento com hora marcada, carinho em cada detalhe e horários até as 22h para quem trabalha o dia todo.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "13:30",
+   "22:00"
+  ],
+  "qua": [
+   "13:30",
+   "22:00"
+  ],
+  "qui": [
+   "13:30",
+   "22:00"
+  ],
+  "sex": [
+   "13:30",
+   "22:00"
+  ],
+  "sab": [
+   "08:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 70,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 160,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 110,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLehUAD1Vm6pgccifjEqWJCNdglybOic578SU-l9yJAaAbDoMHYSpnYnMXENAIDu9uLt5LLzgGr5dkE0UDskwygnoUKGFZ0DE7M-FgEmCtPPV6YEk4M0xx__O9jCC5GeuZrTQgVJ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "unhaedelicadeza",
+  "senha_demo": "demo2093"
+ }
+}

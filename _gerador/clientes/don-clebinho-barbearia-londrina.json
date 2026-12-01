@@ -1,0 +1,84 @@
+{
+ "slug": "don-clebinho-barbearia-londrina",
+ "nome": "Don Clebinho Barbearia",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Vitória",
+ "endereco": "Av. Maringá, 191 – Vitória, Londrina – PR, 86060-000",
+ "maps_url": "https://www.google.com/maps/place/Don+Clebinho+Barbearia+Loja2/data=!4m7!3m6!1s0x94eb450063fd5d83:0x6b1f2dd7ecbfe081",
+ "whatsapp": "5543999956375",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 236,
+ "slogan": "Corte e barba no capricho, nota 5 no Google. Agende seu horário em 30 segundos, sem precisar ligar.",
+ "sobre": "Barbearia de bairro com atendimento caprichado e horário marcado de verdade: você chega e é atendido.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:00"
+  ],
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 45,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 35,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 75,
+   "duracao": 60,
+   "descricao": "O combo mais pedido."
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Luzes / platinado",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdrYXR_FXpVikl9xgp9dfCZKdoHCJlu-dc8SEUHHhfmxZWI6iDlaslmFlTMvlabjUhmxjpCF_ViXQ8thsaqqOnlCldfOuadPJ4z5gq0MnWCEuYboi67P6jkxEOg4Q_-Op4sEaW3Jj28s0k=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "donclebinho",
+  "senha_demo": "demo4817"
+ }
+}

@@ -192,7 +192,7 @@ $('#svcGrid').innerHTML=CFG.servicos.map((s,i)=>'<div class="svc reveal"><div cl
 // galeria
 const fotos=(CFG.fotos&&CFG.fotos.length)?CFG.fotos:null;
 const grad=['linear-gradient(135deg,var(--ac),transparent)','linear-gradient(200deg,var(--line),var(--card))','linear-gradient(45deg,var(--bg2),var(--ac))'];
-$('#gal').innerHTML=(fotos||[0,1,2]).map((f,i)=>fotos?'<div style="background-image:url(\''+f+'\')"></div>':'<div style="background:'+grad[i]+'">Foto ilustrativa</div>').join('');
+$('#gal').innerHTML=[0,1,2].map(i=>fotos&&fotos[i]?'<div style="background-image:url(\''+fotos[i]+'\')"></div>':'<div style="background:'+grad[i]+'">'+(isDemo?'Sua foto aqui':'')+'</div>').join('');
 
 // ===== agendamento =====
 const st={svc:null,dia:null,hora:null};
