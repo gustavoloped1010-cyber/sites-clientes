@@ -1,20 +1,20 @@
 {
  "slug": "lucelia-macedo-nails-londrina",
  "nome": "Lucélia Macedo Nails",
- "categoria": "Nail designer",
+ "categoria": "Nail designer & lash",
  "tema": "beleza",
  "produto": "agenda",
  "modo": "demo",
  "cidade": "Londrina",
- "bairro": "Gleba Palhano",
- "endereco": "R. Nova Delhi, 10 – Sala 7 – Gleba Palhano, Londrina – PR, 86050-300",
- "maps_url": "https://www.google.com/maps/place/Luc%C3%A9lia+Macedo+Nails/data=!4m7!3m6!1s0x94eb44a7d51fc8c3:0x1d64ab818dfa170e",
+ "bairro": "Colina Verde",
+ "endereco": "R. Campo Grande, 85 – Colina Verde, Londrina – PR",
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=R.+Campo+Grande,+85+Colina+Verde+Londrina+PR",
  "whatsapp": "5543998242459",
  "instagram": "",
  "nota": 4.7,
  "avaliacoes": 72,
- "slogan": "Unhas em gel, alongamento e esmaltação na Gleba Palhano. Agende online em poucos toques.",
- "sobre": "Estúdio de unhas com atendimento individual e hora marcada, de terça a sábado.",
+ "slogan": "Especialistas em alongamento de unhas, agora com agendamento online. Escolha o serviço e o horário em poucos toques.",
+ "sobre": "Atendimento somente com hora marcada, com foco em alongamento de unhas e cílios.",
  "horarios": {
   "seg": null,
   "ter": [
@@ -70,6 +70,11 @@
    "nome": "Mão + pé",
    "preco": 60,
    "duracao": 80
+  },
+  {
+   "nome": "Extensão de cílios fio a fio",
+   "preco": 140,
+   "duracao": 120
   }
  ],
  "fotos": [
