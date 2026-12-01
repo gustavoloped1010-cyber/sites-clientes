@@ -47,6 +47,7 @@ O dono é **Gustavo**, da **RK Marketing Growth**. Você vende sites pelo WhatsA
    - `slug`: nome da loja + cidade, minúsculo, sem acento, com hífen. `painel.usuario`: nome da loja junto, sem espaço (ex.: `barbeariadoze`). `painel.senha_demo`: `demo` + 4 dígitos.
    - Se a ficha não tiver preços, use preços típicos da região e marque `"precos_ilustrativos": true` no JSON e avise na conversa que são ilustrativos.
    - **Nunca invente** nota, avaliações, endereço ou horário. Sem dado → deixe o campo vazio.
+2.1 Antes de enviar, abra a conversa e clique no nome para ver os **dados do contato**: se o recado/links do WhatsApp Business já mostrarem um sistema de agendamento ou site, o lead está fora (status `perdido`, apagar a demo). Para ler, use o painel de dados do contato, nunca o texto da lista de conversas (são conversas pessoais do Gustavo).
 3. `node _gerador/build.mjs <slug>`, commit e push. Espere ~1 min e abra `https://sites-clientes-eight.vercel.app/<slug>/` no Chrome para conferir se carregou certo **antes** de enviar.
 4. Registre o lead em `crm/leads.csv` (status `site_pronto`).
 
