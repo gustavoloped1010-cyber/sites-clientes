@@ -1,0 +1,82 @@
+{
+ "slug": "marcela-beauty-londrina",
+ "nome": "Marcela Beauty",
+ "categoria": "Design de sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Centro",
+ "endereco": "R. Paranaguá, 903 – Centro, Londrina – PR, 86020-030",
+ "maps_url": "https://www.google.com/maps/place/Marcela+Beauty/data=!4m7!3m6!1s0x94eb450bd361bae1:0xa8a47dafd0ec9a8",
+ "whatsapp": "5543999658681",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 280,
+ "slogan": "Nota 5 com 280 avaliações no Google. Agora suas clientes agendam o design de sobrancelha online, a qualquer hora.",
+ "sobre": "Estúdio de sobrancelhas no Centro de Londrina, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "14:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 60,
+   "duracao": 45,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Depilação de buço",
+   "preco": 20,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLd1xCKFoB-vksDk3p7TdVonTFioqgmIeOSLTvGdsLggM8fX8UXjGGHHH9YsEMuA0DgzTkz_0xxKeARpMjYnPRk2aD1QYjK7Fv2VAvvHqdv_qyh2qGNjoTUYJHK6AhUiBW-Sqi_maYCkeHk=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "marcelabeauty",
+  "senha_demo": "demo8402"
+ }
+}

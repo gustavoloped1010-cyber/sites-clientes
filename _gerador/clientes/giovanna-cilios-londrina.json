@@ -1,0 +1,87 @@
+{
+ "slug": "giovanna-cilios-londrina",
+ "nome": "Giovanna Cílios Londrina",
+ "categoria": "Studio de cílios",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Centro",
+ "endereco": "R. Pernambuco, 390 – Centro, Londrina – PR, 86020-120",
+ "maps_url": "https://www.google.com/maps/place/Giovanna+C%C3%ADlios+Londrina/data=!4m7!3m6!1s0x94eb45d349350ddf:0x6e8dd6a4ca1d014a",
+ "whatsapp": "5543998256146",
+ "instagram": "giovannacilioslondrina",
+ "nota": 5.0,
+ "avaliacoes": 56,
+ "slogan": "Extensão de cílios no Centro de Londrina, nota 5 no Google. Escolha a técnica e agende online.",
+ "sobre": "Studio de cílios com atendimento individual e hora marcada, de segunda a sábado.",
+ "horarios": {
+  "seg": [
+   "07:30",
+   "19:30"
+  ],
+  "ter": [
+   "07:30",
+   "19:30"
+  ],
+  "qua": [
+   "07:30",
+   "19:30"
+  ],
+  "qui": [
+   "07:30",
+   "19:30"
+  ],
+  "sex": [
+   "07:30",
+   "19:30"
+  ],
+  "sab": [
+   "07:30",
+   "14:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Volume brasileiro",
+   "preco": 170,
+   "duracao": 120,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Volume russo",
+   "preco": 190,
+   "duracao": 150
+  },
+  {
+   "nome": "Manutenção",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLf8oFwreqaQBvg1tc_2628ZqGYXVuBzFElLzya0xeo-7iw9mrX564m0UFFpiJXbi72L2gNtdxUmcKnnhZZM9GGg2aeZq7mFB_cjUnDoDxRJAGWMheW8zCOIGi11fTqQ1o55fAKt9XLJWEs1=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "giovannacilios",
+  "senha_demo": "demo1376"
+ }
+}

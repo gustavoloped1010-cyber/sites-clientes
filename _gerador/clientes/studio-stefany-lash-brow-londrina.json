@@ -1,0 +1,87 @@
+{
+ "slug": "studio-stefany-lash-brow-londrina",
+ "nome": "Studio Stefany Lash Brow",
+ "categoria": "Cílios & sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Londrina",
+ "bairro": "Centro",
+ "endereco": "R. Cambará, 585 – Sala 209, 2º andar – Centro, Londrina – PR, 86010-530",
+ "maps_url": "https://www.google.com/maps/place/Studio+Stefany+Lash+Brow/data=!4m7!3m6!1s0x94eb43c5e2c83859:0x398d1ba859e12e3b",
+ "whatsapp": "5543988272448",
+ "instagram": "stefany.lashbrow",
+ "nota": 5.0,
+ "avaliacoes": 47,
+ "slogan": "Cílios e sobrancelhas no Centro de Londrina, nota 5 no Google. Agende seu horário online em poucos toques.",
+ "sobre": "Lash e brow com atendimento individual e hora marcada.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Volume brasileiro",
+   "preco": 170,
+   "duracao": 120,
+   "descricao": "O mais pedido."
+  },
+  {
+   "nome": "Volume russo",
+   "preco": 190,
+   "duracao": 150
+  },
+  {
+   "nome": "Manutenção",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 45,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcMwUSvq2GJWbPY13Du2hjtP-du5YigEqB-SfbCU1SiJ-LkzWsbxR6jIC8GJT2kGzH1oUn7VSRKjE22Kni4NriwFh0UEhCYNS2t_zoVKDrStgCjM9KCPJ5EDVgIqavqHvAb9rIO1n74BQ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "stefanylashbrow",
+  "senha_demo": "demo5917"
+ }
+}
