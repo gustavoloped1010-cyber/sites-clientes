@@ -1,0 +1,87 @@
+{
+ "slug": "espaco-da-ro-massoterapia-sjp",
+ "nome": "Espaço da Rô Massoterapia",
+ "categoria": "Massoterapia feminina",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Parque São José",
+ "endereco": "Av. Heitor Berleze, 173 - Parque São José, São José dos Pinhais - PR, 83015-718",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf74d34b76271:0xa239e4374cf98216",
+ "whatsapp": "5541997097881",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 48,
+ "slogan": "Nota 4,9 no Google. Agende sua massagem online, de segunda a sábado.",
+ "sobre": "Massoterapia feminina no Parque São José, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "07:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcvG0mUg0no9hLtqknWIT5kKRBk5mYVjsfC5MY7hJZNV_VyAzWzYNmNkQ_w-jgRZS9dgXjo_g2gPX0ygq1EKZhH2AyK7oqr-Ri9gjbVqb1Sy6UM0PeKNmeDdcd0rHjAQ3pscOJf=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "espacodaro",
+  "senha_demo": "demo5905"
+ }
+}

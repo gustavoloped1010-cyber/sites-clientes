@@ -1,0 +1,86 @@
+{
+ "slug": "salete-podologa-sjp",
+ "nome": "Salete Podóloga",
+ "categoria": "Podologia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Dona Izabel A Redentora, 2478 - Centro, São José dos Pinhais - PR, 83005-010",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf10000793935:0x4e2a00b3a88b2dd3",
+ "whatsapp": "5541991123378",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 36,
+ "slogan": "Nota 5,0 no Google. Agende sua podologia online, de segunda a sábado.",
+ "sobre": "Podologia no Centro de São José dos Pinhais, com cuidado e atenção aos seus pés.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Podologia completa",
+   "preco": 90,
+   "duracao": 60
+  },
+  {
+   "nome": "Tratamento de unha encravada",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Remoção de calos e calosidades",
+   "preco": 80,
+   "duracao": 45
+  },
+  {
+   "nome": "Tratamento de micose (sessão)",
+   "preco": 100,
+   "duracao": 45
+  },
+  {
+   "nome": "Órtese / correção de unha",
+   "preco": 150,
+   "duracao": 60
+  },
+  {
+   "nome": "Reflexologia podal",
+   "preco": 80,
+   "duracao": 40
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLf2JcOf_LGLzDDXFKHS7N-cRKF3pO2NOoP_7eW4vJ79JxGqqG7KuMqzZGl1jZOX2z4p651oUhOwIGUE5kYYQZh9tgwnNpMYtFNEnAPlnwWkGcF_Vb8twTwfT7t4fre54YnAlnGzE4wNYeB-=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "saletepodologa",
+  "senha_demo": "demo9346"
+ }
+}

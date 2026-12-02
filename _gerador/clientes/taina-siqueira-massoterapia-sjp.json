@@ -1,0 +1,87 @@
+{
+ "slug": "taina-siqueira-massoterapia-sjp",
+ "nome": "Tainá Siqueira Massoterapia",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "São Pedro",
+ "endereco": "R. Jorge Mansos do Nascimento Teixeira, 923 - São Pedro, São José dos Pinhais - PR, 83005-500",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf1e56c8b23c1:0xfa745c3d35cf1d76",
+ "whatsapp": "5541991031913",
+ "instagram": "http://instagram.com/terapeutataina",
+ "nota": 5.0,
+ "avaliacoes": 38,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem online, até as 20h.",
+ "sobre": "Massoterapia no São Pedro, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "20:00"
+  ],
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "10:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfLCdknMbBjPnpe5BLsx8oaJ08XtDFRlaHX7eGAJZWtnDpyt6HthPRMlTXNnemJ7R7Z4TBrUaUGYoADIHIAYsSGN7dJARGkYM5DLDZgbzuKgq4sOLIUcvYGuQEZ8CwQ6c_G1ib2GrEaxjI=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "tainasiqueira",
+  "senha_demo": "demo5275"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "naara-massoterapia-sjp",
+ "nome": "Naara Luciane Massoterapia",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Águas Belas",
+ "endereco": "Av. Rui Barbosa, 7325 - 2º Piso - Águas Belas, São José dos Pinhais - PR, 83040-564",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf1a03df8adf7:0x126798035e6a86bd",
+ "whatsapp": "5541998413556",
+ "instagram": "https://instagram.com/naaramassoterapeuta",
+ "nota": 5.0,
+ "avaliacoes": 95,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem ou drenagem online.",
+ "sobre": "Massoterapia e drenagem em Águas Belas, São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfENWE-1ltX2bOWc3gWH5gUskGWaHgZB2xNRfCzHXCpUmnqV8zIpwgi-Vr7BjBidb-DaUnMU5O0tzLRE4oaIdVazlbspEGxs5Rq6-zF182g_l6tAI-up5NV2MmP9l-ByN_-kxg=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "naaramassoterapia",
+  "senha_demo": "demo8789"
+ }
+}

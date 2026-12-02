@@ -1,0 +1,86 @@
+{
+ "slug": "podologa-rosi-santos-sjp",
+ "nome": "Podóloga Rosi Santos",
+ "categoria": "Podologia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Reinaldino Schaffenberg de Quadros, 2574 - Centro, São José dos Pinhais - PR, 83005-090",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf1e01224a76f:0xa462cc5e345e6898",
+ "whatsapp": "5541988289777",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 148,
+ "slogan": "Nota 5,0 com 148 avaliações. Agende sua podologia online.",
+ "sobre": "Podologia no Centro de São José dos Pinhais, referência em cuidado com os pés.",
+ "horarios": {
+  "seg": [
+   "10:00",
+   "18:00"
+  ],
+  "ter": [
+   "10:00",
+   "18:00"
+  ],
+  "qua": [
+   "10:00",
+   "18:00"
+  ],
+  "qui": [
+   "10:00",
+   "18:00"
+  ],
+  "sex": [
+   "10:00",
+   "18:00"
+  ],
+  "sab": [
+   "10:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Podologia completa",
+   "preco": 90,
+   "duracao": 60
+  },
+  {
+   "nome": "Tratamento de unha encravada",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Remoção de calos e calosidades",
+   "preco": 80,
+   "duracao": 45
+  },
+  {
+   "nome": "Tratamento de micose (sessão)",
+   "preco": 100,
+   "duracao": 45
+  },
+  {
+   "nome": "Órtese / correção de unha",
+   "preco": 150,
+   "duracao": 60
+  },
+  {
+   "nome": "Reflexologia podal",
+   "preco": 80,
+   "duracao": 40
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdbNwSwkeoxCASdWiMEbsQEEONTaHH3SzdLAbDV8uMGXFNivrgz2j-iDm5I0ABZZtE1N5VB8ehb3o-mmXophi8mZUoCAu_U2PEQrpugReIe-FqIHGbXTwIL8ffh8-DNVuMuH6u2=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "rosisantos",
+  "senha_demo": "demo3112"
+ }
+}

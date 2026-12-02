@@ -1,0 +1,87 @@
+{
+ "slug": "magia-das-maos-massoterapia-sjp",
+ "nome": "Magia das Mãos Massoterapia",
+ "categoria": "Massoterapia feminina",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Bom Jesus",
+ "endereco": "R. Barão do Cerro Azul, 2011 - Sl 4 - Bom Jesus, São José dos Pinhais - PR, 83005-430",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcfb57bf4ed8f7:0xce15c264f96ea8c9",
+ "whatsapp": "5541988099217",
+ "instagram": "https://www.instagram.com/massoterapia_feminina_sjp/",
+ "nota": 5.0,
+ "avaliacoes": 129,
+ "slogan": "Nota 5,0 com 129 avaliações. Agende sua massagem online.",
+ "sobre": "Massoterapia feminina no Bom Jesus, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "12:00",
+   "19:00"
+  ],
+  "ter": [
+   "12:00",
+   "19:00"
+  ],
+  "qua": [
+   "12:00",
+   "19:00"
+  ],
+  "qui": [
+   "12:00",
+   "19:00"
+  ],
+  "sex": [
+   "11:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeuJ-y9qFWxuVKnVP0zEgr8KO_NTS2f9dSN0cvHOLuJZ32fbGeteEdBx303znD6G9RP3EuNOUfYjmUS7czZISX6EZ3FbsNo6721PpLkgtsapMIHjjZOw2lK4M8beoLgsXBtDrjUBoe_xgwT=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "magiadasmaos",
+  "senha_demo": "demo4412"
+ }
+}
