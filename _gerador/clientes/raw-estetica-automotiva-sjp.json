@@ -6,8 +6,8 @@
  "produto": "agenda",
  "modo": "demo",
  "cidade": "São José dos Pinhais",
- "bairro": "Centro",
- "endereco": "R. Cap. Tobias Pereira da Cruz, 1800 - Centro, São José dos Pinhais - PR, 83005-430",
+ "bairro": "Jd. Carioca",
+ "endereco": "R. Cap. Tobias Pereira da Cruz, 1800 - Jd. Carioca, São José dos Pinhais - PR, 83005-050",
  "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf745bb449649:0x47ce8424d278eba5",
  "whatsapp": "5541998045537",
  "instagram": "https://www.instagram.com/rawcardetail",
@@ -45,19 +45,9 @@
  "intervalo_min": 30,
  "servicos": [
   {
-   "nome": "Lavagem simples",
-   "preco": 60,
-   "duracao": 60
-  },
-  {
-   "nome": "Lavagem completa (interna + externa)",
-   "preco": 100,
+   "nome": "Lavagem detalhada",
+   "preco": 120,
    "duracao": 120
-  },
-  {
-   "nome": "Higienização interna",
-   "preco": 250,
-   "duracao": 240
   },
   {
    "nome": "Polimento",
@@ -65,15 +55,19 @@
    "duracao": 300
   },
   {
-   "nome": "Vitrificação",
-   "preco": 800,
-   "duracao": 480,
-   "descricao": "Avaliação no local."
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
   },
   {
-   "nome": "Cristalização de vidros",
-   "preco": 120,
-   "duracao": 90
+   "nome": "Lavagem de chassi",
+   "preco": 90,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem de motor",
+   "preco": 80,
+   "duracao": 60
   }
  ],
  "fotos": [
