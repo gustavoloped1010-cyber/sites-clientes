@@ -160,7 +160,7 @@ const CFG = {"slug":"leandra-laser-sjp","nome":"Leandra Laser","categoria":"Depi
 const DIAS=['dom','seg','ter','qua','qui','sex','sab'];
 const DIAS_N={dom:'Domingo',seg:'Segunda',ter:'Terça',qua:'Quarta',qui:'Quinta',sex:'Sexta',sab:'Sábado'};
 const $=s=>document.querySelector(s);
-const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const brl=v=>(!v?'Grátis':v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}));
 const pad=n=>String(n).padStart(2,'0');
 const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const toMin=h=>{const[a,b]=h.split(':').map(Number);return a*60+b};
