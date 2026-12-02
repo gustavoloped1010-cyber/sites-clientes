@@ -6,15 +6,15 @@
  "produto": "agenda",
  "modo": "demo",
  "cidade": "Ponta Grossa",
- "bairro": "Jardim Panorama",
- "endereco": "R. Francisco Piazzetta, 130 - Jardim Panorama, Ponta Grossa - PR, 84060-669",
+ "bairro": "Contorno",
+ "endereco": "R. Francisco Piazzetta, 130, casa 2 - Contorno, Ponta Grossa - PR, 84060-569",
  "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e8113080c846bf:0xd12fe9db977fd99c",
  "whatsapp": "5542991482125",
  "instagram": "",
  "nota": 4.9,
  "avaliacoes": 56,
  "slogan": "Nota 4,9 no Google. Agende seu corte sem precisar ligar.",
- "sobre": "Barbearia clássica no Jardim Panorama, corte e barba no capricho.",
+ "sobre": "Barbearia no Contorno, no ramo da beleza desde 2015, com corte e barba no capricho.",
  "horarios": {
   "seg": null,
   "ter": [
