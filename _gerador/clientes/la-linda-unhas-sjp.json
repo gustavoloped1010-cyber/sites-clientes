@@ -1,0 +1,83 @@
+{
+ "slug": "la-linda-unhas-sjp",
+ "nome": "La Linda Unhas",
+ "categoria": "Esmalteria",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Afonso Pena",
+ "endereco": "R. Alm. Alexandrino, 1931 - Afonso Pena, São José dos Pinhais - PR, 83045-210",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcfbea4f27cdd5:0x20af44cae8d2edbd",
+ "whatsapp": "5541987675019",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 71,
+ "slogan": "Nota 4,9 no Google. Marque suas unhas online, de terça a sábado.",
+ "sobre": "Esmalteria no Afonso Pena, em São José dos Pinhais, com atendimento de qualidade.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:30"
+  ],
+  "qua": [
+   "09:00",
+   "18:30"
+  ],
+  "qui": [
+   "09:00",
+   "18:30"
+  ],
+  "sex": [
+   "09:00",
+   "18:30"
+  ],
+  "sab": [
+   "09:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdV6k8WszFr7tXnuVq_yqJbQe9hmXNyu_RepbJ4KvOk_FgspEE86e_6xjiCGzAWexNRRly6FYR8Oq2ONbI2iL3tJG2gStS64xs4b7Fh5i5PT3TKyfhRGYjTfQGCdBhXD5qSnOlyvw=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "lalinda",
+  "senha_demo": "demo2730"
+ }
+}

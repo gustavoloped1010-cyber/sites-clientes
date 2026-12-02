@@ -1,0 +1,86 @@
+{
+ "slug": "vanessa-marra-nails-sjp",
+ "nome": "Studio Nails Vanessa Marra",
+ "categoria": "Manicure",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Paulino de Siqueira Cortês, 2075 - Centro, São José dos Pinhais - PR, 83030-370",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcfb16e8c878d3:0xa3cbbf9cf7969e72",
+ "whatsapp": "5541997778773",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 50,
+ "slogan": "Nota 5,0 no Google. Agende suas unhas online, de segunda a sábado.",
+ "sobre": "Studio de unhas no Centro de São José dos Pinhais, com hora marcada.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfXGDaLBH-BVoccJG_-S7eqdgkV053jo4y6wKXvCnI6mEjujUV0qS-50sxvmJvzCAct4FPQUiH75zx486plMeup4TWR025yaAbovvyMGNU8IeLGW_qbDxSSdgnuHnedY9sHBVGXcw_s--sz=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "vanessamarra",
+  "senha_demo": "demo8222"
+ }
+}

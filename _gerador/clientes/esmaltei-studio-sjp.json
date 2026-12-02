@@ -1,0 +1,83 @@
+{
+ "slug": "esmaltei-studio-sjp",
+ "nome": "Esmaltei Studio",
+ "categoria": "Esmalteria",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Santo Antônio",
+ "endereco": "R. Francisco Dal Negro, 3991 - 2º andar - Santo Antônio, São José dos Pinhais - PR, 83025-320",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf9889f0f90bb:0x6790251464b8cce0",
+ "whatsapp": "5541985313098",
+ "instagram": "https://www.instagram.com/esmalteistudio",
+ "nota": 5.0,
+ "avaliacoes": 43,
+ "slogan": "Nota 5,0 no Google. Agende online, de terça a sábado.",
+ "sobre": "Esmalteria no Santo Antônio, em São José dos Pinhais, com unhas impecáveis.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdqdqR4oCcugPd-X0Wh2bPy_tivq-dffMyhWx178Q8m7L5hwpVB0EFMV8kPvG0lPr5P1gTFFwCHE8YviVGa-m3V6eLq0gbBL0RP9MEooi3_G3r3cckEaVakS5kCTX8QYSXV5UjBtmL3npT2=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "esmaltei",
+  "senha_demo": "demo1694"
+ }
+}

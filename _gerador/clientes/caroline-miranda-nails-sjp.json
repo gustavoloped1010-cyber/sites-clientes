@@ -1,0 +1,83 @@
+{
+ "slug": "caroline-miranda-nails-sjp",
+ "nome": "Caroline Miranda Nail Designer",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. XV de Novembro, 1634 - Sl 03 - Centro, São José dos Pinhais - PR, 83005-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dc599d5d773197:0xc81f61bbd50f111d",
+ "whatsapp": "5541998031524",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 43,
+ "slogan": "Nota 4,9 no Google. Agende suas unhas online, inclusive aos sábados.",
+ "sobre": "Nail designer no Centro de São José dos Pinhais, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfIAWzqDazRG0LPlQsrWCwSPsfeMxC0HgH4udSNC8hUBaEk6fXt9J-gSQh183DotHZX7lrzMais8KajJ_QVuuVvPUxWRc0Unx1kaJRqzpM7SdkWOdM9r98XksbardDrXzQdfDo=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "carolinemiranda",
+  "senha_demo": "demo9604"
+ }
+}

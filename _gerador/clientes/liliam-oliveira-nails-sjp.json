@@ -1,0 +1,86 @@
+{
+ "slug": "liliam-oliveira-nails-sjp",
+ "nome": "Liliam Oliveira Nail Designer",
+ "categoria": "Manicure e sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Ten. Djalma Dutra, 325 - Centro, São José dos Pinhais - PR, 83005-360",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf17bc54f77a7:0x9fd0810a3d791015",
+ "whatsapp": "5541997578952",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 164,
+ "slogan": "Nota 5,0 com 164 avaliações. Agende online, das 7h30 às 21h.",
+ "sobre": "Manicure, pedicure e design de sobrancelhas no Centro de São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "07:30",
+   "21:00"
+  ],
+  "ter": [
+   "07:30",
+   "21:00"
+  ],
+  "qua": [
+   "07:30",
+   "21:00"
+  ],
+  "qui": [
+   "07:30",
+   "21:00"
+  ],
+  "sex": [
+   "07:30",
+   "21:00"
+  ],
+  "sab": [
+   "07:30",
+   "21:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfArGhe5gCh78QD_Vdeh6c2kN7aZVhY6qXLp9PD02FZda29S9npglOL3R-Zij2zkXdeVehetjN5JrtvMAszq7cRJdJ5P9Ptec5gIPAJOKQKGeI7HynKu8Uo5Q3CG927Z_y7t37dIsn69uF-=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "liliamoliveira",
+  "senha_demo": "demo4488"
+ }
+}
