@@ -1,0 +1,86 @@
+{
+ "slug": "kelly-cristina-nails-cascavel",
+ "nome": "Kelly Cristina Nails Designer",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Loteamento Florais",
+ "endereco": "R. das Perdizes, 1012 - Loteamento Florais, Cascavel - PR, 85814-515",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d326f4145df3:0x675db34a411bacfb",
+ "whatsapp": "5545999436186",
+ "instagram": "https://www.instagram.com/kellycattaneo2",
+ "nota": 5.0,
+ "avaliacoes": 33,
+ "slogan": "Nota 5,0 no Google. Agende suas unhas online, de segunda a sábado.",
+ "sobre": "Nail designer no Loteamento Florais, em Cascavel, com atendimento caprichado e hora marcada.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:30"
+  ],
+  "ter": [
+   "09:00",
+   "18:30"
+  ],
+  "qua": [
+   "09:00",
+   "18:30"
+  ],
+  "qui": [
+   "09:00",
+   "18:30"
+  ],
+  "sex": [
+   "09:00",
+   "18:30"
+  ],
+  "sab": [
+   "09:00",
+   "18:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdEhtONn2QWHtqhZTOu_HtSGBfe4Kk2b_Ie_jENWg0MYkjv1TBwDbq6rTFsEyiK44I-_StGPSY2HNZwbRkofNbATfWYtARFPKXIZwxtRXBNroRkXdaaASgfa8l9M25s4JWtItaznGo3sHk=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "kellycristina",
+  "senha_demo": "demo5443"
+ }
+}

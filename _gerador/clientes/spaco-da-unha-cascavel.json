@@ -1,0 +1,83 @@
+{
+ "slug": "spaco-da-unha-cascavel",
+ "nome": "Spaço da Unha",
+ "categoria": "Esmalteria",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Coqueiral",
+ "endereco": "R. das Palmeiras, 3441 - Coqueiral, Cascavel - PR, 85807-020",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d7cbd14f155f:0xc85fe405a8c71aa3",
+ "whatsapp": "5545998074519",
+ "instagram": "",
+ "nota": 4.8,
+ "avaliacoes": 150,
+ "slogan": "Nota 4,8 com 150 avaliações. Marque suas unhas online, até as 22h.",
+ "sobre": "Esmalteria no Coqueiral, em Cascavel, com horário estendido e atendimento de qualidade.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "22:00"
+  ],
+  "qua": [
+   "08:00",
+   "22:00"
+  ],
+  "qui": [
+   "08:00",
+   "22:00"
+  ],
+  "sex": [
+   "08:00",
+   "22:00"
+  ],
+  "sab": [
+   "08:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfmHVHReE2pLv0g1SV7SENKiUKZZw81-p7BpfrJOsXqTzry7I3YxxXdrS0mypJSwpn-v5miYjHWqiCCDt-7SUZA1PevivGcCeEERj2ARDlGX2X6Xo7q8zJEP4Zza4hD5IZpfhzErkV-rXFa=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "spacodaunha",
+  "senha_demo": "demo6345"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "studio-michelli-almeida-cascavel",
+ "nome": "Studio Michelli Almeida",
+ "categoria": "Estúdio de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Parque São Paulo",
+ "endereco": "R. Souza Naves, 1829 - Parque São Paulo, Cascavel - PR, 85803-770",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d527b0e8276f:0x5769e4dcf88b5f1f",
+ "whatsapp": "5545991365490",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 33,
+ "slogan": "Nota 4,9 no Google. Agende online, inclusive sábado de manhã.",
+ "sobre": "Studio de beleza no Parque São Paulo, em Cascavel, com unhas e cuidados com hora marcada.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcO1QT0Yk14nG6iNmQQNuplykAJPUoh2NXtVkrauWDCIoy1ZIiLaWHKcM0-6KPKP4W6Yx0gV-h3Yfhdu7fOOSuoHBTxeqt3IquCYNBKyD3BuZTXsSeYsF9cM4TJg8uRdyP8W319VBKNQ2yb=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "michellialmeida",
+  "senha_demo": "demo1070"
+ }
+}
