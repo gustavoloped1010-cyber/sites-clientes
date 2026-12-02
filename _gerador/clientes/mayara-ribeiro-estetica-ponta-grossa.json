@@ -1,0 +1,84 @@
+{
+ "slug": "mayara-ribeiro-estetica-ponta-grossa",
+ "nome": "Mayara Ribeiro Estética",
+ "categoria": "Sobrancelhas e estética",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Centro",
+ "endereco": "Edifício Cesconeto - R. Balduíno Taques, 1880 - Sala 202 - Centro, Ponta Grossa - PR, 84010-050",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e81b4c1e8ab7d9:0x725005ec3056954c",
+ "whatsapp": "5542999042091",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 48,
+ "slogan": "Nota 5,0 no Google. Agende sua sobrancelha online, inclusive aos sábados.",
+ "sobre": "Estética e sobrancelhas no Centro de Ponta Grossa, com atendimento cuidadoso e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Micropigmentação de sobrancelha",
+   "preco": 450,
+   "duracao": 120,
+   "descricao": "Avaliação inclusa."
+  },
+  {
+   "nome": "Buço (cera)",
+   "preco": 20,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdGyPB-ZRraqKmqz1n9G8yGE4RZjJ8ZOi6PFa_6mmE_1o-IQ8KQKekfVEph7Xt40YCpzfhZtfpfiZ7SfDdXMiCQDTQMhxeR8eZ8VAgJP7NRFj2zLHuGtoNEY9-BNkNVw3wQRuQYzpEbk0U=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "mayararibeiro",
+  "senha_demo": "demo2268"
+ }
+}

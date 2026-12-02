@@ -1,0 +1,87 @@
+{
+ "slug": "cristiane-carvalho-sobrancelhas-ponta-grossa",
+ "nome": "Cristiane Carvalho Sobrancelhas",
+ "categoria": "Micropigmentação e sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Contorno",
+ "endereco": "R. Nicolau Kluppel Neto, 1112 - interfone 3 - Contorno, Ponta Grossa - PR, 84061-370",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e811a8676f5cd5:0xd02f8b6005d3733d",
+ "whatsapp": "5542998259990",
+ "instagram": "http://www.instagram.com/_criscarvalhosobrancelhas",
+ "nota": 5.0,
+ "avaliacoes": 60,
+ "slogan": "Nota 5,0 no Google. Marque sua sobrancelha online, até as 20h.",
+ "sobre": "Micropigmentação e design de sobrancelhas no Contorno, com técnica e cuidado em cada detalhe.",
+ "horarios": {
+  "seg": [
+   "13:00",
+   "20:00"
+  ],
+  "ter": [
+   "13:00",
+   "20:00"
+  ],
+  "qua": [
+   "13:00",
+   "20:00"
+  ],
+  "qui": [
+   "13:00",
+   "20:00"
+  ],
+  "sex": [
+   "12:30",
+   "20:00"
+  ],
+  "sab": [
+   "10:00",
+   "16:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Micropigmentação de sobrancelha",
+   "preco": 450,
+   "duracao": 120,
+   "descricao": "Avaliação inclusa."
+  },
+  {
+   "nome": "Buço (cera)",
+   "preco": 20,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLes2er5EiZimudMLJ-T-Vo_LX6zIMmI8NnthPqyeAabC_GYzVdRhncasXOyGRuEdJYq76NOwpYwo2VcrGF7xNzRjw2axqUuwwHnbdm-Dk0XdHmSoZvCJTaW0C60qbIaB5WbDbf1=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "criscarvalho",
+  "senha_demo": "demo7524"
+ }
+}

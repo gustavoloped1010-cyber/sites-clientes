@@ -1,0 +1,84 @@
+{
+ "slug": "rosas-beauty-ponta-grossa",
+ "nome": "Rosas Beauty",
+ "categoria": "Sobrancelhas e lash lifting",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Olarias",
+ "endereco": "R. Ermelino de Leão, 1926 - Olarias, Ponta Grossa - PR, 84035-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e81a5b99ef0b91:0x400d1f88bc55c60e",
+ "whatsapp": "5542991292866",
+ "instagram": "https://www.instagram.com/isarosas.beauty",
+ "nota": 4.9,
+ "avaliacoes": 32,
+ "slogan": "Nota 4,9 no Google. Sobrancelha e lash lifting com horário marcado online.",
+ "sobre": "Sobrancelhas e lash lifting em Olarias, com atendimento personalizado da Isa.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  },
+  {
+   "nome": "Brow lamination",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Micropigmentação de sobrancelha",
+   "preco": 450,
+   "duracao": 120,
+   "descricao": "Avaliação inclusa."
+  },
+  {
+   "nome": "Buço (cera)",
+   "preco": 20,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcwYv5tdYBt_0XG8VAYQ8VR7_T5CF_9TJ1a3_tOd61gQfjUz-7gsOm412iqF4QhYXyaAdgIchTCka2xzveKPgGqG8A4rcZVUfWgCo_0X7zporNK8rO2gS5Oqa2yIzHaRYWJFvy1Ec2QwfaP=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "rosasbeauty",
+  "senha_demo": "demo9723"
+ }
+}
