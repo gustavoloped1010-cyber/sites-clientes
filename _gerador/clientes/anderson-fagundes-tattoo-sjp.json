@@ -1,0 +1,87 @@
+{
+ "slug": "anderson-fagundes-tattoo-sjp",
+ "nome": "Anderson Fagundes Tattoo",
+ "categoria": "Estúdio de tatuagem",
+ "tema": "tattoo",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Guatupê",
+ "endereco": "Av. Tomás Carmeliano de Miranda, 169 - Lj 01 - Guatupê, São José dos Pinhais - PR, 83060-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf1a634382a1d:0xb83db032f9eb63cf",
+ "whatsapp": "5541999473918",
+ "instagram": "https://www.instagram.com/andersonfagundestattoo",
+ "nota": 4.8,
+ "avaliacoes": 44,
+ "slogan": "Nota 4,8 no Google. Agende seu orçamento ou sessão online.",
+ "sobre": "Estúdio de tatuagem no Guatupê, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "10:00",
+   "20:00"
+  ],
+  "ter": [
+   "10:00",
+   "20:00"
+  ],
+  "qua": [
+   "10:00",
+   "20:00"
+  ],
+  "qui": [
+   "10:00",
+   "20:00"
+  ],
+  "sex": [
+   "10:00",
+   "20:00"
+  ],
+  "sab": [
+   "10:00",
+   "20:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Orçamento / avaliação",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Traga sua ideia ou referência."
+  },
+  {
+   "nome": "Tatuagem pequena (até 5 cm)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Tatuagem média",
+   "preco": 450,
+   "duracao": 180
+  },
+  {
+   "nome": "Sessão (projeto grande)",
+   "preco": 700,
+   "duracao": 300
+  },
+  {
+   "nome": "Retoque",
+   "preco": 100,
+   "duracao": 60
+  },
+  {
+   "nome": "Piercing (com joia básica)",
+   "preco": 80,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLf27SknBiZjHsuGsrCL1naN55tEgVRitm9ykkHlbgP8tWzXpCqnz2liLMdsbmm3XRuTM8bdwHIKc6ASULDTURVkKUy3abfMMiLPSUQx7JA7o2Fh7SOJHkODWSipT5p6Xo5LEkY2=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "andersonfagundes",
+  "senha_demo": "demo3082"
+ }
+}

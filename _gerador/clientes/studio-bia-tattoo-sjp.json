@@ -1,0 +1,90 @@
+{
+ "slug": "studio-bia-tattoo-sjp",
+ "nome": "Studio Bia Tattoo",
+ "categoria": "Estúdio de tatuagem e piercing",
+ "tema": "tattoo",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Afonso Pena",
+ "endereco": "R. Alm. Alexandrino, 531 - Lj 4 - Afonso Pena, São José dos Pinhais - PR, 83040-420",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf132ef33f053:0xd4d2e68585ce3e62",
+ "whatsapp": "5541987820977",
+ "instagram": "https://www.instagram.com/_biatattoo",
+ "nota": 5.0,
+ "avaliacoes": 34,
+ "slogan": "Nota 5,0 no Google. Agende sua tattoo ou piercing online, todos os dias.",
+ "sobre": "Estúdio de tatuagem e piercing no Afonso Pena, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "20:00"
+  ],
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "20:00"
+  ],
+  "dom": [
+   "09:00",
+   "20:00"
+  ]
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Orçamento / avaliação",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Traga sua ideia ou referência."
+  },
+  {
+   "nome": "Tatuagem pequena (até 5 cm)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Tatuagem média",
+   "preco": 450,
+   "duracao": 180
+  },
+  {
+   "nome": "Sessão (projeto grande)",
+   "preco": 700,
+   "duracao": 300
+  },
+  {
+   "nome": "Retoque",
+   "preco": 100,
+   "duracao": 60
+  },
+  {
+   "nome": "Piercing (com joia básica)",
+   "preco": 80,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfMyBiuS0qtvzOfIjZUFcF_i-P7ubNYgB_eOkKAxPYfN0XmQR_8giShv8dR3CwBKTaopchKVFNzJbEYIjd_WOVE4Q9SqQDMcvMVq-Vyeen5eRHA2nPs6CMNiTBYqz4SqCLjprQLVxdYErdY=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "biatattoo",
+  "senha_demo": "demo1661"
+ }
+}

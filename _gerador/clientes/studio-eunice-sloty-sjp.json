@@ -1,0 +1,84 @@
+{
+ "slug": "studio-eunice-sloty-sjp",
+ "nome": "Studio Eunice Sloty Depilação",
+ "categoria": "Depilação",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Cidade Jardim",
+ "endereco": "R. Aristides França, 877 - Cidade Jardim, São José dos Pinhais - PR, 83035-170",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcfb22ef5be619:0xf3ebea11eaff6d08",
+ "whatsapp": "5541995765135",
+ "instagram": "http://instagram.com/studioeunicesloty",
+ "nota": 5.0,
+ "avaliacoes": 219,
+ "slogan": "Nota 5,0 com 219 avaliações. Agende sua depilação online.",
+ "sobre": "Depilação a cera na Cidade Jardim, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:00"
+  ],
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Depilação perna inteira (cera)",
+   "preco": 60,
+   "duracao": 40
+  },
+  {
+   "nome": "Depilação virilha completa",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Depilação axila",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Buço / rosto",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Pacote perna + virilha + axila",
+   "preco": 110,
+   "duracao": 75
+  },
+  {
+   "nome": "Depilação masculina (costas/peito)",
+   "preco": 60,
+   "duracao": 40
+  }
+ ],
+ "fotos": [],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "eunicesloty",
+  "senha_demo": "demo9872"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "elaine-santos-tattoo-sjp",
+ "nome": "Elaine Santos Tattoo",
+ "categoria": "Estúdio de tatuagem",
+ "tema": "tattoo",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Cruzeiro",
+ "endereco": "R. Jovelina Claudino Buhrer, 60 - Cruzeiro, São José dos Pinhais - PR, 83010-272",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf70fef7800ef:0x7d8730acea3edab8",
+ "whatsapp": "5541992277912",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 126,
+ "slogan": "Nota 5,0 com 126 avaliações. Agende seu orçamento ou sessão online.",
+ "sobre": "Estúdio de tatuagem no Cruzeiro, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "22:30"
+  ],
+  "ter": [
+   "08:00",
+   "22:30"
+  ],
+  "qua": [
+   "08:00",
+   "22:30"
+  ],
+  "qui": [
+   "08:00",
+   "22:30"
+  ],
+  "sex": [
+   "08:00",
+   "17:00"
+  ],
+  "sab": [
+   "08:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Orçamento / avaliação",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Traga sua ideia ou referência."
+  },
+  {
+   "nome": "Tatuagem pequena (até 5 cm)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Tatuagem média",
+   "preco": 450,
+   "duracao": 180
+  },
+  {
+   "nome": "Sessão (projeto grande)",
+   "preco": 700,
+   "duracao": 300
+  },
+  {
+   "nome": "Retoque",
+   "preco": 100,
+   "duracao": 60
+  },
+  {
+   "nome": "Piercing (com joia básica)",
+   "preco": 80,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfhll7ucjGqRXh7V2U-MmDVoteJC_C4PsW3gQjHRlua4e-dw0MfUSEMiS3qcCUEW8vbqvSR8oxAjx76o-A2ld6jlSaHKfRGaEPlwUzOre9mqqVQ_30enx4qTdF4lW4sGo_UPTHfoUw9z9aC=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "elainesantos",
+  "senha_demo": "demo6417"
+ }
+}

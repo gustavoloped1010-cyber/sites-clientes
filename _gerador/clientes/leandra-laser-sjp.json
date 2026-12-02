@@ -1,0 +1,86 @@
+{
+ "slug": "leandra-laser-sjp",
+ "nome": "Leandra Laser",
+ "categoria": "Depilação a laser",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Cidade Jardim",
+ "endereco": "R. Lílian Viana de Araújo, 262 - Lj 01 - Cidade Jardim, São José dos Pinhais - PR, 83035-120",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcfbce2f11e709:0x3b23027db3e6dc72",
+ "whatsapp": "5541998361899",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 45,
+ "slogan": "Nota 5,0 no Google. Agende sua sessão de laser online.",
+ "sobre": "Depilação a laser na Cidade Jardim, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "10:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Laser axilas (sessão)",
+   "preco": 80,
+   "duracao": 20
+  },
+  {
+   "nome": "Laser virilha completa (sessão)",
+   "preco": 150,
+   "duracao": 30
+  },
+  {
+   "nome": "Laser buço (sessão)",
+   "preco": 60,
+   "duracao": 15
+  },
+  {
+   "nome": "Laser perna inteira (sessão)",
+   "preco": 250,
+   "duracao": 45
+  },
+  {
+   "nome": "Avaliação gratuita",
+   "preco": 0,
+   "duracao": 20
+  },
+  {
+   "nome": "Depilação a cera (perna inteira)",
+   "preco": 60,
+   "duracao": 40
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcyw-H2EMFHDvCCVNUyzJ76b1wUzroN6i084MOWaDBU8mjoseEssryP38Z8L8Io4230qGDRQNv_r7iRT0Gfr8J2uvrQXuxou05zL4nDcPKZfO8doHhYdVDC1ivCYLOswtpSiYaoSGTkiod8=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "leandralaser",
+  "senha_demo": "demo3745"
+ }
+}
