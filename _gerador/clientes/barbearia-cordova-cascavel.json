@@ -1,0 +1,81 @@
+{
+ "slug": "barbearia-cordova-cascavel",
+ "nome": "Barbearia Cordova",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Neva",
+ "endereco": "R. Cuiabá, 3440 - Neva, Cascavel - PR, 85802-030",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d4265a414989:0x7c37532b3007034c",
+ "whatsapp": "5545998223969",
+ "instagram": "",
+ "nota": 4.8,
+ "avaliacoes": 77,
+ "slogan": "Nota 4,8 no Google. Agende seu corte online, até as 20h, inclusive sábado.",
+ "sobre": "Barbearia no Neva, em Cascavel, com corte e barba no capricho e horário marcado.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:30"
+  ],
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "20:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 30,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLes2qt3ABnlArWkIurTOGnH22P_j08lMqhKdgErsFwa48l4Cwoaq13G1J-ZIgPxo6ORsJFpx6Yh-JgNVGbUQWY3soQXwFssYflUKfTHDwqZk9V1kyFuDIhzUNVmnGoEtnR2AWk7=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "barbeariacordova",
+  "senha_demo": "demo7959"
+ }
+}
