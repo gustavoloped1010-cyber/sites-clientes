@@ -1,0 +1,86 @@
+{
+ "slug": "studio-karol-perin-cascavel",
+ "nome": "Studio Karol Perin",
+ "categoria": "Cílios e sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Santa Cruz",
+ "endereco": "R. Xavantes, 482 - Santa Cruz, Cascavel - PR, 85806-020",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d7ff460bf8a9:0x45a5fc701c034311",
+ "whatsapp": "5545998370826",
+ "instagram": "https://www.instagram.com/karol.perin.5/",
+ "nota": 5.0,
+ "avaliacoes": 77,
+ "slogan": "Nota 5,0 com 77 avaliações. Agende cílios e sobrancelhas online.",
+ "sobre": "Studio de cílios e sobrancelhas no Santa Cruz, em Cascavel.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão de cílios – fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Extensão de cílios – volume brasileiro",
+   "preco": 170,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção de cílios",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfiy58Y5NW7DBf4AZchnbGW3QzaUILj_8RsKNPdKxfz7ZCnjkpgKLYO7A90hjMZFtfvTgYakb4SLJoIg7B0L49HeNwSbbuusSV6T93KU2vF1z0rwDShnN4fjOuA4c4Tgb-aot7O=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "karolperin",
+  "senha_demo": "demo7066"
+ }
+}

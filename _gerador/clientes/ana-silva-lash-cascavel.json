@@ -1,0 +1,86 @@
+{
+ "slug": "ana-silva-lash-cascavel",
+ "nome": "Ana Silva Lash Designer",
+ "categoria": "Studio de cílios",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Cancelli",
+ "endereco": "R. Manaus, 3229 - Cancelli, Cascavel - PR, 85811-030",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d188c70e4b07:0xd0987ef91fdff2f",
+ "whatsapp": "5545991550903",
+ "instagram": "https://instagram.com/anasilvaextensaocilios",
+ "nota": 5.0,
+ "avaliacoes": 45,
+ "slogan": "Nota 5,0 no Google. Marque sua extensão de cílios online.",
+ "sobre": "Studio de extensão de cílios no Cancelli, em Cascavel, com atendimento personalizado.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão de cílios – fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Extensão de cílios – volume brasileiro",
+   "preco": 170,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção de cílios",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdgvD0plG6ladj3KwpeZjP9KOM8mgt-lg8W0jbr14IDkBSFF-h004ffP5V7mAqil4GaS-dJdMuPo1Lvmq4uUIwg_Ae5lqM2s2gjGSFj0zXOhGKUB2xZfoFb7sQl78qw05XMPd4=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "anasilvalash",
+  "senha_demo": "demo2094"
+ }
+}

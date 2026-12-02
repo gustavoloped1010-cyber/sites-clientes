@@ -1,0 +1,83 @@
+{
+ "slug": "studio-luana-milani-cascavel",
+ "nome": "Studio Luana Milani",
+ "categoria": "Extensão de cílios",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Coqueiral",
+ "endereco": "Av. Brasil, 9155 - Coqueiral, Cascavel - PR, 85807-030",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d7dd4a1473d5:0x129bdb1671ddaaec",
+ "whatsapp": "5545999871681",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 43,
+ "slogan": "Nota 5,0 no Google. Agende sua extensão de cílios online, até 20h30.",
+ "sobre": "Studio de extensão de cílios no Coqueiral, em Cascavel.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "20:30"
+  ],
+  "qua": [
+   "08:00",
+   "20:30"
+  ],
+  "qui": [
+   "08:00",
+   "20:30"
+  ],
+  "sex": [
+   "08:00",
+   "20:30"
+  ],
+  "sab": [
+   "08:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão de cílios – fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Extensão de cílios – volume brasileiro",
+   "preco": 170,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção de cílios",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdFlYcf3ynrm-54HtZtw_HCDNSHQaaLTOAV7PpCifisuqAUvfuS8XRdPajJ4oVXihr2CaZAUE67w6cLrgqmnVFnHfSTO9uBQUBkplSwQBrou2s8sbO3KlAfFWYc4RwS7wlYN8f8-_jEO8U=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "luanamilani",
+  "senha_demo": "demo2275"
+ }
+}

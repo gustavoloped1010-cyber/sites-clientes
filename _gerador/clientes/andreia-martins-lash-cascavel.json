@@ -1,0 +1,86 @@
+{
+ "slug": "andreia-martins-lash-cascavel",
+ "nome": "Andréia Martins Lash Designer",
+ "categoria": "Lash designer e sobrancelhas",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Cascavel",
+ "bairro": "Jardim União",
+ "endereco": "R. Mauro Tolentino, 164 - Jardim União, Cascavel - PR, 85817-270",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94f3d589060735fd:0x5317d02ba57b8a36",
+ "whatsapp": "5545999742439",
+ "instagram": "https://www.instagram.com/andreiamartinslashdesigner/",
+ "nota": 5.0,
+ "avaliacoes": 50,
+ "slogan": "Nota 5,0 no Google. Agende seus cílios online, até as 22h.",
+ "sobre": "Lash designer e sobrancelhas no Jardim União, em Cascavel, com horários flexíveis.",
+ "horarios": {
+  "seg": [
+   "13:00",
+   "22:00"
+  ],
+  "ter": [
+   "07:30",
+   "22:00"
+  ],
+  "qua": [
+   "07:30",
+   "22:00"
+  ],
+  "qui": [
+   "07:30",
+   "22:00"
+  ],
+  "sex": [
+   "07:30",
+   "22:00"
+  ],
+  "sab": [
+   "07:30",
+   "20:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Extensão de cílios – fio a fio",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Extensão de cílios – volume brasileiro",
+   "preco": 170,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção de cílios",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Lash lifting",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Design de sobrancelha",
+   "preco": 40,
+   "duracao": 40
+  },
+  {
+   "nome": "Design com henna",
+   "preco": 55,
+   "duracao": 50
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeUzVEpTXMvnorueYBS4AkhDERrA1rRvbIXVYF2vKvaQreH7Bur_GNjSEeC0nzk9aXXfBxaRbSVL8X_9GJLDu_mjzFs0nlWEN84Hke36_bUdQXW29UWt-eszUhjE7eigWXdoe2x6MKfoUZL=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "andreiamartins",
+  "senha_demo": "demo3864"
+ }
+}
