@@ -1,0 +1,84 @@
+{
+ "slug": "pitilicos-banho-e-tosa-sjp",
+ "nome": "Pitilicos Banho e Tosa",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Quissisana",
+ "endereco": "R. Giocondo Dall Stella, 748 - Quissisana, São José dos Pinhais - PR, 83085-050",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf7007c01dc8b:0xa6b4b9675764fc3b",
+ "whatsapp": "5541992059699",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 64,
+ "slogan": "Nota 5,0 com 64 avaliações. Marque o banho e tosa do seu pet online.",
+ "sobre": "Banho e tosa no Quissisana, com atendimento cuidadoso e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:30",
+   "17:00"
+  ],
+  "qua": [
+   "08:30",
+   "17:00"
+  ],
+  "qui": [
+   "08:30",
+   "17:00"
+  ],
+  "sex": [
+   "08:30",
+   "17:00"
+  ],
+  "sab": [
+   "08:30",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdKRntPIICJqX3vsVzQPpT3CcIceabEt7J1s-DrfIlvmvDHGfhPz5buvlCtghWPx57O8neoBmbFNWTaqWCgmcUddra1srCak-kKO7sHpLsYoE6IHD-IDDxlQoWBNwLcOKIqkwLnrg=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "pitilicos",
+  "senha_demo": "demo1570"
+ }
+}

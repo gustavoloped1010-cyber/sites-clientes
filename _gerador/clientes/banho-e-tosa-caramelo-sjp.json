@@ -1,0 +1,87 @@
+{
+ "slug": "banho-e-tosa-caramelo-sjp",
+ "nome": "Banho e Tosa Caramelo",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Pedro Moro",
+ "endereco": "R. José Luciano, 631 - Pedro Moro, São José dos Pinhais - PR, 83020-130",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf7e250567d5b:0x1a88b02c2e07da39",
+ "whatsapp": "5541996298678",
+ "instagram": "https://www.instagram.com/_banhoetosacaramelo",
+ "nota": 5.0,
+ "avaliacoes": 42,
+ "slogan": "Nota 5,0 no Google. Agende o banho do seu pet online, de segunda a sábado.",
+ "sobre": "Banho e tosa no Pedro Moro, com carinho e atenção com cada pet.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLc6k5JBkG7W1ZQ-TXcASIHzVgoUQXUoBdoC21kTYN72zuSd0-O5B1r-8P2C_GZ7z5IoSt9jT9dZPSqWoEvUSMEiDtuRXPpFIgppX3z949lYXd5jHEfXQtARWZY-Bus0XwHnQGwrnHqipLWc=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "caramelopet",
+  "senha_demo": "demo1370"
+ }
+}

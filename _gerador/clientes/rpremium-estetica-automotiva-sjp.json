@@ -1,0 +1,87 @@
+{
+ "slug": "rpremium-estetica-automotiva-sjp",
+ "nome": "RPremium Estética Automotiva",
+ "categoria": "Estética automotiva e lava car",
+ "tema": "auto",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Costeira",
+ "endereco": "R. São Salvador, 58 - Costeira, São José dos Pinhais - PR, 83015-220",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf125160b7c0d:0x5c4cd729ea834be3",
+ "whatsapp": "5543991300259",
+ "instagram": "https://www.instagram.com/r.premium.jac",
+ "nota": 4.9,
+ "avaliacoes": 53,
+ "slogan": "Nota 4,9 no Google. Agende a lavagem do seu carro online, de segunda a sábado.",
+ "sobre": "Estética automotiva e lava car na Costeira, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Lavagem simples",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem completa (interna + externa)",
+   "preco": 100,
+   "duracao": 120
+  },
+  {
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
+  },
+  {
+   "nome": "Polimento",
+   "preco": 350,
+   "duracao": 300
+  },
+  {
+   "nome": "Vitrificação",
+   "preco": 800,
+   "duracao": 480,
+   "descricao": "Avaliação no local."
+  },
+  {
+   "nome": "Cristalização de vidros",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLd9Cko6DaK0qqFrj63bWcb1Mtev68KqDR-tidMQcSMHN-caAWMc-Xg52laJ7KH2cvsYzmMgBGV-liAGcPYMDTnIwpK0G6toD9WbMdLWTBxeLb2vGByvZwNjsZWHUSpbxU1qy5tVK0KTbXs=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "rpremium",
+  "senha_demo": "demo1919"
+ }
+}

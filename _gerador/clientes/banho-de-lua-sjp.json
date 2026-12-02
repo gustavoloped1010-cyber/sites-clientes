@@ -1,0 +1,87 @@
+{
+ "slug": "banho-de-lua-sjp",
+ "nome": "Banho de Lua",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "São Cristóvão",
+ "endereco": "R. Germano Schlogel, 20 - Lj 03 - São Cristóvão, São José dos Pinhais - PR, 83040-190",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf1f52ec4e705:0x690a6f42a1d62587",
+ "whatsapp": "5541997460701",
+ "instagram": "https://www.instagram.com/banhodeluaoficial",
+ "nota": 5.0,
+ "avaliacoes": 54,
+ "slogan": "Nota 5,0 no Google. Agende o banho do seu pet online, até aos domingos.",
+ "sobre": "Banho e tosa no São Cristóvão, aberto também aos fins de semana.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "20:00"
+  ],
+  "dom": [
+   "10:00",
+   "18:00"
+  ]
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfSQ_iw2rSYlKlcfQ4vXdU7AJBD65w_a3H9iRb3lkaSUCnTd3r_F0pthjaiu-JnEAGAwrYvWx1eSbUva9OO38CzShenqv7GNDLBkn2jpSh2qX1gnyq9A2uW1M1m0wzTxotGiWk2=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "banhodelua",
+  "senha_demo": "demo3782"
+ }
+}

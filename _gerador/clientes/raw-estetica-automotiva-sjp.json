@@ -1,0 +1,87 @@
+{
+ "slug": "raw-estetica-automotiva-sjp",
+ "nome": "RAW Estética Automotiva",
+ "categoria": "Estética automotiva e lava car",
+ "tema": "auto",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Cap. Tobias Pereira da Cruz, 1800 - Centro, São José dos Pinhais - PR, 83005-430",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf745bb449649:0x47ce8424d278eba5",
+ "whatsapp": "5541998045537",
+ "instagram": "https://www.instagram.com/rawcardetail",
+ "nota": 4.9,
+ "avaliacoes": 41,
+ "slogan": "Nota 4,9 no Google. Agende a lavagem do seu carro online, sem fila.",
+ "sobre": "Estética automotiva e lava car no Centro de São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Lavagem simples",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem completa (interna + externa)",
+   "preco": 100,
+   "duracao": 120
+  },
+  {
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
+  },
+  {
+   "nome": "Polimento",
+   "preco": 350,
+   "duracao": 300
+  },
+  {
+   "nome": "Vitrificação",
+   "preco": 800,
+   "duracao": 480,
+   "descricao": "Avaliação no local."
+  },
+  {
+   "nome": "Cristalização de vidros",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfrYYcoRogIfsE21Bi3fjRUEMp-RDvOSQ5n7bnUAgpRgEo_NQLfU2FwnsGR5IMtRQjdxGWauSg1iG3bKVWFrBk63fJbPAoyOsNdtGxFvmewDw7xYVIqEHB3IsoBCkMxkAa_18pPlRgiRBg=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "rawdetail",
+  "senha_demo": "demo9473"
+ }
+}

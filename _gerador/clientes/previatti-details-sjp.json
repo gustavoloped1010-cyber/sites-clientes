@@ -1,0 +1,87 @@
+{
+ "slug": "previatti-details-sjp",
+ "nome": "Previatti Details",
+ "categoria": "Estética automotiva",
+ "tema": "auto",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Zacarias",
+ "endereco": "R. Faustino Sabotta, 1822 - Zacarias, São José dos Pinhais - PR, 83020-830",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf98eaa5d6e09:0x28a82fc39dc56c03",
+ "whatsapp": "5541974008893",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 38,
+ "slogan": "Nota 5,0 no Google. Agende a estética do seu carro online.",
+ "sobre": "Estética automotiva no Zacarias, com acabamento de detalhe.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "17:30"
+  ],
+  "ter": [
+   "09:00",
+   "17:30"
+  ],
+  "qua": [
+   "09:00",
+   "17:30"
+  ],
+  "qui": [
+   "09:00",
+   "17:30"
+  ],
+  "sex": [
+   "09:00",
+   "17:30"
+  ],
+  "sab": [
+   "09:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Lavagem simples",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem completa (interna + externa)",
+   "preco": 100,
+   "duracao": 120
+  },
+  {
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
+  },
+  {
+   "nome": "Polimento",
+   "preco": 350,
+   "duracao": 300
+  },
+  {
+   "nome": "Vitrificação",
+   "preco": 800,
+   "duracao": 480,
+   "descricao": "Avaliação no local."
+  },
+  {
+   "nome": "Cristalização de vidros",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfhGlfQbKpLaIgY10-xSlVU2yKLBteAFBFpWgGZtAye_GaNNeQOL7hEwMVQ5tauEfYgtkqVw5Q9rCCZ5zncbG0rIsQPSI9LZE141TXlDwMiEBtIUi9Y7cijmYvq0_oXiZMy5lw92VnJypJG=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "previatti",
+  "senha_demo": "demo8090"
+ }
+}
