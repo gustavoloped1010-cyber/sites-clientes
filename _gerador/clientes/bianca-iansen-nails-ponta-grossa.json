@@ -1,0 +1,83 @@
+{
+ "slug": "bianca-iansen-nails-ponta-grossa",
+ "nome": "Bianca Iansen Nail Designer",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Centro",
+ "endereco": "R. Cel. Francisco Ribas, 1012 - Sl 2 - Centro, Ponta Grossa - PR, 84010-260",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e81bc2c586d68d:0xae88a8de5edb79d1",
+ "whatsapp": "5542998100346",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 34,
+ "slogan": "Unhas impecáveis no Centro de Ponta Grossa. Nota 5,0 no Google — agende online.",
+ "sobre": "Nail designer no Centro de Ponta Grossa, com atendimento caprichado e horário marcado.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeUdOSpAcYRbA1lXNV3OhQ6CEO1xXwWL61f0r5IJ14l7z2MlSSdhpK_ltwJxQAcpaET0Ku97ppV_GvlRhwJHU3biBEGZYIC8q3byTH3FJ-EGgF3QvQOvMOh3v0H90U5atWxf_8=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "biancaiansen",
+  "senha_demo": "demo5734"
+ }
+}

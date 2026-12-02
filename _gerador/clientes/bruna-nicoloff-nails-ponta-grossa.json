@@ -1,0 +1,83 @@
+{
+ "slug": "bruna-nicoloff-nails-ponta-grossa",
+ "nome": "Bruna Nicoloff Nail Designer",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Jardim Carvalho",
+ "endereco": "R. Francisco Célso Batista Rosas - Jardim Carvalho, Ponta Grossa - PR, 84043-450",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x69f346de72ee3d23:0x20899765341fa172",
+ "whatsapp": "5515996897148",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 41,
+ "slogan": "Nota 5,0 no Google. Agende a partir das 7h, direto pelo site.",
+ "sobre": "Nail designer no Jardim Carvalho, com atendimento desde cedo e hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "07:00",
+   "18:00"
+  ],
+  "qua": [
+   "07:00",
+   "18:00"
+  ],
+  "qui": [
+   "07:00",
+   "18:00"
+  ],
+  "sex": [
+   "07:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcJlwOxfiCs_wiecWiGPZ6KqG3eSOUFtp71UI3VwJxsdN7ATJ9eMfLbBosUcburaVDFuv4uwelMaTjOHAy-mOxq62EsTxH8TQnSkF9e80A65dedVNV5_Q0o08Ua0kxOPkqPOEI=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "brunanicoloff",
+  "senha_demo": "demo5529"
+ }
+}

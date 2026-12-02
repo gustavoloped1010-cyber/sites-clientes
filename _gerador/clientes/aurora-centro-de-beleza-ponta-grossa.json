@@ -1,0 +1,83 @@
+{
+ "slug": "aurora-centro-de-beleza-ponta-grossa",
+ "nome": "Aurora Centro de Beleza",
+ "categoria": "Centro de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Contorno",
+ "endereco": "R. Maria de Lourdes Ferreira, 57 - Contorno, Ponta Grossa - PR, 84060-868",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e811384183cfe3:0x6a54e96ce1824824",
+ "whatsapp": "5542988590660",
+ "instagram": "https://www.instagram.com/aurora.centrodebeleza",
+ "nota": 4.9,
+ "avaliacoes": 34,
+ "slogan": "Nota 4,9 no Google. Agende seu horário online, inclusive aos sábados.",
+ "sobre": "Centro de beleza da Lynda Fernandes, no Contorno: unhas e cuidados com hora marcada.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdi3oAS6ScqPWk3Xi49RsyKwlbEnU5cwrd4qOn2IpWX8GUbFI_xsEj1hCSj9T2O2Aju3S-i-Hw_x187IVFRfEs-bKHypfOxkc_t6FGXVKJDJyWLBs5BA2M7yf0KHnLE7pwGHhTYVw=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "aurorabeleza",
+  "senha_demo": "demo2399"
+ }
+}

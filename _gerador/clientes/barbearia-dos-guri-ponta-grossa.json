@@ -1,0 +1,81 @@
+{
+ "slug": "barbearia-dos-guri-ponta-grossa",
+ "nome": "Barbearia dos Guri",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Centro",
+ "endereco": "R. Ten. Hinon Silva, 70 - Centro, Ponta Grossa - PR, 84010-140",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e81b86b0c28339:0x2e4d697ca5ddd4c",
+ "whatsapp": "5542999516059",
+ "instagram": "http://www.instagram.com/barbearia_dos_guri2022",
+ "nota": 4.8,
+ "avaliacoes": 73,
+ "slogan": "Nota 4,8 no Google. Marque seu corte online, de segunda a sábado.",
+ "sobre": "Barbearia no Centro de Ponta Grossa, corte e barba com hora marcada.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:00"
+  ],
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 30,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdrf0RRtEOApvAZSkrVS6cwJUp_Qes9GiHi-rwnI-fLk1P4w3IVWBn9pyY_5jfoibou--jHwpy59seGyx6yslfgsHQ0Zi0-gjSd4zcHSGkV6f0t70Agxp-YVShEJe3CtYWDpDPjvfR0RGA=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "barbeariadosguri",
+  "senha_demo": "demo4046"
+ }
+}

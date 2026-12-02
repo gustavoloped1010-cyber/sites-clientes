@@ -1,0 +1,83 @@
+{
+ "slug": "unhas-grazi-ligoski-ponta-grossa",
+ "nome": "Unhas Grazi Ligoski",
+ "categoria": "Manicure",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Uvaranas",
+ "endereco": "Av. General Carlos Cavalcanti, 3701 - Uvaranas, Ponta Grossa - PR, 84030-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e81bb4761e7f07:0x11c5d08831e30ee5",
+ "whatsapp": "5542920000451",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 43,
+ "slogan": "Nota 5,0 no Google. Marque suas unhas online, até as 20h.",
+ "sobre": "Manicure e nail design em Uvaranas, com capricho em cada detalhe.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "16:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcKhiVAHJFzwf3wqW0opjaeq5IkXhW6_KrdfF4E2ryUjMyqow2RI-xs0lGGHeWZTQ9J78HBp6Tt69ZkNsV4xurC3ME6u1IMA9P8BfQgpXr-ygPREwl2sxVqDnbPwhgp4jXiqDbYtw=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "unhasgrazi",
+  "senha_demo": "demo8957"
+ }
+}

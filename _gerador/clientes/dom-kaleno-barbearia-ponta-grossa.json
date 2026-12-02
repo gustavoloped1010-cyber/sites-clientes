@@ -1,0 +1,81 @@
+{
+ "slug": "dom-kaleno-barbearia-ponta-grossa",
+ "nome": "Dom Kaleno Barbearia",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Ponta Grossa",
+ "bairro": "Chapada",
+ "endereco": "Av. Souza Naves, 2420 - Chapada, Ponta Grossa - PR, 84062-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e8176ff47970a3:0x1effe1e4945f4203",
+ "whatsapp": "5542998650937",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 177,
+ "slogan": "Nota 5,0 com 177 avaliações. Agende seu corte online, de segunda a sábado.",
+ "sobre": "Barbearia na Chapada com atendimento de respeito e horário marcado de verdade.",
+ "horarios": {
+  "seg": [
+   "09:30",
+   "20:00"
+  ],
+  "ter": [
+   "09:30",
+   "20:00"
+  ],
+  "qua": [
+   "09:30",
+   "20:00"
+  ],
+  "qui": [
+   "09:30",
+   "20:00"
+  ],
+  "sex": [
+   "09:30",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 30,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLc7B1dOmiD7b7PCvMUuXYEibs21Bt94DKYD9cGUbdDdYHmX9r5JjPyy-K672G3OHNwPLWzWLOnt-_wZqn8uYNNllIY_G8l32mR2fFCmVA-a5RJ2YLTBt9EHu5uNVzMLd8PDHZfKU3KlrSI=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "domkaleno",
+  "senha_demo": "demo9957"
+ }
+}
