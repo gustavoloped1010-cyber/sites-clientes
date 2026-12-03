@@ -1,0 +1,86 @@
+{
+ "slug": "cinthia-simpson-podologia-colombo",
+ "nome": "Cinthia Simpson Podologia",
+ "categoria": "Podologia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Guaraituba",
+ "endereco": "R. Carlos Francisco Prochaska, 46 - Guaraituba, Colombo - PR, 83407-370",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce9bb589d4e4b:0x7f6ff80c0eeb4124",
+ "whatsapp": "5541995782770",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 53,
+ "slogan": "Nota 5,0 no Google. Agende sua podologia online.",
+ "sobre": "Podologia no Guaraituba, em Colombo.",
+ "horarios": {
+  "seg": [
+   "14:00",
+   "17:00"
+  ],
+  "ter": [
+   "10:00",
+   "17:00"
+  ],
+  "qua": [
+   "10:00",
+   "18:30"
+  ],
+  "qui": [
+   "14:00",
+   "17:00"
+  ],
+  "sex": [
+   "10:00",
+   "18:30"
+  ],
+  "sab": [
+   "16:30",
+   "19:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Podologia completa",
+   "preco": 90,
+   "duracao": 60
+  },
+  {
+   "nome": "Tratamento de unha encravada",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Remoção de calos e calosidades",
+   "preco": 80,
+   "duracao": 45
+  },
+  {
+   "nome": "Tratamento de micose (sessão)",
+   "preco": 100,
+   "duracao": 45
+  },
+  {
+   "nome": "Órtese / correção de unha",
+   "preco": 150,
+   "duracao": 60
+  },
+  {
+   "nome": "Reflexologia podal",
+   "preco": 80,
+   "duracao": 40
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeuRfjvM3eqJ2yJFtu9Yh6RdQl09TtNPlinFDUImRxS69t8D1YxclxFy-9Pj2NY-pqJWbXNf1yDIDBQ-qdOwrxwoLOTJm3iltGSWIWohvFSLJdDPughuTwnJulIKmkibaB2s3oCR7ZW1QrL=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "cinthiasimpson",
+  "senha_demo": "demo5158"
+ }
+}
