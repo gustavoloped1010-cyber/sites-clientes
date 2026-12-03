@@ -1,0 +1,81 @@
+{
+ "slug": "pilates-michelle-barreto-sjp",
+ "nome": "Studio de Pilates Michelle Barreto",
+ "categoria": "Estúdio de pilates",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "São Pedro",
+ "endereco": "R. Joinville, 2559 - Sl 01 - São Pedro, São José dos Pinhais - PR, 83005-550",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf7cff8c36cad:0xe9be793e2c46468e",
+ "whatsapp": "5541997148261",
+ "instagram": "https://www.instagram.com/studiodepilatesmichellebarreto",
+ "nota": 5.0,
+ "avaliacoes": 120,
+ "slogan": "Nota 5,0 com 120 avaliações. Agende sua aula experimental online.",
+ "sobre": "Estúdio de pilates no São Pedro, em São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "06:00",
+   "21:00"
+  ],
+  "ter": [
+   "06:00",
+   "21:00"
+  ],
+  "qua": [
+   "06:00",
+   "21:00"
+  ],
+  "qui": [
+   "06:00",
+   "21:00"
+  ],
+  "sex": [
+   "06:00",
+   "11:00"
+  ],
+  "sab": [
+   "07:00",
+   "10:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Aula experimental",
+   "preco": 0,
+   "duracao": 50
+  },
+  {
+   "nome": "Aula avulsa",
+   "preco": 80,
+   "duracao": 50
+  },
+  {
+   "nome": "Plano 1x por semana (mensal)",
+   "preco": 250,
+   "duracao": 50
+  },
+  {
+   "nome": "Plano 2x por semana (mensal)",
+   "preco": 380,
+   "duracao": 50
+  },
+  {
+   "nome": "Plano 3x por semana (mensal)",
+   "preco": 480,
+   "duracao": 50
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLed9nR4uMdrL9UhDEVYjnCqoCfBMhXZ7ho9wmeQw7L8tTig7sbr4UJPEKtageAcoo5anX7QenuQFK56jhnAzfsGi9nvzggB2lLs-TQinQeGa1qH0IC1u4m2NlNf0aB2NCP3KQQdqN_b8vQj=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "michellebarreto",
+  "senha_demo": "demo3278"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "posture-se-pilates-sjp",
+ "nome": "Posture-se Pilates",
+ "categoria": "Estúdio de pilates",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Voluntários da Pátria, 552 - sala 04 - Centro, São José dos Pinhais - PR, 83020-330",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf15742408ceb:0xe36d5b54b2017bad",
+ "whatsapp": "5541992930535",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 55,
+ "slogan": "Nota 5,0 no Google. Agende sua aula experimental online.",
+ "sobre": "Estúdio de pilates no Centro de São José dos Pinhais.",
+ "horarios": {
+  "seg": [
+   "07:00",
+   "20:00"
+  ],
+  "ter": [
+   "07:00",
+   "20:00"
+  ],
+  "qua": [
+   "07:00",
+   "20:00"
+  ],
+  "qui": [
+   "07:00",
+   "20:00"
+  ],
+  "sex": [
+   "07:00",
+   "20:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Aula experimental",
+   "preco": 0,
+   "duracao": 50
+  },
+  {
+   "nome": "Aula avulsa",
+   "preco": 80,
+   "duracao": 50
+  },
+  {
+   "nome": "Plano 1x por semana (mensal)",
+   "preco": 250,
+   "duracao": 50
+  },
+  {
+   "nome": "Plano 2x por semana (mensal)",
+   "preco": 380,
+   "duracao": 50
+  },
+  {
+   "nome": "Plano 3x por semana (mensal)",
+   "preco": 480,
+   "duracao": 50
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcLyECeRIDalrkGPcceCO_wVfkIWncBuP4BoVNkVlFRF1KZGkvkC44T1imJ07k90QVS-oiexuAf56UEzeUxc4ZEpocvJsIMK0kmRRri5jgMUimnN-1ddPvG_EXTei8bmAGpXNKu=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "posturese",
+  "senha_demo": "demo5439"
+ }
+}

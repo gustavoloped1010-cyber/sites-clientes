@@ -1,0 +1,82 @@
+{
+ "slug": "lelli-cristo-studio-hair-sjp",
+ "nome": "Lelli Cristo Studio Hair",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Guatupê",
+ "endereco": "R. José Ricardo Ferreira, 188 - Guatupê, São José dos Pinhais - PR, 83055-195",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcf1a7b1a2ebe5:0x6fb0de9990901eac",
+ "whatsapp": "5541997134571",
+ "instagram": "https://www.instagram.com/lellicristo_studiohair",
+ "nota": 4.9,
+ "avaliacoes": 37,
+ "slogan": "Nota 4,9 no Google. Agende seu horário online, de terça a sábado.",
+ "sobre": "Studio de cabelo no Guatupê, em São José dos Pinhais.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": [
+   "09:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte feminino",
+   "preco": 80,
+   "duracao": 60
+  },
+  {
+   "nome": "Escova",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Coloração (raiz)",
+   "preco": 120,
+   "duracao": 90
+  },
+  {
+   "nome": "Mechas / luzes",
+   "preco": 350,
+   "duracao": 240,
+   "descricao": "Avaliação no salão."
+  },
+  {
+   "nome": "Progressiva / alisamento",
+   "preco": 250,
+   "duracao": 180
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 70,
+   "duracao": 45
+  }
+ ],
+ "fotos": [],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "lellicristo",
+  "senha_demo": "demo5200"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "slug": "leia-rocha-salao-sjp",
+ "nome": "Léia Rocha Salão de Beleza",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "São José dos Pinhais",
+ "bairro": "Centro",
+ "endereco": "R. Veríssimo Marques, 1036 - Centro, São José dos Pinhais - PR, 83005-410",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dcfa013f5fae51:0x44d3ab1544a4cd26",
+ "whatsapp": "5541992657632",
+ "instagram": "https://instagram.com/leiarochasalaodebeleza",
+ "nota": 4.8,
+ "avaliacoes": 154,
+ "slogan": "Nota 4,8 com 154 avaliações. Agende seu horário online.",
+ "sobre": "Salão de beleza no Centro de São José dos Pinhais.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "10:00",
+   "18:30"
+  ],
+  "qua": [
+   "10:00",
+   "18:30"
+  ],
+  "qui": [
+   "09:30",
+   "18:30"
+  ],
+  "sex": [
+   "09:30",
+   "18:30"
+  ],
+  "sab": [
+   "09:30",
+   "18:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte feminino",
+   "preco": 80,
+   "duracao": 60
+  },
+  {
+   "nome": "Escova",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Coloração (raiz)",
+   "preco": 120,
+   "duracao": 90
+  },
+  {
+   "nome": "Mechas / luzes",
+   "preco": 350,
+   "duracao": 240,
+   "descricao": "Avaliação no salão."
+  },
+  {
+   "nome": "Progressiva / alisamento",
+   "preco": 250,
+   "duracao": 180
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 70,
+   "duracao": 45
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLf0HRDONiDYHkiJozJNVJaPDJgp4rc15-brxe8sg6-QxzCuHGGX-5n2ARchnkmJ_eu224DfxWhHJA1gA5BBc0gzXLwb8TYovsJeIXPoUFvEa2w-ExZfSjSuRQJ7p92GOsDXaomV=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "leiarocha",
+  "senha_demo": "demo2358"
+ }
+}
