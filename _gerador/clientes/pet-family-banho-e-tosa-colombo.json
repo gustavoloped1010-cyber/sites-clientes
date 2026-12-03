@@ -1,0 +1,87 @@
+{
+ "slug": "pet-family-banho-e-tosa-colombo",
+ "nome": "Pet Family Banho e Tosa",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Paloma",
+ "endereco": "R. Formosa do Oeste, 622 - Paloma, Colombo - PR, 83410-290",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce91416b8621f:0xf5a92a010abc4378",
+ "whatsapp": "5541984430955",
+ "instagram": "https://instagram.com/pety_family",
+ "nota": 4.9,
+ "avaliacoes": 79,
+ "slogan": "Nota 4,9 com 79 avaliações. Agende o banho do seu pet online.",
+ "sobre": "Banho e tosa no Paloma, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdc3Hx1QpgxrSiLkqlmtuvPVPT3ZhQdn8EdvX0pRSUOn8w-cQ8RA_NXs9J-uenlNj6hFjQ3HakHVrPrub_Moy-xyxONM7crTu_7H98X0gsY9WAmNygN008BOqm1yyCPogxoc5cR=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "petfamily",
+  "senha_demo": "demo1660"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "caninos-brancos-banho-e-tosa-colombo",
+ "nome": "Caninos Brancos Banho e Tosa",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Osasco",
+ "endereco": "R. Amílton de Lima Suss, 228 - Osasco, Colombo - PR, 83403-070",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce73d85dfcde5:0x62a677468fdda621",
+ "whatsapp": "5541995950350",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 46,
+ "slogan": "Nota 5,0 no Google. Agende o banho do seu pet online, até aos domingos.",
+ "sobre": "Banho e tosa no Osasco, em Colombo, com carinho em cada atendimento.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "17:00"
+  ],
+  "ter": [
+   "09:00",
+   "17:00"
+  ],
+  "qua": [
+   "08:00",
+   "17:00"
+  ],
+  "qui": [
+   "08:00",
+   "17:00"
+  ],
+  "sex": [
+   "08:00",
+   "17:00"
+  ],
+  "sab": [
+   "08:00",
+   "17:00"
+  ],
+  "dom": [
+   "09:00",
+   "12:00"
+  ]
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfWxU046eHwIOfiss-HzWTaHxX6mZQcwwTUVsxigWt4u-5QmritfKwr8PvbgzPSQbJrycouRLuJeumIdsB1de8P7yppltnUr9UMBrxbsZ23KY2vhpLN5esjXsNNYtGYdPpOe3zun4g5UzIh=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "caninosbrancos",
+  "senha_demo": "demo4005"
+ }
+}

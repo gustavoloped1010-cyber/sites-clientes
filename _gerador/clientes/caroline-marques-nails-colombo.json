@@ -1,0 +1,83 @@
+{
+ "slug": "caroline-marques-nails-colombo",
+ "nome": "Caroline Marques Nail Designer",
+ "categoria": "Nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Atuba",
+ "endereco": "R. Alagoas, 85 - Atuba, Colombo - PR, 83404-310",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce7cde9f5e6af:0x8ae0a5f214cb2eac",
+ "whatsapp": "5541999903936",
+ "instagram": "https://instagram.com/cmnaildesigner",
+ "nota": 5.0,
+ "avaliacoes": 37,
+ "slogan": "Nota 5,0 no Google. Agende suas unhas online, de terça a sábado.",
+ "sobre": "Nail designer no Atuba, em Colombo.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfKTSyR7XBb7iMBJDbAmiPHP0XnBl1e42iafCVeMUholGfkpIGqeF9sPsmEg8KnUbbtd5_YlPcrxAfmyXn9Ddc6XXz4oWVB6TM104ZfZKNh0nuj2cPhTmNtMrwNtIe1PVs9bXI=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "carolinemarques",
+  "senha_demo": "demo4761"
+ }
+}

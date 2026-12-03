@@ -1,0 +1,83 @@
+{
+ "slug": "nick-nails-colombo",
+ "nome": "Nick Nails",
+ "categoria": "Manicure e nail designer",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "São Gabriel",
+ "endereco": "R. Felício Kania, 96 - 2º Piso, sala 201 - São Gabriel, Colombo - PR, 83406-210",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce9222978ade1:0x30309109436baee1",
+ "whatsapp": "5524993334778",
+ "instagram": "https://www.instagram.com/nicknails.cwb/",
+ "nota": 5.0,
+ "avaliacoes": 37,
+ "slogan": "Nota 5,0 no Google. Agende suas unhas online.",
+ "sobre": "Manicure e nail design no São Gabriel, em Colombo.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "17:00"
+  ],
+  "qua": [
+   "09:00",
+   "17:00"
+  ],
+  "qui": [
+   "09:00",
+   "17:00"
+  ],
+  "sex": [
+   "09:00",
+   "17:00"
+  ],
+  "sab": [
+   "09:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Esmaltação em gel",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Alongamento em gel",
+   "preco": 150,
+   "duracao": 120
+  },
+  {
+   "nome": "Manutenção do alongamento",
+   "preco": 100,
+   "duracao": 90
+  },
+  {
+   "nome": "Manicure",
+   "preco": 30,
+   "duracao": 40
+  },
+  {
+   "nome": "Pedicure",
+   "preco": 35,
+   "duracao": 40
+  },
+  {
+   "nome": "Mão + pé",
+   "preco": 60,
+   "duracao": 80
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLff-X0e9FjEKscInbawE2n8iPVrbBWuRGt8It0RqNr3c1UZKxhttiN2mLEYVEJCH2ZdamKHpKpUXWU7IYGYW_brXHgCO4XLXliDX5W_xveLg0SNKb-iqXhvFjAflCVdKr8WSH7Pr7g6zLks=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "nicknails",
+  "senha_demo": "demo5213"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "peludinhos-da-lu-colombo",
+ "nome": "Peludinhos da Lu Estética Animal",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "São Gabriel",
+ "endereco": "R. Pedro Jardeveski, 52 - São Gabriel, Colombo - PR, 83403-520",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce73d5459dcfd:0x505fb8354841ce8f",
+ "whatsapp": "5541999457718",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 41,
+ "slogan": "Nota 4,9 no Google. Agende a estética do seu pet online.",
+ "sobre": "Estética animal no São Gabriel, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeyM5kI6hYSir_OlPylJEIq92KOy61wVZO9oYD1FNQs6jAjW4HzzuqzY5IsZuC8TxQlsgBiwO23j4dr5rWcKxI1JUZtDAtd4o1BScK2coY-MZbRMaFg0z6WR1qGYh91XaocKAvt=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "peludinhosdalu",
+  "senha_demo": "demo4252"
+ }
+}
