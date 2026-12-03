@@ -28,3 +28,4 @@
 - 03/12 11:03 — Gustavo voltou atrás: lembrete único (1 tentativa) liberado de novo, após 2 dias úteis.
 - 03/12 13h — +novos: Dilci, Lelli, Posture-se, Michelle Barreto, Caninos, Patitas (já tinha agendamento → removida), Pet Family (21/50). Lembretes: 14/23. Thifany recusou (optout). Claudia Saqueto retomar 17/12.
 - 03/12 14-15h — novos: Nick Nails, Caroline Marques, Cavalari, Gesi Papa, Rosilene Lara (28/50). Descartados antes do envio: Viviane Leriano (salao365), VIP Park (site), Stop Antunes (CashBarber). Pina Concept recusou (optout). Cinthia Simpson: número salvo nos contatos do Gustavo → pausado, perguntar. Lembretes 20/23.
+- 03/12 16:16 — WhatsApp Web DESLOGOU (QR code). Envios pausados. Hoje: 30 novos (Studio Massoterapia & Beleza incerto), 21 lembretes. Reinaldo Bahr recusou (optout). Descartados: Spatium (número de outro perfil), Vieira (negocio.site).
