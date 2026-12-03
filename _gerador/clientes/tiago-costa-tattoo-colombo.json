@@ -1,0 +1,87 @@
+{
+ "slug": "tiago-costa-tattoo-colombo",
+ "nome": "Tiago Costa Tattoo",
+ "categoria": "Estúdio de tatuagem",
+ "tema": "tattoo",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Fátima",
+ "endereco": "R. São Pedro, 1230 - Fátima, Colombo - PR, 83405-040",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce96607eaa60b:0xdc16e5c3e5f37537",
+ "whatsapp": "5541997781831",
+ "instagram": "tiagocosta_art_tattoo",
+ "nota": 5.0,
+ "avaliacoes": 86,
+ "slogan": "Nota 5,0 no Google. Agende seu orçamento ou sessão online.",
+ "sobre": "Estúdio de tatuagem no Fátima, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Orçamento / avaliação",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Traga sua ideia ou referência."
+  },
+  {
+   "nome": "Tatuagem pequena (até 5 cm)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Tatuagem média",
+   "preco": 450,
+   "duracao": 180
+  },
+  {
+   "nome": "Sessão (projeto grande)",
+   "preco": 700,
+   "duracao": 300
+  },
+  {
+   "nome": "Retoque",
+   "preco": 100,
+   "duracao": 60
+  },
+  {
+   "nome": "Piercing (com joia básica)",
+   "preco": 80,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfyOF-KJtcNyfrQh169NgmvQiF004z1Sa6Q3d9z-wkyWbRWcXcc1DWaBlPZ7oChEWdM2vmey93BUVfykY83njlPMdQipt_ZthPyRahwRtX1OR76X11WdqeC6RbogxGq5umZrqW0OWUrKOc=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "tiagocosta",
+  "senha_demo": "demo6470"
+ }
+}

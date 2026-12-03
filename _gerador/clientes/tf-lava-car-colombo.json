@@ -1,0 +1,85 @@
+{
+ "slug": "tf-lava-car-colombo",
+ "nome": "TF Lava Car Estética Automotiva",
+ "categoria": "Lava-rápido",
+ "tema": "auto",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Campo Pequeno",
+ "endereco": "R. São Sebastião, 27 - Campo Pequeno, Colombo - PR, 83404-050",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce7001c152911:0xecf64f854115b3e1",
+ "whatsapp": "5541995027085",
+ "instagram": "lava.cartf",
+ "nota": 4.9,
+ "avaliacoes": 78,
+ "slogan": "Nota 4,9 no Google. Agende a lavagem do seu carro online.",
+ "sobre": "Lava-rápido e estética automotiva no Campo Pequeno, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Lavagem simples",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem completa (interna + externa)",
+   "preco": 100,
+   "duracao": 120
+  },
+  {
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
+  },
+  {
+   "nome": "Polimento",
+   "preco": 350,
+   "duracao": 300
+  },
+  {
+   "nome": "Vitrificação",
+   "preco": 800,
+   "duracao": 480,
+   "descricao": "Avaliação no local."
+  },
+  {
+   "nome": "Cristalização de vidros",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "tflavacar",
+  "senha_demo": "demo6106"
+ }
+}

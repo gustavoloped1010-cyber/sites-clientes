@@ -1,0 +1,87 @@
+{
+ "slug": "ricardo-souza-tattoo-colombo",
+ "nome": "Studio Ricardo Souza Tattoo",
+ "categoria": "Estúdio de tatuagem",
+ "tema": "tattoo",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Guaraituba",
+ "endereco": "R. Cascavel, 1278 - Guaraituba, Colombo - PR, 83410-270",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce911e4122359:0x729633f5996bdaf0",
+ "whatsapp": "5541995621938",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 112,
+ "slogan": "Nota 5,0 no Google. Agende seu orçamento ou sessão online.",
+ "sobre": "Estúdio de tatuagem no Guaraituba, em Colombo.",
+ "horarios": {
+  "seg": [
+   "10:00",
+   "21:00"
+  ],
+  "ter": [
+   "10:00",
+   "21:00"
+  ],
+  "qua": [
+   "10:00",
+   "21:00"
+  ],
+  "qui": [
+   "10:00",
+   "21:00"
+  ],
+  "sex": [
+   "10:00",
+   "21:00"
+  ],
+  "sab": [
+   "10:00",
+   "20:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Orçamento / avaliação",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Traga sua ideia ou referência."
+  },
+  {
+   "nome": "Tatuagem pequena (até 5 cm)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Tatuagem média",
+   "preco": 450,
+   "duracao": 180
+  },
+  {
+   "nome": "Sessão (projeto grande)",
+   "preco": 700,
+   "duracao": 300
+  },
+  {
+   "nome": "Retoque",
+   "preco": 100,
+   "duracao": 60
+  },
+  {
+   "nome": "Piercing (com joia básica)",
+   "preco": 80,
+   "duracao": 30
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLe5jTRFQqpS9V1HZBTZ0-2a5hh41G7xABCbMm_SKQSMiBeChaFf1FrMqnJ2ux9egHtLOC9ydgXyUvGOWmO7yX3NoCovwkplXLZhTFz-TuIX2_aAnyGbkmGg-M7GlAQv3XPRcB-OgAF9dsA=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "ricardo",
+  "senha_demo": "demo9225"
+ }
+}
