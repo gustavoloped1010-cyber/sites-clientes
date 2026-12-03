@@ -1,0 +1,87 @@
+{
+ "slug": "imperio-studio-de-beleza-colombo",
+ "nome": "Império Studio de Beleza",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Monza",
+ "endereco": "R. Felício Kania, 660 - Monza, Colombo - PR, 83406-210",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce92625485c9b:0xddfe5fa782a9669c",
+ "whatsapp": "5541996417898",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 49,
+ "slogan": "Nota 5,0 no Google. Agende seu horário online, até as 22h.",
+ "sobre": "Studio de beleza no Monza, em Colombo.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "22:00"
+  ],
+  "ter": [
+   "08:00",
+   "22:00"
+  ],
+  "qua": [
+   "08:00",
+   "22:00"
+  ],
+  "qui": [
+   "08:00",
+   "22:00"
+  ],
+  "sex": [
+   "08:00",
+   "22:00"
+  ],
+  "sab": [
+   "08:00",
+   "22:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte feminino",
+   "preco": 80,
+   "duracao": 60
+  },
+  {
+   "nome": "Escova",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Coloração (raiz)",
+   "preco": 120,
+   "duracao": 90
+  },
+  {
+   "nome": "Mechas / luzes",
+   "preco": 350,
+   "duracao": 240,
+   "descricao": "Avaliação no salão."
+  },
+  {
+   "nome": "Progressiva / alisamento",
+   "preco": 250,
+   "duracao": 180
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 70,
+   "duracao": 45
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcwZQa6cKJyctZR_eoTLQBubM7afnIIy4jrqZMXjidOTW8Rea0Oo68g95Qq1MQzNazrgElKhpkfyrlAbhyFYLj_wqkYCAag7YfXvJgI-g0T-8wK0MQZx9hblWBvCEFykt70Y91KjGVWLcA=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "imperio",
+  "senha_demo": "demo1135"
+ }
+}

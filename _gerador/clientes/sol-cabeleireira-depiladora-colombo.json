@@ -1,0 +1,92 @@
+{
+ "slug": "sol-cabeleireira-depiladora-colombo",
+ "nome": "Sol Cabeleireira e Depiladora",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Fátima",
+ "endereco": "R. Princesa Isabel, 2009 - Fátima, Colombo - PR, 83405-010",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce9311251628d:0x2b53a9ab3d634e2a",
+ "whatsapp": "5541997658840",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 44,
+ "slogan": "Nota 4,9 no Google. Agende cabelo ou depilação online.",
+ "sobre": "Cabelo e depilação no Fátima, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte feminino",
+   "preco": 80,
+   "duracao": 60
+  },
+  {
+   "nome": "Escova",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Coloração (raiz)",
+   "preco": 120,
+   "duracao": 90
+  },
+  {
+   "nome": "Mechas / luzes",
+   "preco": 350,
+   "duracao": 240,
+   "descricao": "Avaliação no salão."
+  },
+  {
+   "nome": "Depilação perna inteira (cera)",
+   "preco": 60,
+   "duracao": 40
+  },
+  {
+   "nome": "Depilação virilha completa",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Depilação axila",
+   "preco": 20,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcuGWj0ddTuxagc26hDcK7hw6PKRxsPd4glNChTtUZ1i0lXPgUVd8sd82_3V8p-p365r9veHjygi8cynkYhs0pe5qxfYPvU_5upRkIJfhXVTcbJE5fT4pCXFd8yrSNMu-t6LDt4Ng=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "sol",
+  "senha_demo": "demo4688"
+ }
+}

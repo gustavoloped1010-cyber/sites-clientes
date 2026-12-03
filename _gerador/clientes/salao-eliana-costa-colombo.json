@@ -1,0 +1,84 @@
+{
+ "slug": "salao-eliana-costa-colombo",
+ "nome": "Salão de Beleza Eliana Costa",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Monza",
+ "endereco": "R. Felício Kania, 924 - Monza, Colombo - PR, 83406-210",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce888ba54fc9b:0x55ec62305708b276",
+ "whatsapp": "5541996456032",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 106,
+ "slogan": "Nota 5,0 no Google. Agende seu horário online.",
+ "sobre": "Salão de beleza no Monza, em Colombo.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte feminino",
+   "preco": 80,
+   "duracao": 60
+  },
+  {
+   "nome": "Escova",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Coloração (raiz)",
+   "preco": 120,
+   "duracao": 90
+  },
+  {
+   "nome": "Mechas / luzes",
+   "preco": 350,
+   "duracao": 240,
+   "descricao": "Avaliação no salão."
+  },
+  {
+   "nome": "Progressiva / alisamento",
+   "preco": 250,
+   "duracao": 180
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 70,
+   "duracao": 45
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcOrc3mdyGEtM3mf9cCn12VG16l_7_WXq9tchiu6fiia_ZQvIA9FZXm4dXQ3JjnQ5TzyKrRL2t6SCocAFxXS1HYngX3rpI1N-IqTYXNA1U5bCehox3pjfs7uLSWLLJDDiQEAuAZg9FRiRQL=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "eliana",
+  "senha_demo": "demo7550"
+ }
+}

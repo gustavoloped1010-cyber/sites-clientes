@@ -1,0 +1,84 @@
+{
+ "slug": "monis-beleza-autocuidado-colombo",
+ "nome": "Monis Beleza e Autocuidado",
+ "categoria": "Salão de beleza",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Jd. N. Sra. de Fátima",
+ "endereco": "Tv. Ana Neri, 14 - Jardim Nossa Sra. de Fátima, Colombo - PR, 83405-750",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce90839dec527:0xc30b31fe3c2a6cdd",
+ "whatsapp": "5541995170829",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 89,
+ "slogan": "Nota 5,0 no Google. Agende seu momento de autocuidado online.",
+ "sobre": "Beleza e autocuidado no Jardim Nossa Senhora de Fátima, em Colombo.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "13:00",
+   "19:00"
+  ],
+  "qua": [
+   "13:00",
+   "19:00"
+  ],
+  "qui": [
+   "13:00",
+   "19:00"
+  ],
+  "sex": [
+   "13:00",
+   "19:00"
+  ],
+  "sab": [
+   "09:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte feminino",
+   "preco": 80,
+   "duracao": 60
+  },
+  {
+   "nome": "Escova",
+   "preco": 60,
+   "duracao": 45
+  },
+  {
+   "nome": "Coloração (raiz)",
+   "preco": 120,
+   "duracao": 90
+  },
+  {
+   "nome": "Mechas / luzes",
+   "preco": 350,
+   "duracao": 240,
+   "descricao": "Avaliação no salão."
+  },
+  {
+   "nome": "Progressiva / alisamento",
+   "preco": 250,
+   "duracao": 180
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 70,
+   "duracao": 45
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfFP4xlRvKuX5fbRa_DbHyksjKdb8UCgDylHvD-P6994SOJAAYbdHHGp5ilZm-I3tNL7k0bcnbILGADdrBcARIRSN-ULLYTUK-6M_LEFGJZW0bFxTQIY1mqULBwFVZTLl19BG2X40pf9gfP=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "monis",
+  "senha_demo": "demo8865"
+ }
+}

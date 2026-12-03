@@ -1,0 +1,89 @@
+{
+ "slug": "studio-vanessa-alves-depilacao-colombo",
+ "nome": "Studio Vanessa Alves Depilação",
+ "categoria": "Depilação",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Paloma",
+ "endereco": "R. Siqueira Campos, 312 - casa 2 - Paloma, Colombo - PR, 83410-690",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce9179ac213d1:0x9bed6454bd10b72e",
+ "whatsapp": "5541996662134",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 70,
+ "slogan": "Nota 5,0 no Google. Agende sua depilação online, todos os dias.",
+ "sobre": "Depilação no Paloma, em Colombo.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "21:00"
+  ],
+  "ter": [
+   "08:00",
+   "20:00"
+  ],
+  "qua": [
+   "08:00",
+   "20:00"
+  ],
+  "qui": [
+   "08:00",
+   "21:00"
+  ],
+  "sex": [
+   "08:00",
+   "20:00"
+  ],
+  "sab": [
+   "14:00",
+   "20:00"
+  ],
+  "dom": [
+   "08:00",
+   "20:00"
+  ]
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Depilação perna inteira (cera)",
+   "preco": 60,
+   "duracao": 40
+  },
+  {
+   "nome": "Depilação virilha completa",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Depilação axila",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Buço / rosto",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Pacote perna + virilha + axila",
+   "preco": 110,
+   "duracao": 75
+  },
+  {
+   "nome": "Depilação masculina (costas/peito)",
+   "preco": 60,
+   "duracao": 40
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdAUESJNS0WO_wu4IXaT7hso7y_y5yxauy3CfMg3KveEOqsLaYwBwEy1Gib2rUW3BsP1QjMC5_0iT91422poTG3GrLlwMmTGFHWsXkew_SGnEAskW99RiaBbFnJCxjD53bW3ooVJk7LMnQ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "vanessa",
+  "senha_demo": "demo9108"
+ }
+}
