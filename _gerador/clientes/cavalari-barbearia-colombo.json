@@ -1,0 +1,81 @@
+{
+ "slug": "cavalari-barbearia-colombo",
+ "nome": "Cavalari Barbearia",
+ "categoria": "Barbearia",
+ "tema": "barbearia",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Rio Verde",
+ "endereco": "R. Gustavo Kabitschke, 267 - Rio Verde, Colombo - PR, 83405-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce99259d3d0f7:0xaee0d5f3871e89a5",
+ "whatsapp": "5541999744964",
+ "instagram": "https://www.instagram.com/cavalari_barbearia",
+ "nota": 5.0,
+ "avaliacoes": 47,
+ "slogan": "Nota 5,0 no Google. Agende seu corte online, até as 20h.",
+ "sobre": "Barbearia no Rio Verde, em Colombo.",
+ "horarios": {
+  "seg": [
+   "10:00",
+   "20:00"
+  ],
+  "ter": [
+   "10:00",
+   "20:00"
+  ],
+  "qua": [
+   "10:00",
+   "20:00"
+  ],
+  "qui": [
+   "10:00",
+   "20:00"
+  ],
+  "sex": [
+   "10:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "18:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Corte",
+   "preco": 40,
+   "duracao": 30
+  },
+  {
+   "nome": "Barba",
+   "preco": 30,
+   "duracao": 30
+  },
+  {
+   "nome": "Corte + Barba",
+   "preco": 65,
+   "duracao": 60
+  },
+  {
+   "nome": "Pezinho / acabamento",
+   "preco": 15,
+   "duracao": 15
+  },
+  {
+   "nome": "Sobrancelha",
+   "preco": 15,
+   "duracao": 15
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdDEuhz5Y1kTu7qp8rsGVJ8sWMD9gc-fpDsQwN-KJ3FVPzz8_K1jbhOKoEm2wSeYSMsx7QL2zkCqtXGT-qzbhN3lFtuNxdvR6eMn-CWvBkpKgNvDn__JWwX1nHPHxEYhSmh9YWhFy2oG6M=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "cavalari",
+  "senha_demo": "demo2464"
+ }
+}
