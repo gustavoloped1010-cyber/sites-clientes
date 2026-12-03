@@ -25,3 +25,4 @@
 - 2026-12-02 19:30 (BRT) RESPOSTAS: Mimos da Tia Rô recusou (filho faz o site) → agradeci, demo removida, optout.
 - 03/12 09:30 — Gustavo pediu para NÃO mandar mais lembretes a quem não responde (risco de bloqueio). Lembretes já enviados hoje: Jana Araújo, Unha & Delicadeza, Lucélia Macedo. Novos hoje: Salete, Rosi Santos, Naara (3/50).
 - 03/12 10h — novos: Tainá, Espaço da Rô, Eunice, Leandra, Anderson (9/50). Leandra Laser pediu valor → R$397 enviado. Jana Araújo mandou áudio → pedi texto, Gustavo avisado. +12 demos Colombo (massoterapia, salões, depilação).
+- 03/12 11:03 — Gustavo voltou atrás: lembrete único (1 tentativa) liberado de novo, após 2 dias úteis.
