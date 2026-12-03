@@ -6,15 +6,15 @@
  "produto": "agenda",
  "modo": "demo",
  "cidade": "Colombo",
- "bairro": "Jardim Cruzeiro",
- "endereco": "R. Honduras, 17 - Jardim Cruzeiro, Colombo - PR",
+ "bairro": "São Gabriel",
+ "endereco": "R. Honduras, 17 - São Gabriel, Colombo - PR",
  "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce62b17ed9715:0x5a74b84df8cd8c75",
  "whatsapp": "5541997682691",
  "instagram": "",
  "nota": 4.9,
  "avaliacoes": 36,
  "slogan": "Nota 4,9 no Google. Agende sua podologia online.",
- "sobre": "Podologia no Jardim Cruzeiro, em Colombo.",
+ "sobre": "Podologia no São Gabriel, em Colombo. Atendimento de segunda a sábado, com horário marcado.",
  "horarios": {
   "seg": [
    "10:00",
