@@ -1,0 +1,87 @@
+{
+ "slug": "vieira-massoterapeuta-shiatsu-colombo",
+ "nome": "Vieira Massoterapeuta Shiatsu",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Osasco",
+ "endereco": "R. Albino Wanke, 435 - Osasco, Colombo - PR, 83403-280",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce71a7ec27073:0x404dcb2d0861ea",
+ "whatsapp": "5541998368423",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 57,
+ "slogan": "Nota 5,0 no Google. Agende seu shiatsu ou massagem online.",
+ "sobre": "Shiatsu e massoterapia no Osasco, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfDD7zVsMnOEyqMqGns5wCgbnqCQQzq_wcA8bgv9OSGAdaMxgbyFcpbynnM4lmgvXbVh1sWS7Z4bj1Cgs-NBjZLs2e_cPK9LOWB2B4eN9fhUSsf2IEShss5375DUiDa_AY9ZsGmQQ=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "vieira",
+  "senha_demo": "demo5326"
+ }
+}

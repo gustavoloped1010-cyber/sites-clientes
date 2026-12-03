@@ -1,0 +1,87 @@
+{
+ "slug": "studio-massoterapia-beleza-colombo",
+ "nome": "Studio Massoterapia & Beleza",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "São Gabriel",
+ "endereco": "R. Felício Kania, 96 - loja 1 - São Gabriel, Colombo - PR, 83406-210",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce990f227e383:0x722230629847c161",
+ "whatsapp": "5541998191384",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 58,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem online.",
+ "sobre": "Massoterapia e beleza no São Gabriel, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "13:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdEHDCWq-wZO6YlKYVOlUrznbieLTOoxxlR9F3EvYcKpLCxVWBVchyydPO9PLGg3mbs32Q8_WozKABm7TiO3Ats4sV7afdFLnOFSxzRNDV_Fz7Taad399xIqkD2_CeK61HY2KGmIw=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "studio",
+  "senha_demo": "demo6331"
+ }
+}

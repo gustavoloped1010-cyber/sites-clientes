@@ -1,0 +1,87 @@
+{
+ "slug": "reinaldo-bahr-massagem-colombo",
+ "nome": "Reinaldo Bahr Massagem Terapêutica",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Roça Grande",
+ "endereco": "R. Manoel de Carvalho, 44 - Roça Grande, Colombo - PR, 83402-130",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce7283a881fd1:0xf1d587e01d54d60e",
+ "whatsapp": "5541995351931",
+ "instagram": "",
+ "nota": 4.8,
+ "avaliacoes": 40,
+ "slogan": "Nota 4,8 no Google. Agende sua massagem online.",
+ "sobre": "Massagem terapêutica na Roça Grande, em Colombo.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "20:00"
+  ],
+  "ter": [
+   "09:00",
+   "20:00"
+  ],
+  "qua": [
+   "09:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "09:00",
+   "20:00"
+  ],
+  "sab": [
+   "09:00",
+   "16:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcKCCpWXPioDK94jhI1uHmT0D2ow3ZmlnZLV6DeSR4KarEcekGYwIM8uVDqRBVmHNJ54Bb5hP35BJw5SGhYjjjVc8d4sLiXglfbmubJBu4U7Mge2M_VFDV30q1_PSJK5_2GxQOwrl8ssSA=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "reinaldo",
+  "senha_demo": "demo1133"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "slug": "espaco-cris-saude-colombo",
+ "nome": "Espaço Cris Saúde e Bem Estar",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "Osasco",
+ "endereco": "R. Odonis Bighi, 53 - Osasco, Colombo - PR, 83402-700",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce86327d4e5e3:0x7dbafd79ab6f3ca7",
+ "whatsapp": "5541991127696",
+ "instagram": "espacocris_saude",
+ "nota": 5.0,
+ "avaliacoes": 35,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem online.",
+ "sobre": "Massoterapia no Osasco, em Colombo.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLf3AXtCKeM03ezgmF6eRwo1s9pIJ1NPjU-G7Eifcs78MeiDyLCGR9nAUt0zhb6VoWI3BY_yuJn388ivR-MqJsUxs1LigFG3MxizipY6xuL95lsUuWBONaz6wWPx6aD3Gay95ioT=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "espacocris",
+  "senha_demo": "demo9515"
+ }
+}

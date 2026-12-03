@@ -1,0 +1,84 @@
+{
+ "slug": "spatium-massagem-colombo",
+ "nome": "Spatium Massagem",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Colombo",
+ "bairro": "São Dimas",
+ "endereco": "R. Pres. Faria, 63 - Lj 4 - São Dimas, Colombo - PR, 83411-050",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce949c2240ac9:0x62319e5c3c412b0e",
+ "whatsapp": "5541984002203",
+ "instagram": "spatium_massagem",
+ "nota": 5.0,
+ "avaliacoes": 73,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem online, até as 22h.",
+ "sobre": "Centro de massagem no São Dimas, em Colombo.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "22:00"
+  ],
+  "ter": [
+   "08:00",
+   "22:00"
+  ],
+  "qua": [
+   "08:00",
+   "22:00"
+  ],
+  "qui": [
+   "08:00",
+   "22:00"
+  ],
+  "sex": [
+   "08:00",
+   "22:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfZ8IRXES6jZpDYT6S8Wbn758RMGN9E4D5VpTaSzvvDsBlHBbZv2FmwevMOA_h0vCZ3o8lZxG4Lv09pUkj8MAuG_axyPRjVkTRzsMAOXwKwjLqv9DA9tkBuOZgrTCuWIycjvvxjEgWTAv8=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "spatium",
+  "senha_demo": "demo4856"
+ }
+}
