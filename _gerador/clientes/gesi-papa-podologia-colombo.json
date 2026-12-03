@@ -6,15 +6,15 @@
  "produto": "agenda",
  "modo": "demo",
  "cidade": "Colombo",
- "bairro": "Jardim Eucaliptos",
- "endereco": "R. dos Eucaliptos, 879 - Jd. Eucaliptos, Colombo - PR, 83408-485",
+ "bairro": "Maracanã",
+ "endereco": "R. dos Eucaliptos, 879 - Maracanã, Colombo - PR, 83408-485",
  "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dce970115ec9d1:0x2d67be04b3c3b69a",
  "whatsapp": "5541999922206",
  "instagram": "",
  "nota": 5.0,
  "avaliacoes": 47,
  "slogan": "Nota 5,0 no Google. Agende sua podologia online, inclusive aos sábados.",
- "sobre": "Podologia no Jardim Eucaliptos, em Colombo.",
+ "sobre": "Podologia clínica (órteses, unha encravada, micoses) no Maracanã, em Colombo.",
  "horarios": {
   "seg": [
    "13:00",
