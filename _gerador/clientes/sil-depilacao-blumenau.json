@@ -40,13 +40,44 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "DEP",
+ "servicos": [
+  {
+   "nome": "Depilação perna inteira (cera)",
+   "preco": 60,
+   "duracao": 40
+  },
+  {
+   "nome": "Depilação virilha completa",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Depilação axila",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Buço / rosto",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Pacote perna + virilha + axila",
+   "preco": 110,
+   "duracao": 75
+  },
+  {
+   "nome": "Depilação masculina (costas/peito)",
+   "preco": 60,
+   "duracao": 40
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLfVU0M8YhXyw4vHkOTYkuSejxvoEuIHygTcEGcxqRrFw9wTXu4XAwtezV_-K7kjYL7MfmgHpg4zrFEPoHCbAet38j5ieij10_Yyc4Kft4csuTfAEHhmTb0GlSXK4_WYqJfFZPDVJA=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfVU0M8YhXyw4vHkOTYkuSejxvoEuIHygTcEGcxqRrFw9wTXu4XAwtezV_-K7kjYL7MfmgHpg4zrFEPoHCbAet38j5ieij10_Yyc4Kft4csuTfAEHhmTb0GlSXK4_WYqJfFZPDVJA=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/sildepilacao",
-  "senha_demo": "demo8322"
+  "usuario": "sildepilacao",
+  "senha_demo": "demo8147"
  }
 }

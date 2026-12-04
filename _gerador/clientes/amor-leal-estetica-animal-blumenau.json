@@ -40,13 +40,45 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "PET",
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLcQI7MP8C6ZdCMYhK0W5aZvGf45qk4cvcBoV-xnQqFjvCbxS7qa6pOUiHqmlBMadCmWXB6dzZqTT0Nr3yr7CsZ8tFM8I0JjiBTlWT57S0CjJGUwt3lNZApSmvlyQYrCncgzzj0WcEdnl03N=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcQI7MP8C6ZdCMYhK0W5aZvGf45qk4cvcBoV-xnQqFjvCbxS7qa6pOUiHqmlBMadCmWXB6dzZqTT0Nr3yr7CsZ8tFM8I0JjiBTlWT57S0CjJGUwt3lNZApSmvlyQYrCncgzzj0WcEdnl03N=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/amorleal",
-  "senha_demo": "demo6056"
+  "usuario": "amorleal",
+  "senha_demo": "demo2046"
  }
 }

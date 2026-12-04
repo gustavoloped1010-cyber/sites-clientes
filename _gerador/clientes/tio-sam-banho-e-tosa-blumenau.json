@@ -43,13 +43,45 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "PET",
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLe_J8NSHbPBEtmD46tjgfpShckhnrEphvdYUfmBbiY13WaQvV4eW88L7J8heGuEL6WT8Bm4hawWJHNC4vU5L6l27h8uVlLPWhGBLfMIxWEoEYXMywyFk6QJsWW-N6gE6WruK1WB=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLe_J8NSHbPBEtmD46tjgfpShckhnrEphvdYUfmBbiY13WaQvV4eW88L7J8heGuEL6WT8Bm4hawWJHNC4vU5L6l27h8uVlLPWhGBLfMIxWEoEYXMywyFk6QJsWW-N6gE6WruK1WB=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/tiosam",
-  "senha_demo": "demo6200"
+  "usuario": "tiosam",
+  "senha_demo": "demo1546"
  }
 }

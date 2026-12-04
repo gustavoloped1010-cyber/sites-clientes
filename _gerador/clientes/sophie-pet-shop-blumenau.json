@@ -43,13 +43,45 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "PET",
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLeexEwLIEAzomJVqDMDnfhXmIeSlNHckLgTtjDdudsaT7Jcu2IScflDyDXgmGX-E1YLuk7U1sWHLNKvUqhzHPz7M63bNLzExI5vky46uWcmu6lKBlXCGp6jSrrZ_b7A-nYQvbiL8w=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeexEwLIEAzomJVqDMDnfhXmIeSlNHckLgTtjDdudsaT7Jcu2IScflDyDXgmGX-E1YLuk7U1sWHLNKvUqhzHPz7M63bNLzExI5vky46uWcmu6lKBlXCGp6jSrrZ_b7A-nYQvbiL8w=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/sophiepet",
-  "senha_demo": "demo5650"
+  "usuario": "sophiepet",
+  "senha_demo": "demo7878"
  }
 }

@@ -40,13 +40,45 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "MAS",
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLdsgqmhrhWPTal9ZeEd0myIxgxAon4li_tmj6SgL9fBDwZLohb7cWnFnpyIuHP6Nnssbzz1JAmiLADdAEBQpvYv5ERrg1tz8NujcCn3H_MJGyDVWzF0YjUthV2cNapf29lFiX8=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLdsgqmhrhWPTal9ZeEd0myIxgxAon4li_tmj6SgL9fBDwZLohb7cWnFnpyIuHP6Nnssbzz1JAmiLADdAEBQpvYv5ERrg1tz8NujcCn3H_MJGyDVWzF0YjUthV2cNapf29lFiX8=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/eloisa",
-  "senha_demo": "demo2839"
+  "usuario": "eloisa",
+  "senha_demo": "demo9934"
  }
 }

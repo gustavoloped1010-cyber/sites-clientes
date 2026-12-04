@@ -43,13 +43,44 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "DEP",
+ "servicos": [
+  {
+   "nome": "Depilação perna inteira (cera)",
+   "preco": 60,
+   "duracao": 40
+  },
+  {
+   "nome": "Depilação virilha completa",
+   "preco": 50,
+   "duracao": 30
+  },
+  {
+   "nome": "Depilação axila",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Buço / rosto",
+   "preco": 20,
+   "duracao": 15
+  },
+  {
+   "nome": "Pacote perna + virilha + axila",
+   "preco": 110,
+   "duracao": 75
+  },
+  {
+   "nome": "Depilação masculina (costas/peito)",
+   "preco": 60,
+   "duracao": 40
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLc8OkiNfBrS9G-CQYCmPIZ6nQ7WliidoNy7JqEGh9-byG4mxu2CWfzLboixbzS00_woVngD9CUreLXG4Q98MEOCmv3hFWWZotSPD4SeH1w0HBro0WTW3LHywrivnawqPYrS-UUw_ZiQMDh-=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLc8OkiNfBrS9G-CQYCmPIZ6nQ7WliidoNy7JqEGh9-byG4mxu2CWfzLboixbzS00_woVngD9CUreLXG4Q98MEOCmv3hFWWZotSPD4SeH1w0HBro0WTW3LHywrivnawqPYrS-UUw_ZiQMDh-=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/niceessencia",
-  "senha_demo": "demo4815"
+  "usuario": "niceessencia",
+  "senha_demo": "demo5684"
  }
 }

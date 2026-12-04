@@ -43,13 +43,45 @@
   "dom": null
  },
  "intervalo_min": 30,
- "servicos": "PET",
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
  "fotos": [
-  "https://lh3.googleusercontent.com/AABkmLd7qm-qibbntrbjs15E-3SIQchEvFl9T0oLGhqcP-dpxJ1GT8xn2qmvvE6s1F0RihkC7-I8MlRNJsF7orSr71Gg_IMe2gPwMgDT3GisZgWUE0VN-rfXbmqbkHIGEEbm2FqOLCwj4j6z7a9w=w1000-k-no"
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLd7qm-qibbntrbjs15E-3SIQchEvFl9T0oLGhqcP-dpxJ1GT8xn2qmvvE6s1F0RihkC7-I8MlRNJsF7orSr71Gg_IMe2gPwMgDT3GisZgWUE0VN-rfXbmqbkHIGEEbm2FqOLCwj4j6z7a9w=w1000-k-no"
  ],
  "precos_ilustrativos": true,
  "painel": {
-  "usuario": "grass-cs/petcelest",
-  "senha_demo": "demo5707"
+  "usuario": "petcelest",
+  "senha_demo": "demo4240"
  }
 }
