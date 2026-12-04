@@ -1,0 +1,49 @@
+{
+ "slug": "podologa-iara-karsten-blumenau",
+ "nome": "Podóloga Iara Karsten",
+ "categoria": "Podologia",
+ "tema": "saude",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Blumenau",
+ "bairro": "Centro",
+ "endereco": "R. 7 de Setembro, 967 - Sl 302 - Centro, Blumenau - SC, 89010-920",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94df18c1f974a697:0x13a67a78fcfa2f84",
+ "whatsapp": "5547999449910",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 69,
+ "slogan": "Nota 5,0 no Google. Agende sua podologia online.",
+ "sobre": "Podologia no Centro de Blumenau.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:00"
+  ],
+  "ter": [
+   "09:00",
+   "19:00"
+  ],
+  "qua": [
+   "09:00",
+   "19:00"
+  ],
+  "qui": [
+   "09:00",
+   "19:00"
+  ],
+  "sex": null,
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": "POD",
+ "fotos": [
+  "https://lh3.googleusercontent.com/AABkmLca7biq8305X2ReIf2wv1jH1IcpvGwhzkAKyUEEfEtVI89ESddXPptSXmwFuFw8NWLc1xaEI8_jQQq6y2o7SiLyVlvKVYPPDdnsMtjRf0Iyv8w93sM59GOq6sQUmvT_kB_7Q-U=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "grass-cs/iarakarsten",
+  "senha_demo": "demo1478"
+ }
+}

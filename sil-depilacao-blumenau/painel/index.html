@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel · Sil Depilação | Blumenau</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+.t-barbearia{--bg:#0f0f10;--bg2:#17171a;--card:#1d1d21;--line:#2c2c31;--tx:#f3efe8;--mut:#a9a39a;--ac:#c9a46a;--ac-tx:#141414}
+.t-beleza{--bg:#fbf6f2;--bg2:#f5ebe4;--card:#fff;--line:#ead9cf;--tx:#3b2a2e;--mut:#7d6a6e;--ac:#b76e79;--ac-tx:#fff}
+.t-pet{--bg:#f7fbfa;--bg2:#ecf6f3;--card:#ffffff;--line:#d5e8e2;--tx:#1f3530;--mut:#5d756f;--ac:#1f9e83;--ac-tx:#ffffff}
+.t-auto{--bg:#0d1117;--bg2:#141a22;--card:#19212b;--line:#283240;--tx:#eef2f6;--mut:#9aa6b4;--ac:#3fa9f5;--ac-tx:#071018}
+.t-saude{--bg:#f8faf7;--bg2:#eef4ec;--card:#ffffff;--line:#dbe6d7;--tx:#24332a;--mut:#62736a;--ac:#4f8a68;--ac-tx:#ffffff}
+.t-tattoo{--bg:#0e0d0d;--bg2:#171515;--card:#1e1b1b;--line:#302a2a;--tx:#f2ecec;--mut:#a89e9e;--ac:#d0453c;--ac-tx:#ffffff}
+.t-aula{--bg:#f7f8fc;--bg2:#eceff8;--card:#ffffff;--line:#d9deef;--tx:#232842;--mut:#626a86;--ac:#4a5bd4;--ac-tx:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Playfair Display",serif;font-weight:700}
+.btn{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid transparent;font:600 14px Inter,sans-serif;cursor:pointer}
+.btn-ac{background:var(--ac);color:var(--ac-tx)}.btn-gh{background:transparent;color:var(--tx);border-color:var(--line)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+input.in{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--tx);padding:0 14px;font:16px Inter,sans-serif}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px}
+.lcard{width:100%;max-width:400px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px}
+.lcard h1{font-size:26px;margin-bottom:4px}.lcard p{color:var(--mut);margin-bottom:22px}
+.lbl{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+.err{color:#d9534f;font-size:14px;min-height:20px;margin-top:10px}
+.hint{background:var(--bg2);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mut);margin-top:14px}
+.app{display:none;max-width:1100px;margin:0 auto;padding:20px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.bar h1{font-size:24px}.bar small{display:block;color:var(--mut);font:400 13px Inter}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.kpi .k{font-size:13px;color:var(--mut)}.kpi .v{font-size:30px;font-weight:700;margin:2px 0}.kpi .r{font-size:13px;color:var(--ac);font-weight:600}
+.grid{display:grid;grid-template-columns:1.25fr .75fr;gap:14px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.box h2{font-size:19px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.dnav{display:flex;gap:6px;align-items:center}
+.dnav input{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--tx);padding:0 10px;font:14px Inter}
+.item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item .h{font-weight:700;font-size:17px}.item .c{font-weight:600}.item .s{font-size:13px;color:var(--mut)}
+.tag{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.tag.concluido{color:#3fb66b;border-color:#3fb66b}.tag.cancelado{color:#d9534f;border-color:#d9534f;text-decoration:line-through}
+.acts{display:flex;gap:6px;margin-top:6px}.acts button{min-height:32px;padding:0 10px;font-size:12px;border-radius:8px}
+.empty{color:var(--mut);padding:24px 0;text-align:center}
+.chart{display:flex;align-items:flex-end;gap:6px;height:170px;padding-top:10px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.col .b{width:100%;background:var(--ac);border-radius:6px 6px 2px 2px;min-height:2px;opacity:.9}
+.col .n{font-size:11px;color:var(--mut)}.col .q{font-size:11px;font-weight:600}
+.top li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);list-style:none;font-size:14px}
+.demo{background:var(--ac);color:var(--ac-tx);text-align:center;font-size:13px;padding:7px;font-weight:500}
+</style>
+</head>
+<body class="t-beleza">
+<div class="demo" id="demoBar" hidden>Painel de demonstração com agendamentos de exemplo.</div>
+<div class="login" id="login">
+  <form class="lcard" id="lform">
+    <h1 data-f="nome"></h1>
+    <p>Área do profissional</p>
+    <label class="lbl" for="u">Usuário</label><input class="in" id="u" autocomplete="username" autocapitalize="none">
+    <label class="lbl" for="p">Senha</label><input class="in" id="p" type="password" autocomplete="current-password">
+    <div class="err" id="lerr" role="alert"></div>
+    <button class="btn btn-ac" style="width:100%">Entrar</button>
+    <div class="hint" id="hint" hidden></div>
+  </form>
+</div>
+<div class="app" id="app">
+  <div class="bar"><h1><span data-f="nome"></span><small>Painel de atendimentos</small></h1><div style="display:flex;gap:8px"><a class="btn btn-gh" href="../" style="display:inline-flex;align-items:center;text-decoration:none">Ver site</a><button class="btn btn-gh" id="sair">Sair</button></div></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid">
+    <div class="box"><h2>Agenda <span class="dnav"><button class="btn btn-gh" id="prev" aria-label="Dia anterior" style="min-height:40px;padding:0 12px">‹</button><input type="date" id="dia"><button class="btn btn-gh" id="next" aria-label="Próximo dia" style="min-height:40px;padding:0 12px">›</button></span></h2><div id="lista"></div></div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="box"><h2>Atendimentos no ano</h2><div class="chart" id="chart"></div></div>
+      <div class="box"><h2>Serviços mais pedidos (mês)</h2><ul class="top" id="topSvc"></ul></div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const CFG={"slug":"sil-depilacao-blumenau","nome":"Sil Depilação","categoria":"Depilação","tema":"beleza","produto":"agenda","modo":"demo","cidade":"Blumenau","bairro":"Centro","endereco":"R. Bertolino Â. de Souza, 160 - Sl 8 - Centro, Blumenau - SC, 89012-000","maps_url":"https://www.google.com/maps/place/data=!4m2!3m1!1s0x94df19182082117f:0x737fdd9df860b96","whatsapp":"5547996027147","instagram":"","nota":5,"avaliacoes":34,"slogan":"Nota 5,0 no Google. Agende sua depilação online.","sobre":"Depilação no Centro de Blumenau.","horarios":{"seg":null,"ter":["08:00","18:00"],"qua":["08:00","18:00"],"qui":["08:00","18:00"],"sex":["08:00","18:00"],"sab":["09:00","16:00"],"dom":null},"intervalo_min":30,"servicos":"DEP","fotos":["https://lh3.googleusercontent.com/AABkmLfVU0M8YhXyw4vHkOTYkuSejxvoEuIHygTcEGcxqRrFw9wTXu4XAwtezV_-K7kjYL7MfmgHpg4zrFEPoHCbAet38j5ieij10_Yyc4Kft4csuTfAEHhmTb0GlSXK4_WYqJfFZPDVJA=w1000-k-no"],"precos_ilustrativos":true,"painel":{"usuario":"grass-cs/sildepilacao","senha_demo":"demo8322"},"supabase":{"url":"","anon":""},"email_dominio":"painel.rkgrowth.app"};
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const DIAS=['dom','seg','ter','qua','qui','sex','sab'];
+const isDemo=CFG.modo!=='real';
+let sb=null,DATA=[];
+if(!isDemo&&CFG.supabase&&CFG.supabase.url)sb=window.supabase.createClient(CFG.supabase.url,CFG.supabase.anon);
+document.querySelectorAll('[data-f]').forEach(el=>el.textContent=CFG[el.dataset.f]||'');
+$('#demoBar').hidden=!isDemo;
+if(isDemo){$('#hint').hidden=false;$('#hint').innerHTML='Demonstração: usuário <b>'+CFG.painel.usuario+'</b> · senha <b>'+CFG.painel.senha_demo+'</b>'}
+
+function rnd(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const NOMES=['Lucas','Rafael','Bruno','Mateus','Pedro','Gabriel','Felipe','Diego','Thiago','André','Carla','Juliana','Fernanda','Camila','Aline','Patrícia','Bianca','Larissa','Renata','Vanessa'];
+function fake(){
+  const r=rnd(CFG.slug.length*7919);const out=[];const hoje=new Date();
+  for(let i=-330;i<=14;i++){const d=new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()+i);const h=CFG.horarios[DIAS[d.getDay()]];if(!h)continue;
+    const [a]=h[0].split(':').map(Number),[b]=h[1].split(':').map(Number);const n=Math.floor(r()*(i>0?4:7))+2;const usados=new Set();
+    for(let k=0;k<n;k++){const hr=a+Math.floor(r()*(b-a));const mm=r()<.5?'00':'30';const t=pad(hr)+':'+mm;if(usados.has(t))continue;usados.add(t);const s=CFG.servicos[Math.floor(r()*CFG.servicos.length)];
+      out.push({id:'f'+i+k,cliente:NOMES[Math.floor(r()*NOMES.length)]+' '+'ABCDEFGLMNRS'[Math.floor(r()*12)]+'.',telefone:'5541999'+String(Math.floor(r()*1e6)).padStart(6,'0'),servico:s.nome,preco:s.preco,data:iso(d),hora:t,status:i<0?(r()<.07?'cancelado':'concluido'):'confirmado'})}}
+  let loc=[];try{loc=JSON.parse(localStorage.getItem('ag_'+CFG.slug)||'[]')}catch(e){}
+  return out.concat(loc);
+}
+async function carregar(){
+  if(sb){const{data,error}=await sb.from('agendamentos').select('*').eq('loja',CFG.slug).gte('data',new Date().getFullYear()-1+'-01-01').order('data').order('hora');DATA=error?[]:data}
+  else DATA=fake();
+  render();
+}
+function render(){
+  const hoje=new Date();const tIso=iso(hoje);
+  const ini=new Date(hoje);ini.setDate(hoje.getDate()-((hoje.getDay()+6)%7));const sIni=iso(ini);const fim=new Date(ini);fim.setDate(ini.getDate()+6);const sFim=iso(fim);
+  const mes=tIso.slice(0,7),ano=tIso.slice(0,4);
+  const ok=DATA.filter(a=>a.status!=='cancelado');
+  const grp=[['Hoje',a=>a.data===tIso],['Esta semana',a=>a.data>=sIni&&a.data<=sFim],['Este mês',a=>a.data.startsWith(mes)],['Este ano',a=>a.data.startsWith(ano)]];
+  $('#kpis').innerHTML=grp.map(([k,f])=>{const l=ok.filter(f);return '<div class="kpi"><div class="k">'+k+'</div><div class="v">'+l.length+'</div><div class="r">'+brl(l.reduce((s,a)=>s+Number(a.preco||0),0))+'</div></div>'}).join('');
+  const meses=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];const cnt=meses.map((_,i)=>ok.filter(a=>a.data.startsWith(ano+'-'+pad(i+1))).length);const mx=Math.max(1,...cnt);
+  $('#chart').innerHTML=cnt.map((c,i)=>'<div class="col"><span class="q">'+(c||'')+'</span><div class="b" style="height:'+(c/mx*130)+'px"></div><span class="n">'+meses[i]+'</span></div>').join('');
+  const tm={};ok.filter(a=>a.data.startsWith(mes)).forEach(a=>tm[a.servico]=(tm[a.servico]||0)+1);
+  $('#topSvc').innerHTML=Object.entries(tm).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([s,n])=>'<li><span>'+s+'</span><b>'+n+'</b></li>').join('')||'<li>Sem atendimentos ainda</li>';
+  lista();
+}
+function lista(){
+  const d=$('#dia').value;const l=DATA.filter(a=>a.data===d).sort((a,b)=>a.hora.localeCompare(b.hora));
+  const nomeSt={confirmado:'Confirmado',concluido:'Concluído',cancelado:'Cancelado'};
+  $('#lista').innerHTML=l.length?l.map(a=>'<div class="item"><div class="h">'+a.hora+'</div><div><div class="c">'+a.cliente+'</div><div class="s">'+a.servico+' · '+brl(Number(a.preco||0))+'</div>'+(a.status==='confirmado'?'<div class="acts"><button class="btn btn-gh" data-id="'+a.id+'" data-s="concluido">Concluir</button><button class="btn btn-gh" data-id="'+a.id+'" data-s="cancelado">Cancelar</button><a class="btn btn-gh" style="display:inline-flex;align-items:center;min-height:32px;padding:0 10px;font-size:12px;border-radius:8px;text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/'+(a.telefone.startsWith('55')?a.telefone:'55'+a.telefone)+'">WhatsApp</a></div>':'')+'</div><span class="tag '+a.status+'">'+nomeSt[a.status]+'</span></div>').join(''):'<div class="empty">Nenhum agendamento neste dia.</div>';
+}
+$('#lista').addEventListener('click',async e=>{const b=e.target.closest('button[data-id]');if(!b)return;const a=DATA.find(x=>String(x.id)===b.dataset.id);if(!a)return;
+  if(sb){const{error}=await sb.from('agendamentos').update({status:b.dataset.s}).eq('id',a.id);if(error)return alert('Não foi possível atualizar.')}
+  a.status=b.dataset.s;render()});
+$('#dia').value=iso(new Date());$('#dia').onchange=lista;
+const shift=n=>{const d=new Date($('#dia').value+'T12:00');d.setDate(d.getDate()+n);$('#dia').value=iso(d);lista()};
+$('#prev').onclick=()=>shift(-1);$('#next').onclick=()=>shift(1);
+function entrar(){$('#login').style.display='none';$('#app').style.display='block';carregar()}
+$('#lform').onsubmit=async e=>{e.preventDefault();const u=$('#u').value.trim().toLowerCase(),p=$('#p').value;$('#lerr').textContent='';
+  if(isDemo){if(u===CFG.painel.usuario&&p===CFG.painel.senha_demo){sessionStorage.setItem('ok_'+CFG.slug,'1');entrar()}else $('#lerr').textContent='Usuário ou senha incorretos.';return}
+  const{error}=await sb.auth.signInWithPassword({email:u+'@'+CFG.email_dominio,password:p});if(error){$('#lerr').textContent='Usuário ou senha incorretos.';return}entrar()};
+$('#sair').onclick=async()=>{if(sb)await sb.auth.signOut();sessionStorage.removeItem('ok_'+CFG.slug);location.reload()};
+(async()=>{if(isDemo){if(sessionStorage.getItem('ok_'+CFG.slug))entrar()}else if(sb){const{data}=await sb.auth.getSession();if(data.session)entrar()}})();
+</script>
+</body>
+</html>

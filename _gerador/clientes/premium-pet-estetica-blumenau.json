@@ -1,0 +1,55 @@
+{
+ "slug": "premium-pet-estetica-blumenau",
+ "nome": "Premium Pet Estética Animal",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Blumenau",
+ "bairro": "Velha",
+ "endereco": "R. Frederico Lübke, 52 - Velha, Blumenau - SC, 89036-418",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94df1f44167791bf:0x5da0508103ccdfce",
+ "whatsapp": "5547988463028",
+ "instagram": "premiumpetplusbnu",
+ "nota": 4.9,
+ "avaliacoes": 53,
+ "slogan": "Nota 4,9 no Google. Agende o banho do seu pet online.",
+ "sobre": "Estética animal na Velha, em Blumenau.",
+ "horarios": {
+  "seg": [
+   "07:30",
+   "18:30"
+  ],
+  "ter": [
+   "07:30",
+   "18:30"
+  ],
+  "qua": [
+   "07:30",
+   "18:30"
+  ],
+  "qui": [
+   "07:30",
+   "18:30"
+  ],
+  "sex": [
+   "07:30",
+   "18:30"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": "PET",
+ "fotos": [
+  "https://lh3.googleusercontent.com/AABkmLfFdqp4GmtQbk2nlkVju2g3PvGGzfryK6eCVeDKvNcjZB1rGHT3fM1U-2z-yiDf-ciTW2nxKixoy48uRVddfxm4I22V5Dq0bf2xiv-n_y7EPZA97oWfAc9H0miU2ah4Vc3o0n4l=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "grass-cs/premiumpet",
+  "senha_demo": "demo8161"
+ }
+}

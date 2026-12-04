@@ -1,0 +1,55 @@
+{
+ "slug": "pet-celest-blumenau",
+ "nome": "Pet Celest",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Blumenau",
+ "bairro": "Velha",
+ "endereco": "R. João Pessoa, 541 - Velha, Blumenau - SC, 89036-001",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94df19bb2f321685:0x5bc6fe8bcf66c3b6",
+ "whatsapp": "5547992639371",
+ "instagram": "petcelest",
+ "nota": 5.0,
+ "avaliacoes": 51,
+ "slogan": "Nota 5,0 no Google. Agende o banho do seu pet online.",
+ "sobre": "Banho e tosa na Velha, em Blumenau.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "18:00"
+  ],
+  "ter": [
+   "09:00",
+   "18:00"
+  ],
+  "qua": [
+   "09:00",
+   "18:00"
+  ],
+  "qui": [
+   "09:00",
+   "18:00"
+  ],
+  "sex": [
+   "09:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "16:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": "PET",
+ "fotos": [
+  "https://lh3.googleusercontent.com/AABkmLd7qm-qibbntrbjs15E-3SIQchEvFl9T0oLGhqcP-dpxJ1GT8xn2qmvvE6s1F0RihkC7-I8MlRNJsF7orSr71Gg_IMe2gPwMgDT3GisZgWUE0VN-rfXbmqbkHIGEEbm2FqOLCwj4j6z7a9w=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "grass-cs/petcelest",
+  "senha_demo": "demo5707"
+ }
+}

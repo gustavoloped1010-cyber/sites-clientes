@@ -1,0 +1,55 @@
+{
+ "slug": "nice-essencia-da-beleza-blumenau",
+ "nome": "Nice Essência da Beleza",
+ "categoria": "Depilação",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Blumenau",
+ "bairro": "Itoupava Central",
+ "endereco": "R. André Ricardo Luchini, 300 - Itoupava Central, Blumenau - SC, 89062-235",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94dee14567d18e23:0x522685e1872fe4e2",
+ "whatsapp": "5547984167983",
+ "instagram": "espaco.flordecera",
+ "nota": 5.0,
+ "avaliacoes": 88,
+ "slogan": "Nota 5,0 no Google. Agende sua depilação online.",
+ "sobre": "Depilação feminina e masculina na Itoupava Central, em Blumenau.",
+ "horarios": {
+  "seg": [
+   "08:30",
+   "19:30"
+  ],
+  "ter": [
+   "08:30",
+   "18:00"
+  ],
+  "qua": [
+   "08:30",
+   "19:30"
+  ],
+  "qui": [
+   "08:30",
+   "19:30"
+  ],
+  "sex": [
+   "08:30",
+   "19:30"
+  ],
+  "sab": [
+   "08:00",
+   "17:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": "DEP",
+ "fotos": [
+  "https://lh3.googleusercontent.com/AABkmLc8OkiNfBrS9G-CQYCmPIZ6nQ7WliidoNy7JqEGh9-byG4mxu2CWfzLboixbzS00_woVngD9CUreLXG4Q98MEOCmv3hFWWZotSPD4SeH1w0HBro0WTW3LHywrivnawqPYrS-UUw_ZiQMDh-=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "grass-cs/niceessencia",
+  "senha_demo": "demo4815"
+ }
+}

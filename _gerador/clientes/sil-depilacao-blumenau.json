@@ -1,0 +1,52 @@
+{
+ "slug": "sil-depilacao-blumenau",
+ "nome": "Sil Depilação",
+ "categoria": "Depilação",
+ "tema": "beleza",
+ "produto": "agenda",
+ "modo": "demo",
+ "cidade": "Blumenau",
+ "bairro": "Centro",
+ "endereco": "R. Bertolino Â. de Souza, 160 - Sl 8 - Centro, Blumenau - SC, 89012-000",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94df19182082117f:0x737fdd9df860b96",
+ "whatsapp": "5547996027147",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 34,
+ "slogan": "Nota 5,0 no Google. Agende sua depilação online.",
+ "sobre": "Depilação no Centro de Blumenau.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "09:00",
+   "16:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": "DEP",
+ "fotos": [
+  "https://lh3.googleusercontent.com/AABkmLfVU0M8YhXyw4vHkOTYkuSejxvoEuIHygTcEGcxqRrFw9wTXu4XAwtezV_-K7kjYL7MfmgHpg4zrFEPoHCbAet38j5ieij10_Yyc4Kft4csuTfAEHhmTb0GlSXK4_WYqJfFZPDVJA=w1000-k-no"
+ ],
+ "precos_ilustrativos": true,
+ "painel": {
+  "usuario": "grass-cs/sildepilacao",
+  "senha_demo": "demo8322"
+ }
+}
