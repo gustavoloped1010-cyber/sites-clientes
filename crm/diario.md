@@ -39,3 +39,4 @@
 - 05/12 13h — +Sol (13:01), Monis (13:19) = 5/30. IA da Vanessa respondeu de novo — ignorada.
 - 05/12 14h — +lembrete Jessica (14:01), Eliana Costa (14:19) = 7/30. Jessica recusou (optout). Sol reagiu ❤️.
 - 05/12 15h — +Império (15:02), lembrete Odin (15:19) = 9/30. Lembretes de 01/12 concluídos.
+- 05/12 16h — +Blonde Hair/Gabriel (16:01), Tiago Costa Tattoo (16:20) = 11/30.
