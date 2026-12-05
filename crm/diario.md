@@ -32,3 +32,4 @@
 - 03/12 17:27 — WhatsApp aplicou bloqueio de 24h no Web (suspeita de disparo). Gustavo: reativar ~04/12 17:30 e passar a 30 mensagens/dia.
 - 04/12 13h — WhatsApp em pausa (bloqueio 24h). +13 demos Blumenau (pet, podologia, depilação, massoterapia). Fila: 27 site_pronto.
 - 04/12 18:32 — Gustavo vai logar o WhatsApp Web mais tarde; sábado 09:00 começa 30/dia. Rotina: novos seg–sáb; respostas todos os dias, de hora em hora com o PC ligado.
+- 05/12 10:38 — Gustavo: novo preço agenda R$197,90; apresentação R$97 ou R$50 sem domínio, conforme o lead. Ele conecta o WhatsApp ~10:55.
