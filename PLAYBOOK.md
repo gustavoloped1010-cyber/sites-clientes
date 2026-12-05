@@ -82,6 +82,8 @@ Tom: Gustavo falando, simples, educado, curto, sem textão, sem gírias forçada
 
 **"Não tenho interesse"** → "Sem problemas, obrigado pelo retorno! Vou tirar a demonstração do ar." Remova `_gerador/clientes/<slug>.json` e a pasta `<slug>/`, push, status `perdido`, e coloque o telefone em `crm/optout.txt`.
 
+**Resposta de IA (regra do Gustavo, 05/12):** se a mensagem recebida tiver o selo **"IA"** (com o ícone de brilho ✦) embaixo, ao lado do horário, ela foi escrita pela IA da Meta, não por uma pessoa. **Não responda à IA** e não negocie com ela — ela não decide nada. Marque no CRM `proximo_passo` = "IA respondeu; aguardar humano" e só volte a falar quando chegar uma mensagem **sem** o selo IA (pessoa de verdade). Isso vale também para menus e mensagens automáticas de saudação/ausência. Negociação, preço e venda: **só com humanos**.
+
 **Sem resposta** → após 2 dias úteis, **um único** lembrete curto ("Oi, tudo bem? Conseguiu ver o site que montei pra {nome}? Qualquer dúvida é só me chamar por aqui 😊"). Nunca mais de uma tentativa (risco de bloqueio — regra do Gustavo 03/12). Sem resposta ao lembrete → status `perdido` e tirar a demo do ar após 7 dias.
 
 **"É robô / é automático?"** → Nunca negue. "Sou o assistente do Gustavo e cuido do atendimento por aqui; ele acompanha tudo e, se preferir, ele mesmo te liga."
