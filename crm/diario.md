@@ -36,3 +36,4 @@
 - 05/12 12:00 — WhatsApp reconectado. Studio Massoterapia confirmado (saiu 03/12). Gustavo atendendo pessoalmente Yasmin, Jana e Leandra (não interferir). Envios 05/12: 1/30 (Espaço Cris 12:04).
 - 05/12 12h — envios: Espaço Cris (12:04), Studio Vanessa Alves (12:23), lembrete Lindsay (12:40) = 3/30. Espaço da Mulher descartado (Booksy).
 - 05/12 12:43 — Gustavo: não conversar com IA (selo 'IA' sob a mensagem); negociar só com humanos.
+- 05/12 13h — +Sol (13:01), Monis (13:19) = 5/30. IA da Vanessa respondeu de novo — ignorada.
