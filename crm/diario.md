@@ -40,3 +40,4 @@
 - 05/12 14h — +lembrete Jessica (14:01), Eliana Costa (14:19) = 7/30. Jessica recusou (optout). Sol reagiu ❤️.
 - 05/12 15h — +Império (15:02), lembrete Odin (15:19) = 9/30. Lembretes de 01/12 concluídos.
 - 05/12 16h — +Blonde Hair/Gabriel (16:01), Tiago Costa Tattoo (16:20) = 11/30.
+- 05/12 fechamento envios — 13/30 (Cova 17:01, Maikon 17:19). Recusas: Jessica. Descartes: Espaço da Mulher (Booksy). Gustavo atende Yasmin/Jana/Leandra.
