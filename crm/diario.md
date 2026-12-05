@@ -37,3 +37,4 @@
 - 05/12 12h — envios: Espaço Cris (12:04), Studio Vanessa Alves (12:23), lembrete Lindsay (12:40) = 3/30. Espaço da Mulher descartado (Booksy).
 - 05/12 12:43 — Gustavo: não conversar com IA (selo 'IA' sob a mensagem); negociar só com humanos.
 - 05/12 13h — +Sol (13:01), Monis (13:19) = 5/30. IA da Vanessa respondeu de novo — ignorada.
+- 05/12 14h — +lembrete Jessica (14:01), Eliana Costa (14:19) = 7/30. Jessica recusou (optout). Sol reagiu ❤️.
