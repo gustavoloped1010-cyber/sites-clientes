@@ -34,3 +34,4 @@
 - 04/12 18:32 — Gustavo vai logar o WhatsApp Web mais tarde; sábado 09:00 começa 30/dia. Rotina: novos seg–sáb; respostas todos os dias, de hora em hora com o PC ligado.
 - 05/12 10:38 — Gustavo: novo preço agenda R$197,90; apresentação R$97 ou R$50 sem domínio, conforme o lead. Ele conecta o WhatsApp ~10:55.
 - 05/12 12:00 — WhatsApp reconectado. Studio Massoterapia confirmado (saiu 03/12). Gustavo atendendo pessoalmente Yasmin, Jana e Leandra (não interferir). Envios 05/12: 1/30 (Espaço Cris 12:04).
+- 05/12 12h — envios: Espaço Cris (12:04), Studio Vanessa Alves (12:23), lembrete Lindsay (12:40) = 3/30. Espaço da Mulher descartado (Booksy).
