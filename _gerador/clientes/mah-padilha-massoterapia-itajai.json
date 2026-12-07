@@ -1,0 +1,83 @@
+{
+ "slug": "mah-padilha-massoterapia-itajai",
+ "nome": "Mah Padilha Massoterapia",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "São Vicente",
+ "endereco": "R. Antônio Peirão, 98 - São Vicente, Itajaí - SC, 88309-170",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cdcf2db4a847:0xf4155f36177f9072",
+ "whatsapp": "5547999276804",
+ "instagram": "mahpadilhad",
+ "nota": 5.0,
+ "avaliacoes": 33,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem pelo WhatsApp.",
+ "sobre": "Massoterapia no bairro São Vicente, em Itajaí.",
+ "horarios": {
+  "seg": [
+   "10:00",
+   "20:30"
+  ],
+  "ter": [
+   "10:00",
+   "14:00"
+  ],
+  "qua": [
+   "10:00",
+   "20:30"
+  ],
+  "qui": [
+   "10:00",
+   "20:30"
+  ],
+  "sex": [
+   "10:00",
+   "20:30"
+  ],
+  "sab": [
+   "10:00",
+   "15:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfwA5t27d_EUy4vmE5Z5Qp9PfPZHnt4CTMdCJNjft1LGMukEAxc-n4KA7F47DYPUaEgIZhV_WE7qlqpUee1lSZJcWiyeuW87TFTsmEd15xhR7Wk-2xjJqcPAsqGBWebsXJs9Pf96tBTstTz=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

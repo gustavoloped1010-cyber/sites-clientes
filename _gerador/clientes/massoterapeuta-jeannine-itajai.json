@@ -1,0 +1,80 @@
+{
+ "slug": "massoterapeuta-jeannine-itajai",
+ "nome": "Massoterapeuta Jeannine",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "Centro",
+ "endereco": "R. Hercílio Luz, 381 - Sl 211 - Centro, Itajaí - SC, 88301-001",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cd00708838dd:0x48861a47a6fcb045",
+ "whatsapp": "5547991636625",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 50,
+ "slogan": "Nota 5,0 no Google. Agende sua massagem pelo WhatsApp.",
+ "sobre": "Massoterapia no bairro Centro, em Itajaí.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "20:00"
+  ],
+  "ter": [
+   "08:00",
+   "20:00"
+  ],
+  "qua": [
+   "08:00",
+   "20:00"
+  ],
+  "qui": [
+   "08:00",
+   "20:00"
+  ],
+  "sex": [
+   "08:00",
+   "20:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLffZ6qkvvaGMwW_Xnjohhwt7WMZR9ek_KI-6QnDn2-h8p1lFVhw09DmVWeXj3TMzLM-v3lnwZywYzvO6BkVvHbzytTDPoiJIcWyyEm2oQD9jUZLQd3OPvD_mwy9ktsl8JCqPyjz7Nie-9FM=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

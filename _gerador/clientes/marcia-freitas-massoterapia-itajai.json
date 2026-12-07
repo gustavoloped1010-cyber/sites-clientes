@@ -1,0 +1,80 @@
+{
+ "slug": "marcia-freitas-massoterapia-itajai",
+ "nome": "Márcia Freitas Massoterapeuta",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "Fazenda",
+ "endereco": "Av. Sete de Setembro, 1178 - Fazenda, Itajaí - SC, 88301-202",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cbf4417338a3:0xdf154661fbd2e126",
+ "whatsapp": "5547996414794",
+ "instagram": "",
+ "nota": 4.8,
+ "avaliacoes": 72,
+ "slogan": "Nota 4,8 no Google. Agende sua massagem pelo WhatsApp.",
+ "sobre": "Massoterapia no bairro Fazenda, em Itajaí.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "20:00"
+  ],
+  "ter": [
+   "08:00",
+   "20:00"
+  ],
+  "qua": [
+   "08:00",
+   "20:00"
+  ],
+  "qui": [
+   "08:00",
+   "20:00"
+  ],
+  "sex": [
+   "08:00",
+   "20:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLd2l59oR6zVmbA201k5RVaRehvH6NtBZt5vriEFamhAvCOo4V7-jm1oi5G9O3ExtWp7lDJxmbMMaox2RAvOtlF1sqN6cEpgXRMJI22e6QFF9Q3jetXxNlGAB6V2X8CO6S9L71x_=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

@@ -1,0 +1,80 @@
+{
+ "slug": "graziela-pet-spa-itajai",
+ "nome": "Graziela Pet Spa",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "Dom Bosco",
+ "endereco": "Rua Miguel Kunifas, 155 - Dom Bosco, Itajaí - SC, 88307-060",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cc7f3b74e4f1:0x23900c9aa688042e",
+ "whatsapp": "5547984833825",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 183,
+ "slogan": "Nota 4,9 no Google. Agende o banho do seu pet pelo WhatsApp.",
+ "sobre": "Banho e tosa no bairro Dom Bosco, em Itajaí.",
+ "horarios": {
+  "seg": [
+   "07:30",
+   "18:30"
+  ],
+  "ter": [
+   "07:30",
+   "18:30"
+  ],
+  "qua": [
+   "07:30",
+   "18:00"
+  ],
+  "qui": [
+   "07:30",
+   "18:00"
+  ],
+  "sex": [
+   "07:30",
+   "18:00"
+  ],
+  "sab": null,
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLePJ2kVDiFfSdXfmUHemdL9L0m2vDAKsE6g6JmDl25YINmmCLQF0JxQonQZd-f7WbrOOy8rvlkHAfpQAQT9DSB3pdgmu9mMiXkmexCV5dSyz3Wk6YTmoIVr1eXXa8ZzNU81KxU=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

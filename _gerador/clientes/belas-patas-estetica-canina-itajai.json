@@ -1,0 +1,80 @@
+{
+ "slug": "belas-patas-estetica-canina-itajai",
+ "nome": "Belas Patas Estética Canina",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "São Judas",
+ "endereco": "R. Carolina Vailatti, 45 - São Judas, Itajaí - SC, 88304-401",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cdb25777f8d1:0x4c937dc97fc19339",
+ "whatsapp": "5547997397190",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 35,
+ "slogan": "Nota 5,0 no Google. Agende o banho do seu pet pelo WhatsApp.",
+ "sobre": "Banho e tosa no bairro São Judas, em Itajaí.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:30",
+   "18:30"
+  ],
+  "qua": [
+   "08:30",
+   "18:30"
+  ],
+  "qui": [
+   "08:30",
+   "18:30"
+  ],
+  "sex": [
+   "08:30",
+   "18:30"
+  ],
+  "sab": [
+   "08:30",
+   "12:30"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcn-oxKx0c-ClzElHlTeM5LNXXqvCy1ag2SgHn-7fTCpDt0ThAebInE8LKdFLeGzJmPYWIBvOOFDREsBk8g3-OD8a8_X38MlTUF7VafCZDZls9OVJQTycw2TEtXtxf0vzhux74=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

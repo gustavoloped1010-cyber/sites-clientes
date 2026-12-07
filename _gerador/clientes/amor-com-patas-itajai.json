@@ -1,0 +1,80 @@
+{
+ "slug": "amor-com-patas-itajai",
+ "nome": "Amor com Patas Banho e Tosa",
+ "categoria": "Banho e tosa",
+ "tema": "pet",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "Cordeiros",
+ "endereco": "R. Rio de Janeiro, 74 - Cordeiros, Itajaí - SC, 88310-430",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cdef74d58fa5:0xffbd65a69238a4db",
+ "whatsapp": "5547996472231",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 60,
+ "slogan": "Nota 5,0 no Google. Agende o banho do seu pet pelo WhatsApp.",
+ "sobre": "Banho e tosa no bairro Cordeiros, em Itajaí.",
+ "horarios": {
+  "seg": null,
+  "ter": [
+   "08:00",
+   "17:00"
+  ],
+  "qua": [
+   "08:00",
+   "17:00"
+  ],
+  "qui": [
+   "08:00",
+   "17:00"
+  ],
+  "sex": [
+   "08:00",
+   "17:00"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Banho (porte pequeno)",
+   "preco": 50,
+   "duracao": 60
+  },
+  {
+   "nome": "Banho (porte médio)",
+   "preco": 65,
+   "duracao": 75
+  },
+  {
+   "nome": "Banho (porte grande)",
+   "preco": 85,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa higiênica",
+   "preco": 70,
+   "duracao": 90
+  },
+  {
+   "nome": "Banho e tosa completa",
+   "preco": 95,
+   "duracao": 120
+  },
+  {
+   "nome": "Hidratação",
+   "preco": 30,
+   "duracao": 20,
+   "descricao": "Adicional ao banho."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeRtazyn9IC-M8HAZEQOsLONAw7x0b0Fq0jtoyxq9BP4KK0en_dCn-yjDM4VjexwoWxJj7QYfqHMReRSWcHIgycSwV7TrypgoRkdsEfLbYQogEEXV0ZSDKi4zpJuRPDKJvyI4IuRTammSE=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

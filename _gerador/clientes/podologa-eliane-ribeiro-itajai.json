@@ -1,0 +1,80 @@
+{
+ "slug": "podologa-eliane-ribeiro-itajai",
+ "nome": "Podóloga Eliane Ribeiro",
+ "categoria": "Podologia",
+ "tema": "saude",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "Barra do Rio",
+ "endereco": "R. Luiz José Bento da Silva, 64 - Barra do Rio, Itajaí - SC, 88305-530",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cd8f0c44ea3b:0x9f4e4c5659a31f42",
+ "whatsapp": "5547992140830",
+ "instagram": "",
+ "nota": 5.0,
+ "avaliacoes": 36,
+ "slogan": "Nota 5,0 no Google. Agende sua podologia pelo WhatsApp.",
+ "sobre": "Podologia no bairro Barra do Rio, em Itajaí.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "19:00"
+  ],
+  "ter": [
+   "08:00",
+   "19:00"
+  ],
+  "qua": [
+   "08:00",
+   "19:00"
+  ],
+  "qui": [
+   "08:00",
+   "19:00"
+  ],
+  "sex": [
+   "08:00",
+   "19:00"
+  ],
+  "sab": [
+   "08:00",
+   "19:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Podologia completa",
+   "preco": 90,
+   "duracao": 60
+  },
+  {
+   "nome": "Tratamento de unha encravada",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Remoção de calos e calosidades",
+   "preco": 80,
+   "duracao": 45
+  },
+  {
+   "nome": "Tratamento de micose (sessão)",
+   "preco": 100,
+   "duracao": 45
+  },
+  {
+   "nome": "Órtese / correção de unha",
+   "preco": 150,
+   "duracao": 60
+  },
+  {
+   "nome": "Reflexologia podal",
+   "preco": 80,
+   "duracao": 40
+  }
+ ],
+ "fotos": [],
+ "precos_ilustrativos": true
+}

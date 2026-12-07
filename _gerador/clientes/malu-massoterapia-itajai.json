@@ -1,0 +1,83 @@
+{
+ "slug": "malu-massoterapia-itajai",
+ "nome": "Malu Massoterapia",
+ "categoria": "Massoterapia",
+ "tema": "saude",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Itajaí",
+ "bairro": "São Vicente",
+ "endereco": "R. Profa. Erotides da Silva Fontes, 990 - São Vicente, Itajaí - SC, 88309-602",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94d8cd722a4c0fdb:0x926732af614d4480",
+ "whatsapp": "5547992750226",
+ "instagram": "malu.massoterapia",
+ "nota": 4.9,
+ "avaliacoes": 49,
+ "slogan": "Nota 4,9 no Google. Agende sua massagem pelo WhatsApp.",
+ "sobre": "Massoterapia no bairro São Vicente, em Itajaí.",
+ "horarios": {
+  "seg": [
+   "09:00",
+   "19:30"
+  ],
+  "ter": [
+   "09:00",
+   "19:30"
+  ],
+  "qua": [
+   "09:00",
+   "19:30"
+  ],
+  "qui": [
+   "09:00",
+   "19:30"
+  ],
+  "sex": [
+   "09:00",
+   "19:30"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Massagem relaxante",
+   "preco": 120,
+   "duracao": 60
+  },
+  {
+   "nome": "Drenagem linfática",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem modeladora",
+   "preco": 130,
+   "duracao": 60
+  },
+  {
+   "nome": "Massagem terapêutica",
+   "preco": 140,
+   "duracao": 60
+  },
+  {
+   "nome": "Pedras quentes",
+   "preco": 150,
+   "duracao": 75
+  },
+  {
+   "nome": "Pacote 10 sessões de drenagem",
+   "preco": 1100,
+   "duracao": 60,
+   "descricao": "Valor por pacote."
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcq4PdPzaOeYXewlNQU1oUMCpDG2wou0gzBpHK8Cyr_DcKH4VbA66ByjCEBHYZQr-SP8eJq8f8trpGsto8ksiOOGxNRL-TyNQDzM2hIEBHRuJd7prMJKxGoNsPEm497_pXKKFBH5V_hv6tl=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}
