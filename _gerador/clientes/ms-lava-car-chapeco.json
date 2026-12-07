@@ -1,0 +1,83 @@
+{
+ "slug": "ms-lava-car-chapeco",
+ "nome": "Ms Lava Car",
+ "categoria": "Lava-rápido",
+ "tema": "auto",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Chapecó",
+ "bairro": "Centro",
+ "endereco": "R. Dom Pedro F. Sardinha - Centro, Chapecó - SC, 89803-058",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e4b42982496473:0x825890ff638f46ea",
+ "whatsapp": "5549920008182",
+ "instagram": "",
+ "nota": 4.6,
+ "avaliacoes": 30,
+ "slogan": "Nota 4,6 no Google. Agende a lavagem do seu carro pelo WhatsApp.",
+ "sobre": "Lava-rápido no bairro Centro, em Chapecó.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Lavagem simples",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem completa (interna + externa)",
+   "preco": 100,
+   "duracao": 120
+  },
+  {
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
+  },
+  {
+   "nome": "Polimento",
+   "preco": 350,
+   "duracao": 300
+  },
+  {
+   "nome": "Vitrificação",
+   "preco": 800,
+   "duracao": 480,
+   "descricao": "Avaliação no local."
+  },
+  {
+   "nome": "Cristalização de vidros",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLc7Ftp2yOz2BMyYNJLGMkgvfM7XgC28vQ4-eX6Lm0wyflU5_C19p_2dYiTZXZ3ZaHo9xMzhSzmmen-pwXQkcPrAke4qHK4vK3aUGHED2-58uqxeYZ6pq0NtxgLZpkfDszEdvzEq=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

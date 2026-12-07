@@ -1,0 +1,83 @@
+{
+ "slug": "bela-bartok-musica-chapeco",
+ "nome": "Bela Bartok Escola de Música",
+ "categoria": "Escola de música",
+ "tema": "aula",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Chapecó",
+ "bairro": "Centro",
+ "endereco": "Galeria Zandonai - Av. Nereu Ramos, 247E - Sl 06 - Centro, Chapecó - SC, 89802-120",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e4b5dea69e4319:0x72836a707f6eb8cf",
+ "whatsapp": "554933221163",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 28,
+ "slogan": "Nota 4,9 no Google. Marque sua aula experimental pelo WhatsApp.",
+ "sobre": "Escola de música no bairro Centro, em Chapecó.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "21:00"
+  ],
+  "ter": [
+   "08:00",
+   "21:00"
+  ],
+  "qua": [
+   "08:00",
+   "21:00"
+  ],
+  "qui": [
+   "08:00",
+   "21:00"
+  ],
+  "sex": [
+   "08:00",
+   "21:00"
+  ],
+  "sab": [
+   "08:00",
+   "12:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Aula experimental",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Conheça a escola e o professor."
+  },
+  {
+   "nome": "Violão / guitarra (mensal, 1x por semana)",
+   "preco": 180,
+   "duracao": 60
+  },
+  {
+   "nome": "Teclado / piano (mensal, 1x por semana)",
+   "preco": 190,
+   "duracao": 60
+  },
+  {
+   "nome": "Bateria (mensal, 1x por semana)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Canto (mensal, 1x por semana)",
+   "preco": 190,
+   "duracao": 60
+  },
+  {
+   "nome": "Aula avulsa",
+   "preco": 60,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLfrfvicnWI4w6DeXNKJVNuv5G8S0a0Ex4QCS-ANdF5uN2ZgDRwCwvVQQRNySSXekgi05YCBFmXSX4ueIDU9FopfipoQwZRkMq1LBmsX8-QOu7zt29ujqyiY5UR0BU4D54SaICe2=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

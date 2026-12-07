@@ -1,0 +1,83 @@
+{
+ "slug": "lava-car-auto-vip-chapeco",
+ "nome": "Lava Car Auto Vip",
+ "categoria": "Lava-rápido",
+ "tema": "auto",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Chapecó",
+ "bairro": "Palmital",
+ "endereco": "R. Pedro da Silva Maciel, 585d - Palmital, Chapecó - SC, 89814-082",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e4b4021075a1c5:0x42c65de761e45d12",
+ "whatsapp": "5549989196996",
+ "instagram": "",
+ "nota": 4.5,
+ "avaliacoes": 50,
+ "slogan": "Nota 4,5 no Google. Agende a lavagem do seu carro pelo WhatsApp.",
+ "sobre": "Lava-rápido no bairro Palmital, em Chapecó.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "18:00"
+  ],
+  "ter": [
+   "08:00",
+   "18:00"
+  ],
+  "qua": [
+   "08:00",
+   "18:00"
+  ],
+  "qui": [
+   "08:00",
+   "18:00"
+  ],
+  "sex": [
+   "08:00",
+   "18:00"
+  ],
+  "sab": [
+   "08:00",
+   "18:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Lavagem simples",
+   "preco": 60,
+   "duracao": 60
+  },
+  {
+   "nome": "Lavagem completa (interna + externa)",
+   "preco": 100,
+   "duracao": 120
+  },
+  {
+   "nome": "Higienização interna",
+   "preco": 250,
+   "duracao": 240
+  },
+  {
+   "nome": "Polimento",
+   "preco": 350,
+   "duracao": 300
+  },
+  {
+   "nome": "Vitrificação",
+   "preco": 800,
+   "duracao": 480,
+   "descricao": "Avaliação no local."
+  },
+  {
+   "nome": "Cristalização de vidros",
+   "preco": 120,
+   "duracao": 90
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLcYi8lOnTIVYkpzDdyNP0RYLbIZHnYD9BEFhuIftQ39tayDEFIqggrM8lKOG_SWDjCjBU7nfkraN8IvB5HTpr6zP_gR26FUTqxHYHaTlYmy8CZMW_9K1vrClNe3JilzKfL7pQtj=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}

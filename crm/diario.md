@@ -45,3 +45,4 @@
 - 07/12 10h — lembretes Guri (09:55), Mayara (10:31); novos TF Lava Car (10:13), Pet Celest (10:48) = 7/30. Sem respostas de leads.
 - 07/12 10:54 — GUSTAVO: teste até quarta 09/12 → nichos só podologia, massoterapia, pet, lava-car, aulas particulares; oferta de entrada = site estático (WhatsApp) R$97/R$50; argumento "aparecer no Google"; cliente só paga depois de aprovar o site no ar. Sem venda até quarta → vender edição de vídeos. Barbeiro não pode ser citado (site não publicado). 9 demos Blumenau convertidas para site estático; depilação (Bella Pele, Nice, Sil) pausada.
 - 07/12 11h — lembrete Pitilicos (11:08, arg. novo), Tio Sam (11:25, endereço corrigido) = 9/30. +10 demos ESTÁTICAS Itajaí (1 podologia, 5 massoterapia, 4 banho e tosa). Itajaí podologia quase toda já tem site/agenda.
+- 07/12 12h — Iara Karsten (12:01) = 11/30. +5 demos estáticas Chapecó (3 lava-car, 2 escolas de música).

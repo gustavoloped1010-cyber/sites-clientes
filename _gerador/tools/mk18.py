@@ -3,7 +3,7 @@ import json,random,csv,re
 exec(open('/tmp/mk7.py').read().split('C="São José dos Pinhais"')[0])
 exec(open('/tmp/mk8.py').read().split('\n')[3])
 DEF="segunda-feira09:00–18:00;terça-feira09:00–18:00;quarta-feira09:00–18:00;quinta-feira09:00–18:00;sexta-feira09:00–18:00;sábado09:00–13:00;domingoFechado"
-C="Itajaí"
+C=os.environ.get("C","Itajaí")
 CAB=[{"nome":"Corte feminino","preco":80,"duracao":60},{"nome":"Escova","preco":60,"duracao":45},{"nome":"Coloração (raiz)","preco":120,"duracao":90},{"nome":"Mechas / luzes","preco":350,"duracao":240,"descricao":"Avaliação no salão."},{"nome":"Progressiva / alisamento","preco":250,"duracao":180},{"nome":"Hidratação","preco":70,"duracao":45}]
 DEP=[{"nome":"Depilação perna inteira (cera)","preco":60,"duracao":40},{"nome":"Depilação virilha completa","preco":50,"duracao":30},{"nome":"Depilação axila","preco":20,"duracao":15},{"nome":"Buço / rosto","preco":20,"duracao":15},{"nome":"Pacote perna + virilha + axila","preco":110,"duracao":75},{"nome":"Depilação masculina (costas/peito)","preco":60,"duracao":40}]
 TAT=[{"nome":"Orçamento / avaliação","preco":0,"duracao":30,"descricao":"Traga sua ideia ou referência."},{"nome":"Tatuagem pequena (até 5 cm)","preco":200,"duracao":60},{"nome":"Tatuagem média","preco":450,"duracao":180},{"nome":"Sessão (projeto grande)","preco":700,"duracao":300},{"nome":"Retoque","preco":100,"duracao":60},{"nome":"Piercing (com joia básica)","preco":80,"duracao":30}]
@@ -17,13 +17,15 @@ G='grass-cs/'
 
 import urllib.parse
 L=[l.split('|') for l in open('/tmp/cand.txt').read().strip().split('\n')]
-SVC={'pet':PET}
+MUS=[{"nome":"Aula experimental","preco":0,"duracao":30,"descricao":"Conheça a escola e o professor."},{"nome":"Violão / guitarra (mensal, 1x por semana)","preco":180,"duracao":60},{"nome":"Teclado / piano (mensal, 1x por semana)","preco":190,"duracao":60},{"nome":"Bateria (mensal, 1x por semana)","preco":200,"duracao":60},{"nome":"Canto (mensal, 1x por semana)","preco":190,"duracao":60},{"nome":"Aula avulsa","preco":60,"duracao":60}]
 rows=[]
 for (slug,nome,cat,tema,bairro,end,pid,wa,ig,nota,av,hrs,img) in L:
     if os.path.exists(f"_gerador/clientes/{slug}.json"): continue
-    svc=POD if 'podo' in slug else (PET if tema=='pet' else MAS)
+    svc={'pet':PET,'auto':AUTO,'aula':MUS}.get(tema, POD if 'podo' in slug else MAS)
     if tema=='pet': slogan=f"Nota {nota.replace('.',',')} no Google. Agende o banho do seu pet pelo WhatsApp."
     elif 'podo' in slug: slogan=f"Nota {nota.replace('.',',')} no Google. Agende sua podologia pelo WhatsApp."
+    elif tema=='auto': slogan=f"Nota {nota.replace('.',',')} no Google. Agende a lavagem do seu carro pelo WhatsApp."
+    elif tema=='aula': slogan=f"Nota {nota.replace('.',',')} no Google. Marque sua aula experimental pelo WhatsApp."
     else: slogan=f"Nota {nota.replace('.',',')} no Google. Agende sua massagem pelo WhatsApp."
     sobre=f"{cat} no bairro {bairro}, em {C}."
     d={"slug":slug,"nome":nome,"categoria":cat,"tema":tema,"produto":"site","modo":"demo","cidade":C,"bairro":bairro,"endereco":end,

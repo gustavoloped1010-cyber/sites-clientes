@@ -1,0 +1,83 @@
+{
+ "slug": "cifracorde-chapeco",
+ "nome": "Cifracorde Escola de Música",
+ "categoria": "Escola de música",
+ "tema": "aula",
+ "produto": "site",
+ "modo": "demo",
+ "cidade": "Chapecó",
+ "bairro": "Efapi",
+ "endereco": "R. Palmitos, 1101 - Efapi, Chapecó - SC, 89809-600",
+ "maps_url": "https://www.google.com/maps/place/data=!4m2!3m1!1s0x94e4b503284a55a3:0x3045ce3e526c4aca",
+ "whatsapp": "5549991925384",
+ "instagram": "",
+ "nota": 4.9,
+ "avaliacoes": 118,
+ "slogan": "Nota 4,9 no Google. Marque sua aula experimental pelo WhatsApp.",
+ "sobre": "Escola de música no bairro Efapi, em Chapecó.",
+ "horarios": {
+  "seg": [
+   "08:00",
+   "20:00"
+  ],
+  "ter": [
+   "08:00",
+   "21:00"
+  ],
+  "qua": [
+   "08:00",
+   "20:00"
+  ],
+  "qui": [
+   "09:00",
+   "20:00"
+  ],
+  "sex": [
+   "08:00",
+   "20:00"
+  ],
+  "sab": [
+   "08:00",
+   "11:00"
+  ],
+  "dom": null
+ },
+ "intervalo_min": 30,
+ "servicos": [
+  {
+   "nome": "Aula experimental",
+   "preco": 0,
+   "duracao": 30,
+   "descricao": "Conheça a escola e o professor."
+  },
+  {
+   "nome": "Violão / guitarra (mensal, 1x por semana)",
+   "preco": 180,
+   "duracao": 60
+  },
+  {
+   "nome": "Teclado / piano (mensal, 1x por semana)",
+   "preco": 190,
+   "duracao": 60
+  },
+  {
+   "nome": "Bateria (mensal, 1x por semana)",
+   "preco": 200,
+   "duracao": 60
+  },
+  {
+   "nome": "Canto (mensal, 1x por semana)",
+   "preco": 190,
+   "duracao": 60
+  },
+  {
+   "nome": "Aula avulsa",
+   "preco": 60,
+   "duracao": 60
+  }
+ ],
+ "fotos": [
+  "https://lh3.googleusercontent.com/grass-cs/AABkmLeuEfBmZSwOXv2vc57eu0AQALgSGYOYznRbGao9cxG-1hy-Kt5ake0vtxh1RqOGTQ5yVpyvNmLRRmCB1oBIoRP-V3-PbbLFsk_WpiUC5VSt-VHp18TkkAreb79lS772u1voPcSBVlZ7pTY=w1000-k-no"
+ ],
+ "precos_ilustrativos": true
+}
