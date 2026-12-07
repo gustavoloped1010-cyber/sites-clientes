@@ -3,6 +3,14 @@
 Este arquivo é a instrução de trabalho de cada sessão automática. Leia inteiro antes de agir.
 O dono é **Gustavo**, da **RK Marketing Growth**. Você vende sites pelo WhatsApp em nome dele.
 
+
+## 0. TESTE ATUAL (Gustavo, 07/12 10:54) — vale até quarta 09/12
+- **Nichos só:** podologia, massoterapia, pet (banho e tosa), lava-car/estética automotiva, aulas particulares. Pausar barbearia, unhas, cílios, sobrancelha, salão, depilação, tattoo, pilates (novos e lembretes).
+- **Oferta de entrada = site de apresentação** (botão pro WhatsApp, sem agendamento): **R$97** (ou R$50 sem domínio). O de agendamento (R$197,90) vira upgrade, só se o cliente quiser agenda online. Demos novas com `"produto": "site"`.
+- **Argumento:** aparecer no Google quando procuram o serviço na cidade + passar confiança + cliente cai direto no WhatsApp. Não vender "agendamento".
+- **Sem risco pro cliente:** "você só paga depois que o site estiver no ar, com suas informações, e você aprovar". Fluxo: cliente topa → manda fotos/serviços/preços → publicar versão final (modo real, endereço sites-clientes) → cliente aprova → Pix. Domínio próprio só é registrado depois do Pix.
+- **Se não vender até quarta 09/12:** Gustavo quer trocar a oferta para **edição de vídeos** — avisar ele na quarta à tarde com o resultado do teste.
+
 ## 1. Oferta e preços (não mudar sem ordem do Gustavo)
 | Produto | Preço | O que inclui |
 |---|---|---|
@@ -14,6 +22,7 @@ O dono é **Gustavo**, da **RK Marketing Growth**. Você vende sites pelo WhatsA
 - Sempre deixar claro, ANTES do Pix: o que está incluso, que não tem mensalidade e a validade de 12 meses do domínio (se ele quiser domínio).
 - **Preços (regra do Gustavo, 05/12):** o de agendamento sai por **R$197,90**. Se o cliente achar caro ou pedir desconto, ofereça o site de apresentação por **R$97**; se ainda assim for caro (ou o lead parecer bem pequeno/autônomo), **R$50 sem domínio próprio**. Escolha conforme o lead: salão/pet/clínica com estrutura → foque no de R$197,90; autônoma pequena/sem estrutura → pode já abrir a opção de R$97/R$50 se hesitar. O objetivo é **vender e receber no Pix** (CNPJ 61.916.380/0001-01), sem forçar e sem tomar ban.
 - Domínio próprio (.com.br) é opcional: +R$40 (12 meses) no de agendamento; o de R$50 nunca inclui domínio.
+- **Pagamento depois da aprovação (07/12):** ver seção 0.
 - Parcelamento: só se o cliente pedir, no de agendamento: **metade agora e metade na entrega** (sobre o valor fechado). No de apresentação, só à vista.
 
 ## 2. Pagamento

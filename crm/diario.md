@@ -43,3 +43,4 @@
 - 05/12 fechamento envios — 13/30 (Cova 17:01, Maikon 17:19). Recusas: Jessica. Descartes: Espaço da Mulher (Booksy). Gustavo atende Yasmin/Jana/Leandra.
 - 07/12 09h — Gois Studio (09:01), lembrete Bia Iansen (09:19), Ricardo Souza Tattoo (09:37) = 3/30. Dom Kaleno descartado (auto-resposta com linktree de horários) → demo removida, sem lembrete.
 - 07/12 10h — lembretes Guri (09:55), Mayara (10:31); novos TF Lava Car (10:13), Pet Celest (10:48) = 7/30. Sem respostas de leads.
+- 07/12 10:54 — GUSTAVO: teste até quarta 09/12 → nichos só podologia, massoterapia, pet, lava-car, aulas particulares; oferta de entrada = site estático (WhatsApp) R$97/R$50; argumento "aparecer no Google"; cliente só paga depois de aprovar o site no ar. Sem venda até quarta → vender edição de vídeos. Barbeiro não pode ser citado (site não publicado). 9 demos Blumenau convertidas para site estático; depilação (Bella Pele, Nice, Sil) pausada.
