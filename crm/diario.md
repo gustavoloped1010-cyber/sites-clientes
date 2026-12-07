@@ -42,3 +42,4 @@
 - 05/12 16h — +Blonde Hair/Gabriel (16:01), Tiago Costa Tattoo (16:20) = 11/30.
 - 05/12 fechamento envios — 13/30 (Cova 17:01, Maikon 17:19). Recusas: Jessica. Descartes: Espaço da Mulher (Booksy). Gustavo atende Yasmin/Jana/Leandra.
 - 07/12 09h — Gois Studio (09:01), lembrete Bia Iansen (09:19), Ricardo Souza Tattoo (09:37) = 3/30. Dom Kaleno descartado (auto-resposta com linktree de horários) → demo removida, sem lembrete.
+- 07/12 10h — lembretes Guri (09:55), Mayara (10:31); novos TF Lava Car (10:13), Pet Celest (10:48) = 7/30. Sem respostas de leads.
