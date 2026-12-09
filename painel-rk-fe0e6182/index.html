@@ -6,101 +6,128 @@
 <meta name="robots" content="noindex,nofollow">
 <title>CRM de Clientes · RK Marketing Growth</title>
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#16191f;--mut:#667085;--line:#e4e7ec;--ok:#067647;--okb:#ecfdf3;--warn:#b54708;--warnb:#fffaeb;--bad:#b42318;--badb:#fef3f2;--brand:#1d4ed8}
-*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:#0f172a;color:#fff;padding:18px 20px}header h1{margin:0;font-size:18px}header p{margin:2px 0 0;color:#cbd5e1;font-size:13px}
-main{max-width:1100px;margin:0 auto;padding:20px}
+:root{--bg:#f5f6f8;--card:#fff;--ink:#111827;--mut:#6b7280;--line:#e5e7eb;--ok:#047857;--okb:#ecfdf5;--warn:#b45309;--warnb:#fffbeb;--bad:#b91c1c;--badb:#fef2f2;--brand:#1d4ed8}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#0f172a;color:#fff;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{margin:0;font-size:17px;font-weight:650}header p{margin:0;color:#94a3b8;font-size:13px}
+main{max-width:1080px;margin:0 auto;padding:20px}
 .login{max-width:360px;margin:60px auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
 .login input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;margin:10px 0}
-button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer}
+button{font:inherit;cursor:pointer}.btn{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:10px 14px}
 .err{color:var(--bad);font-size:13px;min-height:18px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.kpi b{display:block;font-size:22px}.kpi span{color:var(--mut);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
-.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
-.top h2{margin:0;font-size:17px}.seg{color:var(--mut);font-size:13px}
-.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi span{color:var(--mut);font-size:12.5px}.kpi b{display:block;font-size:22px;margin-top:2px;font-variant-numeric:tabular-nums}
+.kpi.alert b{color:var(--bad)}
+.bar{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;color:var(--mut)}
+.chip.on{background:#111827;color:#fff;border-color:#111827}
+.list{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.row{display:grid;grid-template-columns:1.7fr 1.2fr .8fr .9fr 1.4fr 20px;gap:12px;align-items:center;padding:13px 16px;border-top:1px solid var(--line);cursor:pointer}
+.row:first-child{border-top:0}.row:hover{background:#fafafa}
+.head{cursor:default;background:#f9fafb;color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding:10px 16px}
+.head:hover{background:#f9fafb}
+.name b{display:block}.name small{color:var(--mut)}
+.num{font-variant-numeric:tabular-nums}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.badge:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
 .ok{background:var(--okb);color:var(--ok)}.warn{background:var(--warnb);color:var(--warn)}.bad{background:var(--badb);color:var(--bad)}
-.alert{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--badb);color:var(--bad);font-weight:600}
-dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 18px;margin:12px 0 0}
-dt{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.03em}dd{margin:0 0 6px}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
-.foot{color:var(--mut);font-size:12px;margin-top:20px}
+.chev{color:var(--mut);transition:transform .15s}.open .chev{transform:rotate(90deg)}
+.det{display:none;padding:4px 16px 16px;background:#fcfcfd;border-top:1px dashed var(--line)}
+.open+.det{display:block}
+.det .alert{margin:12px 0 4px;padding:9px 12px;border-radius:8px;background:var(--badb);color:var(--bad);font-weight:600;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 20px;margin-top:12px}
+.grid dt{color:var(--mut);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em}.grid dd{margin:2px 0 0}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:13.5px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:12px}
+.foot{color:var(--mut);font-size:12px;margin-top:14px}
+@media(max-width:720px){.kpis{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr auto}.row>.hide{display:none}.head{display:none}.grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
-<header><h1>CRM de Clientes · RK Marketing Growth</h1><p id="sub">Acesso restrito</p></header>
+<header><div><h1>CRM de Clientes · RK Marketing Growth</h1><p id="sub">Acesso restrito</p></div></header>
 <main>
 <div class="login" id="login">
   <b>Senha do CRM</b>
   <input type="password" id="pw" autocomplete="current-password" placeholder="Digite a senha">
   <div class="err" id="err"></div>
-  <button id="go">Entrar</button>
+  <button class="btn" id="go">Entrar</button>
 </div>
 <div id="app" hidden></div>
 </main>
 <script>
+const DEMO=null;/*DEMO*/
 const $=s=>document.querySelector(s);
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-const brl=v=>(Number(v)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const brl=v=>(Number(v)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
 const fmt=d=>d?d.split('-').reverse().join('/'):'—';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let DATA=null,FILTRO='todos';
 async function unlock(pw){
-  const r=await fetch('data.json',{cache:'no-store'});const d=await r.json();
+  const d=await (await fetch('data.json',{cache:'no-store'})).json();
   const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
   const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(d.salt),iterations:d.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
-  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(d.iv)},key,b64(d.ct));
-  return JSON.parse(new TextDecoder().decode(pt));
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(d.iv)},key,b64(d.ct))));
 }
-function status(c){
-  const hoje=new Date();hoje.setHours(0,0,0,0);
-  if(c.status_pagamento==='nao_pago'||c.trabalho_pausado) return ['bad','NÃO PAGO EM DIA · trabalho pausado'];
-  if(!c.proximo_vencimento) return ['warn','Sem vencimento definido'];
-  const v=new Date(c.proximo_vencimento+'T00:00:00');const dias=Math.round((v-hoje)/864e5);
-  if(dias<0) return ['bad',`Vencido há ${-dias} dia(s) · cobrar`];
-  if(dias===0) return ['warn','Vence hoje · cobrar'];
-  if(dias<=3) return ['warn',`Vence em ${dias} dia(s)`];
-  return ['ok',`Em dia · vence em ${dias} dias`];
+function hoje(){const h=DEMO&&DEMO.hoje?new Date(DEMO.hoje+'T00:00:00'):new Date();h.setHours(0,0,0,0);return h}
+function st(c){
+  if(c.status_pagamento==='nao_pago'||c.trabalho_pausado) return {k:'bad',t:'Não pago · pausado',o:0};
+  if(!c.proximo_vencimento) return {k:'warn',t:'Sem vencimento',o:2};
+  const dias=Math.round((new Date(c.proximo_vencimento+'T00:00:00')-hoje())/864e5);
+  if(dias<0) return {k:'bad',t:`Vencido há ${-dias}d · cobrar`,o:1};
+  if(dias===0) return {k:'warn',t:'Vence hoje',o:2};
+  if(dias<=5) return {k:'warn',t:`Vence em ${dias}d`,o:3};
+  return {k:'ok',t:'Em dia',o:4,d:dias};
 }
-function render(data){
-  const cs=data.clientes||[];
-  const ativos=cs.filter(c=>!c.trabalho_pausado);
-  const mrr=ativos.reduce((a,c)=>a+(+c.valor_mensal||0),0);
-  const atras=cs.filter(c=>status(c)[0]==='bad').length;
-  $('#sub').textContent='Atualizado em '+fmt(data.atualizado);
-  let h=`<div class="kpis"><div class="kpi"><b>${cs.length}</b><span>Clientes</span></div><div class="kpi"><b>${brl(mrr)}</b><span>Receita mensal ativa</span></div><div class="kpi"><b>${atras}</b><span>Não pagos / vencidos</span></div></div>`;
-  for(const c of cs){
-    const [cls,txt]=status(c);
+function render(){
+  const cs=(DATA.clientes||[]).map(c=>({c,s:st(c)})).sort((a,b)=>a.s.o-b.s.o||(a.c.proximo_vencimento||'').localeCompare(b.c.proximo_vencimento||''));
+  const ativos=cs.filter(x=>x.s.k!=='bad'||x.s.o===1);
+  const mrr=cs.filter(x=>!x.c.trabalho_pausado).reduce((a,x)=>a+(+x.c.valor_mensal||0),0);
+  const nBad=cs.filter(x=>x.s.k==='bad').length,nWarn=cs.filter(x=>x.s.k==='warn').length;
+  const prox=cs.filter(x=>x.s.k!=='bad'&&x.c.proximo_vencimento).sort((a,b)=>a.c.proximo_vencimento.localeCompare(b.c.proximo_vencimento))[0];
+  $('#sub').textContent='Atualizado em '+fmt(DATA.atualizado);
+  const vis=cs.filter(x=>FILTRO==='todos'||x.s.k===FILTRO);
+  let h=`<div class="kpis">
+   <div class="kpi"><span>Clientes ativos</span><b>${cs.filter(x=>!x.c.trabalho_pausado).length}</b></div>
+   <div class="kpi"><span>Receita mensal</span><b>${brl(mrr)}</b></div>
+   <div class="kpi"><span>Próximo vencimento</span><b>${prox?fmt(prox.c.proximo_vencimento).slice(0,5):'—'}</b></div>
+   <div class="kpi ${nBad?'alert':''}"><span>Não pagos / vencidos</span><b>${nBad}</b></div></div>
+   <div class="bar">${[['todos',`Todos (${cs.length})`],['bad',`Não pagos (${nBad})`],['warn',`Vencendo (${nWarn})`],['ok',`Em dia (${cs.length-nBad-nWarn})`]].map(([k,t])=>`<button class="chip ${FILTRO===k?'on':''}" data-f="${k}">${t}</button>`).join('')}</div>
+   <div class="list"><div class="row head"><div>Cliente</div><div class="hide">Plano</div><div class="hide">Mensal</div><div class="hide">Vencimento</div><div>Situação</div><div></div></div>`;
+  for(const {c,s} of vis){
     const pg=(c.pagamentos||[]).map(p=>`<tr><td>${esc(p.ref)}</td><td>${fmt(p.venc)}</td><td>${esc(p.status)}</td><td>${fmt(p.pago_em)}</td></tr>`).join('');
-    h+=`<div class="card"><div class="top"><div><h2>${esc(c.empresa)}</h2><div class="seg">${esc(c.segmento)}${c.cidade?' · '+esc(c.cidade):''}</div></div><span class="badge ${cls}">${txt}</span></div>
-    ${cls==='bad'?`<div class="alert">⚠ Pagamento não feito em dia. Trabalhos parados até a regularização.</div>`:''}
-    <dl>
-      <div><dt>Plano</dt><dd>${esc(c.plano)}</dd></div>
-      <div><dt>Mensalidade</dt><dd>${brl(c.valor_mensal)}${c.site_valor?` · site ${brl(c.site_valor)}`:''}</dd></div>
-      <div><dt>Dia de cobrança</dt><dd>Todo dia ${esc(c.dia_cobranca)}</dd></div>
-      <div><dt>Próximo vencimento</dt><dd>${fmt(c.proximo_vencimento)}</dd></div>
-      <div><dt>Cliente desde</dt><dd>${fmt(c.data_entrada)}</dd></div>
-      <div><dt>Contato</dt><dd>${esc(c.contato)||'—'} ${esc(c.telefone)}</dd></div>
-      <div><dt>Verba de anúncios/dia</dt><dd>${esc(c.verba_dia)||'—'}</dd></div>
-      <div><dt>Acessos / contas</dt><dd>${esc(c.acessos)||'—'}</dd></div>
-      <div><dt>Briefing</dt><dd>${c.briefing_ok?'OK':'Pendente'}</dd></div>
-      <div><dt>Criativos do mês</dt><dd>${esc(c.criativos_mes)||'—'}</dd></div>
-      <div><dt>Resultados</dt><dd>${esc(c.resultados)||'—'}</dd></div>
-      <div><dt>Otimizações</dt><dd>${esc(c.otimizacoes)||'—'}</dd></div>
-    </dl>
-    ${c.obs?`<p class="seg" style="margin-top:8px"><b>Obs.:</b> ${esc(c.obs)}</p>`:''}
-    ${pg?`<table><tr><th>Mês</th><th>Vencimento</th><th>Status</th><th>Pago em</th></tr>${pg}</table>`:''}</div>`;
+    h+=`<div class="row"><div class="name"><b>${esc(c.empresa)}</b><small>${esc(c.segmento_curto||c.segmento)}</small></div>
+      <div class="hide">${esc(c.plano_curto||c.plano)}</div><div class="hide num">${brl(c.valor_mensal)}</div>
+      <div class="hide num">dia ${esc(c.dia_cobranca)} · ${fmt(c.proximo_vencimento).slice(0,5)}</div>
+      <div><span class="badge ${s.k}">${s.t}</span></div><div class="chev">›</div></div>
+      <div class="det">${s.k==='bad'?`<div class="alert">⚠ Pagamento não feito em dia — trabalhos parados até regularizar.</div>`:''}
+      <dl class="grid">
+        <div><dt>Contato</dt><dd>${esc(c.contato)||'—'} ${esc(c.telefone)}</dd></div>
+        <div><dt>Cliente desde</dt><dd>${fmt(c.data_entrada)}</dd></div>
+        <div><dt>Plano</dt><dd>${esc(c.plano)}${c.site_valor?` · site ${brl(c.site_valor)}`:''}</dd></div>
+        <div><dt>Verba de anúncios</dt><dd>${esc(c.verba_dia)||'—'}</dd></div>
+        <div><dt>Acessos</dt><dd>${esc(c.acessos)||'—'}</dd></div>
+        <div><dt>Briefing</dt><dd>${c.briefing_ok?'OK':'Pendente'}</dd></div>
+        <div><dt>Criativos do mês</dt><dd>${esc(c.criativos_mes)||'—'}</dd></div>
+        <div><dt>Resultados</dt><dd>${esc(c.resultados)||'—'}</dd></div>
+        <div><dt>Otimizações</dt><dd>${esc(c.otimizacoes)||'—'}</dd></div>
+      </dl>${c.obs?`<p style="margin:10px 0 0;color:var(--mut);font-size:13.5px"><b>Obs.:</b> ${esc(c.obs)}</p>`:''}
+      ${pg?`<table><tr><th>Mês</th><th>Vencimento</th><th>Status</th><th>Pago em</th></tr>${pg}</table>`:''}</div>`;
   }
-  h+=`<p class="foot">Dados criptografados (AES-256). Só abre com a senha.</p>`;
+  h+=`</div><p class="foot">Clique num cliente para ver os detalhes. Dados criptografados (AES-256).</p>`;
   $('#app').innerHTML=h;$('#app').hidden=false;$('#login').hidden=true;
+  document.querySelectorAll('.row:not(.head)').forEach(r=>r.onclick=()=>r.classList.toggle('open'));
+  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{FILTRO=b.dataset.f;render()});
+  if(DEMO&&DEMO.abrir!=null){const r=document.querySelectorAll('.row:not(.head)')[DEMO.abrir];r&&r.classList.add('open')}
 }
 async function go(){
   $('#err').textContent='';
-  try{render(await unlock($('#pw').value));try{sessionStorage.setItem('rkcrm',$('#pw').value)}catch(e){}}
+  try{DATA=await unlock($('#pw').value);render();try{sessionStorage.setItem('rkcrm',$('#pw').value)}catch(e){}}
   catch(e){$('#err').textContent='Senha incorreta.'}
 }
-$('#go').onclick=go;$('#pw').onkeydown=e=>{if(e.key==='Enter')go()};
-try{const s=sessionStorage.getItem('rkcrm');if(s){$('#pw').value=s;go()}}catch(e){}
+if(DEMO){DATA=DEMO;render()}else{
+  $('#go').onclick=go;$('#pw').onkeydown=e=>{if(e.key==='Enter')go()};
+  try{const s=sessionStorage.getItem('rkcrm');if(s){$('#pw').value=s;go()}}catch(e){}
+}
 </script>
 </body>
 </html>
