@@ -66,3 +66,4 @@
 - 09/12 15h — KN Detail (15:21), Jackeline Zampieri (15:40) = 22/30.
 - 09/12 16h — Fjcarservice (15:59, IA respondeu), Lucimara Moraes (16:18) = 24/30.
 - 09/12 16h — Vittaly (16:38), Beaunique (16:57), ambos auto-resposta = 26/30.
+- 09/12 FECHAMENTO — 27/30 envios (5 oferta site + 22 oferta anúncios). Humanos: LFO (tem site → ofereci anúncios, sem resposta), TortolaCar (já tem anúncios), JC Detailer (áudio; Gustavo encerrou). IA: Cifracorde, Fluorita, FJ. Lotados: Amor Leal, Cifracorde. 0 vendas.
