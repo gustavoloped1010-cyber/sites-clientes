@@ -65,3 +65,4 @@
 - 09/12 15h — TortolaCar respondeu (humano): já tem anúncios em andamento → porta aberta. Gama Estética (15:01) = 20/30.
 - 09/12 15h — KN Detail (15:21), Jackeline Zampieri (15:40) = 22/30.
 - 09/12 16h — Fjcarservice (15:59, IA respondeu), Lucimara Moraes (16:18) = 24/30.
+- 09/12 16h — Vittaly (16:38), Beaunique (16:57), ambos auto-resposta = 26/30.
