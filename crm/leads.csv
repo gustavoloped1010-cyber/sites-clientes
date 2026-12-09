@@ -142,7 +142,7 @@ data,cidade,nome,slug,telefone,categoria,nota,avaliacoes,url_demo,status,ultimo_
 2026-12-07,Chapecó,Cifracorde Escola de Música,cifracorde-chapeco,5549991925384,Escola de música,4.9,118,https://sites-clientes-eight.vercel.app/cifracorde-chapeco/,contatado,2026-12-09 11:11,"IA respondeu (11:11): sem matrículas novas em 2026, lista de espera; ofereceu encaminhar proposta → aguardar humano, baixa prioridade",site estático (teste 07/12); precos ilustrativos
 2026-12-09,Joinville,Plácido Estética Automotiva,placido-estetica-automotiva-joinville,5547996928677,Estética automotiva,5.0,111,,contatado,2026-12-09 13:27,ANÚNCIOS: 1ª msg; aguardar,ig placido_estetica
 2026-12-09,Joinville,Master Estética Automotiva,master-estetica-automotiva-joinville,5547984891388,Estética automotiva,4.9,87,,novo_anuncio,,enviar 1a msg de anúncios,
-2026-12-09,Joinville,Prudente Estética,prudente-estetica-joinville,5547996850565,Estética automotiva,4.8,123,,novo_anuncio,,enviar 1a msg de anúncios,site prudenteautomotiva.com.br
+2026-12-09,Joinville,Prudente Estética,prudente-estetica-joinville,5547996850565,Estética automotiva,4.8,123,,contatado,2026-12-09 14:05,ANÚNCIOS: 1ª msg; aguardar,site prudenteautomotiva.com.br
 2026-12-09,Joinville,JC Detailer,jc-detailer-joinville,5547992752039,Estética automotiva,5.0,285,,perdido,2026-12-09 12:19,mandou áudio 12:16; Gustavo respondeu pessoalmente encerrando ('sucesso aí também') → não insistir,PPF/vitrificação; site netlify
 2026-12-09,Joinville,KN Detail,kn-detail-joinville,5547997869482,Estética automotiva,4.9,83,,novo_anuncio,,enviar 1a msg de anúncios,ig kndetailoficial
 2026-12-09,Joinville,Joinville Detailer PPF,joinville-detailer-ppf,5547996574895,Estética automotiva,4.9,171,,contatado,2026-12-09 12:49,ANÚNCIOS: 1ª msg; aguardar,
@@ -151,3 +151,15 @@ data,cidade,nome,slug,telefone,categoria,nota,avaliacoes,url_demo,status,ultimo_
 2026-12-09,Joinville,Clínica Fluorita Estética,fluorita-estetica-joinville,5547991333122,Clínica de estética,5.0,133,,contatado,2026-12-09 12:29,"IA respondeu: sem interesse em marketing, 'equipe humana vai avaliar' → aguardar humano, sem lembrete",Dra. Francine Linhares; site
 2026-12-09,Joinville,Vittaly Clinic,vittaly-clinic-joinville,5547933814914,Clínica de estética,5.0,101,,novo_anuncio,,enviar 1a msg de anúncios,site
 2026-12-09,Joinville,Adriane Borges Harmonização,adriane-borges-joinville,5547991283565,Clínica de estética,5.0,167,,contatado,2026-12-09 13:08,ANÚNCIOS: 1ª msg; aguardar,site
+2026-12-09,Maringá,Fjcarservice Estética Automotiva,fjcarservice-maringa,5544998011862,Estética automotiva,4.9,191,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,TortolaCar Detail,tortolacar-detail-maringa,5544999906329,Estética automotiva,5.0,268,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,PS Detail Estética Automotiva,ps-detail-maringa,5544984319241,Estética automotiva,5.0,83,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Car Base Estética Automotiva,car-base-maringa,5544998288866,Estética automotiva,5.0,104,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Ficou Novo Estética Automotiva,ficou-novo-maringa,5544988312240,Estética automotiva,5.0,82,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Perfect Wash,perfect-wash-maringa,5544991113974,Estética automotiva,5.0,101,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Jackeline Zampieri Estética Avançada,jackeline-zampieri-maringa,5544988677281,Clínica de estética,5.0,262,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Beaunique Clínica de Estética,beaunique-maringa,5544991381090,Clínica de estética,5.0,118,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Clínica Biavatti,biavatti-maringa,5544991438213,Clínica de estética,4.9,113,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Entrelacé Clínica de Estética,entrelace-maringa,5544991416186,Clínica de estética,5.0,90,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Gama Estética e Bem Estar,gama-estetica-maringa,5544999446636,Clínica de estética,5.0,269,,novo_anuncio,,enviar 1a msg de anúncios,
+2026-12-09,Maringá,Clínica Lucimara Moraes,lucimara-moraes-maringa,5544999130747,Clínica de estética,4.9,234,,novo_anuncio,,enviar 1a msg de anúncios,
