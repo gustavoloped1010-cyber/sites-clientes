@@ -62,3 +62,4 @@
 - 09/12 13h — Plácido (13:27), Botopremium (13:46) = 16/30. Sem respostas humanas novas.
 - 09/12 14h — Prudente (14:05) = 17/30. +12 leads Maringá (6 estéticas automotivas, 6 clínicas de estética).
 - 09/12 14h — Jana Fantoni (14:23), TortolaCar (14:42) = 19/30.
+- 09/12 15h — TortolaCar respondeu (humano): já tem anúncios em andamento → porta aberta. Gama Estética (15:01) = 20/30.
