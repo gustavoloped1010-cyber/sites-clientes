@@ -49,3 +49,4 @@
 - 08/12 16:47 — retomada após pausa (sequência parou 07/12 12:14; Chrome offline). Sem respostas novas de leads. Lembrete Banho de Lua (16:51) = 1/30.
 - 08/12 17h — novo Bruna Letícia Massoterapia (17:08, auto-resposta), lembrete Previatti (17:25) = 3/30. Aba do WhatsApp foi fechada ~17:40 (Gustavo usando o número) → parei o dia. Sophie Pet fica p/ quarta. Atenção: abri por engano a conversa pessoal 'RH Dacla' (só leitura, nada enviado).
 - 09/12 09h — Sophie Pet (09:02, auto-resposta), lembrete RPremium (09:19), Fernanda Gavron (09:36) = 3/30. Sem respostas humanas novas.
+- 09/12 10h — lembrete Salete (09:55), LFO Massoterapia (10:12) = 5/30.
