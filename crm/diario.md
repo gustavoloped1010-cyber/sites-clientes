@@ -61,3 +61,4 @@
 - 09/12 13h — Fluorita: IA recusou. Joinville Detailer (12:49), Adriane Borges (13:08) = 14/30.
 - 09/12 13h — Plácido (13:27), Botopremium (13:46) = 16/30. Sem respostas humanas novas.
 - 09/12 14h — Prudente (14:05) = 17/30. +12 leads Maringá (6 estéticas automotivas, 6 clínicas de estética).
+- 09/12 14h — Jana Fantoni (14:23), TortolaCar (14:42) = 19/30.
