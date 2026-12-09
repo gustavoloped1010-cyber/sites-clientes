@@ -54,3 +54,4 @@
 - 09/12 10:30 — Gustavo: contas de anúncio criadas no Facebook da própria empresa; explicar verba ao falar de investimento; 1ª mensalidade via Pix no início; quem quiser só site → passar pro Gustavo.
 - 09/12 10:30 — LFO (Luiz) respondeu 'já tenho site' → ofereci anúncios. 1ª msg de ANÚNCIOS: Graziela Pet Spa (10:32, auto-resposta) = 6/30.
 - 09/12 11h — ANÚNCIOS: Amor Leal (10:52, auto: vagas 2026 esgotadas), Cifracorde (11:11) = 8/30.
+- 09/12 11:36 — Gustavo: na 1ª mensagem não citar cidade/região ('trabalho com pet shops', sem 'aqui de Itajaí').
