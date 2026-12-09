@@ -52,3 +52,4 @@
 - 09/12 10h — lembrete Salete (09:55), LFO Massoterapia (10:12) = 5/30.
 - 09/12 10:24 — GUSTAVO MUDOU A OFERTA: pacote de anúncios R00/mês (gestão + 15 vídeos + 5 imagens/mês) + site R50 único se rodar Google Ads. Primeira mensagem personalizada sem link. Após pagamento: briefing + acessos do cliente (parceria BM/convite Google Ads). Criado crm/clientes.csv. Teste dos sites encerrado (0 vendas).
 - 09/12 10:30 — Gustavo: contas de anúncio criadas no Facebook da própria empresa; explicar verba ao falar de investimento; 1ª mensalidade via Pix no início; quem quiser só site → passar pro Gustavo.
+- 09/12 10:30 — LFO (Luiz) respondeu 'já tenho site' → ofereci anúncios. 1ª msg de ANÚNCIOS: Graziela Pet Spa (10:32, auto-resposta) = 6/30.
