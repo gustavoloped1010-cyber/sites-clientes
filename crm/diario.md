@@ -51,3 +51,4 @@
 - 09/12 09h — Sophie Pet (09:02, auto-resposta), lembrete RPremium (09:19), Fernanda Gavron (09:36) = 3/30. Sem respostas humanas novas.
 - 09/12 10h — lembrete Salete (09:55), LFO Massoterapia (10:12) = 5/30.
 - 09/12 10:24 — GUSTAVO MUDOU A OFERTA: pacote de anúncios R00/mês (gestão + 15 vídeos + 5 imagens/mês) + site R50 único se rodar Google Ads. Primeira mensagem personalizada sem link. Após pagamento: briefing + acessos do cliente (parceria BM/convite Google Ads). Criado crm/clientes.csv. Teste dos sites encerrado (0 vendas).
+- 09/12 10:30 — Gustavo: contas de anúncio criadas no Facebook da própria empresa; explicar verba ao falar de investimento; 1ª mensalidade via Pix no início; quem quiser só site → passar pro Gustavo.
