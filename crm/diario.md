@@ -55,3 +55,4 @@
 - 09/12 10:30 — LFO (Luiz) respondeu 'já tenho site' → ofereci anúncios. 1ª msg de ANÚNCIOS: Graziela Pet Spa (10:32, auto-resposta) = 6/30.
 - 09/12 11h — ANÚNCIOS: Amor Leal (10:52, auto: vagas 2026 esgotadas), Cifracorde (11:11) = 8/30.
 - 09/12 11:36 — Gustavo: na 1ª mensagem não citar cidade/região ('trabalho com pet shops', sem 'aqui de Itajaí').
+- 09/12 11:49 — Joacarwash (ANÚNCIOS) = 10/30. Cifracorde: IA respondeu (sem vagas 2026). +11 leads Joinville de ticket maior (6 estéticas automotivas/PPF, 5 clínicas de estética) no CRM como novo_anuncio.

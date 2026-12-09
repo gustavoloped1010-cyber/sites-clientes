@@ -1,6 +1,13 @@
 import json,sys,random,datetime
 slug=sys.argv[1]; p=sys.argv[2] if len(sys.argv)>2 else ''
-d=json.load(open(f'/home/claude/sites-clientes/_gerador/clientes/{slug}.json'))
+import os,csv
+jf=f'/home/claude/sites-clientes/_gerador/clientes/{slug}.json'
+if os.path.exists(jf): d=json.load(open(jf))
+else:
+    r=[x for x in csv.DictReader(open('/home/claude/sites-clientes/crm/leads.csv')) if x['slug']==slug][0]
+    cat0=r['categoria'].lower()
+    tm='auto' if 'automotiva' in cat0 or 'lava' in cat0 else ('pet' if 'tosa' in cat0 or 'pet' in cat0 else ('aula' if 'escola' in cat0 or 'aula' in cat0 else 'outro'))
+    d={'tema':tm,'nota':float(r['nota']),'avaliacoes':r['avaliacoes'],'cidade':r['cidade'],'nome':r['nome'],'categoria':r['categoria']}
 t=d['tema']; nota=('%.1f'%d['nota']).replace('.',','); av=d['avaliacoes']; cid=d.get('cidade',''); nome=d['nome']
 cat=d.get('categoria','').lower()
 if t=='pet': nicho,obj='pet shops e banho e tosa','encher a agenda de banho e tosa'
@@ -8,6 +15,7 @@ elif t=='auto': nicho,obj='lava-cars e estéticas automotivas','trazer mais carr
 elif t=='aula': nicho,obj=('escolas de música','trazer novos alunos') if 'música' in cat else ('professores e escolas','trazer novos alunos')
 elif 'podolog' in slug: nicho,obj='podólogas e clínicas de podologia','trazer novos pacientes'
 elif 'massag' in slug or 'massot' in slug: nicho,obj='espaços de massagem','encher a agenda de atendimentos'
+elif 'clínica de estética' in cat: nicho,obj='clínicas de estética','lotar a agenda de procedimentos'
 else: nicho,obj=f'negócios de {cat}','trazer mais clientes'
 h=datetime.datetime.now().hour
 oi=random.choice([("Bom dia" if h<12 else "Boa tarde")+(f", {p}" if p else "")+", tudo bem?", f"Oi{', '+p if p else ''}, tudo certo?", f"Olá{', '+p if p else ''}! Tudo bem?"])
