@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CRM de Clientes · RK Marketing Growth</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16191f;--mut:#667085;--line:#e4e7ec;--ok:#067647;--okb:#ecfdf3;--warn:#b54708;--warnb:#fffaeb;--bad:#b42318;--badb:#fef3f2;--brand:#1d4ed8}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#0f172a;color:#fff;padding:18px 20px}header h1{margin:0;font-size:18px}header p{margin:2px 0 0;color:#cbd5e1;font-size:13px}
+main{max-width:1100px;margin:0 auto;padding:20px}
+.login{max-width:360px;margin:60px auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.login input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:15px;margin:10px 0}
+button{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer}
+.err{color:var(--bad);font-size:13px;min-height:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}.kpi b{display:block;font-size:22px}.kpi span{color:var(--mut);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
+.top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.top h2{margin:0;font-size:17px}.seg{color:var(--mut);font-size:13px}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:600}
+.ok{background:var(--okb);color:var(--ok)}.warn{background:var(--warnb);color:var(--warn)}.bad{background:var(--badb);color:var(--bad)}
+.alert{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--badb);color:var(--bad);font-weight:600}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:6px 18px;margin:12px 0 0}
+dt{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.03em}dd{margin:0 0 6px}
+table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
+.foot{color:var(--mut);font-size:12px;margin-top:20px}
+</style>
+</head>
+<body>
+<header><h1>CRM de Clientes · RK Marketing Growth</h1><p id="sub">Acesso restrito</p></header>
+<main>
+<div class="login" id="login">
+  <b>Senha do CRM</b>
+  <input type="password" id="pw" autocomplete="current-password" placeholder="Digite a senha">
+  <div class="err" id="err"></div>
+  <button id="go">Entrar</button>
+</div>
+<div id="app" hidden></div>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const brl=v=>(Number(v)||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const fmt=d=>d?d.split('-').reverse().join('/'):'—';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function unlock(pw){
+  const r=await fetch('data.json',{cache:'no-store'});const d=await r.json();
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(d.salt),iterations:d.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(d.iv)},key,b64(d.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function status(c){
+  const hoje=new Date();hoje.setHours(0,0,0,0);
+  if(c.status_pagamento==='nao_pago'||c.trabalho_pausado) return ['bad','NÃO PAGO EM DIA · trabalho pausado'];
+  if(!c.proximo_vencimento) return ['warn','Sem vencimento definido'];
+  const v=new Date(c.proximo_vencimento+'T00:00:00');const dias=Math.round((v-hoje)/864e5);
+  if(dias<0) return ['bad',`Vencido há ${-dias} dia(s) · cobrar`];
+  if(dias===0) return ['warn','Vence hoje · cobrar'];
+  if(dias<=3) return ['warn',`Vence em ${dias} dia(s)`];
+  return ['ok',`Em dia · vence em ${dias} dias`];
+}
+function render(data){
+  const cs=data.clientes||[];
+  const ativos=cs.filter(c=>!c.trabalho_pausado);
+  const mrr=ativos.reduce((a,c)=>a+(+c.valor_mensal||0),0);
+  const atras=cs.filter(c=>status(c)[0]==='bad').length;
+  $('#sub').textContent='Atualizado em '+fmt(data.atualizado);
+  let h=`<div class="kpis"><div class="kpi"><b>${cs.length}</b><span>Clientes</span></div><div class="kpi"><b>${brl(mrr)}</b><span>Receita mensal ativa</span></div><div class="kpi"><b>${atras}</b><span>Não pagos / vencidos</span></div></div>`;
+  for(const c of cs){
+    const [cls,txt]=status(c);
+    const pg=(c.pagamentos||[]).map(p=>`<tr><td>${esc(p.ref)}</td><td>${fmt(p.venc)}</td><td>${esc(p.status)}</td><td>${fmt(p.pago_em)}</td></tr>`).join('');
+    h+=`<div class="card"><div class="top"><div><h2>${esc(c.empresa)}</h2><div class="seg">${esc(c.segmento)}${c.cidade?' · '+esc(c.cidade):''}</div></div><span class="badge ${cls}">${txt}</span></div>
+    ${cls==='bad'?`<div class="alert">⚠ Pagamento não feito em dia. Trabalhos parados até a regularização.</div>`:''}
+    <dl>
+      <div><dt>Plano</dt><dd>${esc(c.plano)}</dd></div>
+      <div><dt>Mensalidade</dt><dd>${brl(c.valor_mensal)}${c.site_valor?` · site ${brl(c.site_valor)}`:''}</dd></div>
+      <div><dt>Dia de cobrança</dt><dd>Todo dia ${esc(c.dia_cobranca)}</dd></div>
+      <div><dt>Próximo vencimento</dt><dd>${fmt(c.proximo_vencimento)}</dd></div>
+      <div><dt>Cliente desde</dt><dd>${fmt(c.data_entrada)}</dd></div>
+      <div><dt>Contato</dt><dd>${esc(c.contato)||'—'} ${esc(c.telefone)}</dd></div>
+      <div><dt>Verba de anúncios/dia</dt><dd>${esc(c.verba_dia)||'—'}</dd></div>
+      <div><dt>Acessos / contas</dt><dd>${esc(c.acessos)||'—'}</dd></div>
+      <div><dt>Briefing</dt><dd>${c.briefing_ok?'OK':'Pendente'}</dd></div>
+      <div><dt>Criativos do mês</dt><dd>${esc(c.criativos_mes)||'—'}</dd></div>
+      <div><dt>Resultados</dt><dd>${esc(c.resultados)||'—'}</dd></div>
+      <div><dt>Otimizações</dt><dd>${esc(c.otimizacoes)||'—'}</dd></div>
+    </dl>
+    ${c.obs?`<p class="seg" style="margin-top:8px"><b>Obs.:</b> ${esc(c.obs)}</p>`:''}
+    ${pg?`<table><tr><th>Mês</th><th>Vencimento</th><th>Status</th><th>Pago em</th></tr>${pg}</table>`:''}</div>`;
+  }
+  h+=`<p class="foot">Dados criptografados (AES-256). Só abre com a senha.</p>`;
+  $('#app').innerHTML=h;$('#app').hidden=false;$('#login').hidden=true;
+}
+async function go(){
+  $('#err').textContent='';
+  try{render(await unlock($('#pw').value));try{sessionStorage.setItem('rkcrm',$('#pw').value)}catch(e){}}
+  catch(e){$('#err').textContent='Senha incorreta.'}
+}
+$('#go').onclick=go;$('#pw').onkeydown=e=>{if(e.key==='Enter')go()};
+try{const s=sessionStorage.getItem('rkcrm');if(s){$('#pw').value=s;go()}}catch(e){}
+</script>
+</body>
+</html>
