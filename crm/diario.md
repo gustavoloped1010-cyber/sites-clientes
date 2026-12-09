@@ -58,3 +58,4 @@
 - 09/12 11:49 — Joacarwash (ANÚNCIOS) = 10/30. Cifracorde: IA respondeu (sem vagas 2026). +11 leads Joinville de ticket maior (6 estéticas automotivas/PPF, 5 clínicas de estética) no CRM como novo_anuncio.
 - 09/12 12h — CRM de clientes online criado (criptografado): /painel-rk-fe0e6182/. Cliente Microtech Treinamentos R$300 todo dia 5.
 - 09/12 12h — JC Detailer mandou áudio; Gustavo respondeu e encerrou. Fluorita (12:20) = 12/30. Cifracorde IA mandou mais msg (ignorada).
+- 09/12 13h — Fluorita: IA recusou. Joinville Detailer (12:49), Adriane Borges (13:08) = 14/30.
