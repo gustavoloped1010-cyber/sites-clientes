@@ -78,3 +78,4 @@
 - 10/12 15h — Rick Auto (15:22), Midcar (15:42) = 13/30. Alurie: assistente virtual.
 - 10/12 16h — Oliveira (16:01), Ficou Novo (16:20) = 15/30.
 - 10/12 16:40 — #16 Premium Pet (Blumenau) enviado; saudação automática. Ficou Novo e Rick Auto: saudações automáticas, sem resposta.
+- 10/12 16:59 — #17 Lava Car Auto Vip enviado.
