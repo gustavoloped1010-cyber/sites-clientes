@@ -82,3 +82,5 @@
 - 10/12 17:19 — #18 Bela Bartok Música enviado.
 - 10/12 17:32 — resumo do dia enviado ao Gustavo (pessoal).
 - 10/12 17:39 — #19 Belas Patas enviado.
+- 10/12 17:57 — #20 Amor com Patas enviado. Fim do dia: 20 envios. Belas Patas: saudação automática.
+- 10/12 18:05 — 15 leads novos Ponta Grossa (estética automotiva) + 11 pendentes = fila de 26 pra sexta.

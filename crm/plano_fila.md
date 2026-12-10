@@ -1,7 +1,30 @@
-Plano 10/12 — ANÚNCIOS. Gustavo autorizou explicitamente (10/12 11:52): "não precisa pedir permissão para cumprir uma função agendada" → as rotinas agendadas de prospecção enviam sem pedir de novo.
-Feitos: 1 Master 11:53 2 Entrelacé 12:12 3 Biavatti 12:31 4 Perfect Wash 12:50 5 PS Detail 13:09 6 G.A 13:28 7 Rosane 13:47 8 MCC 14:06 9 Camila 14:25 10 O Especialista 14:44 11 Alurie 15:03 (assistente virtual) 12 Rick Auto 15:22 13 Midcar 15:42 14 Oliveira 16:01 15 Ficou Novo 16:20
-16 Premium Pet 16:40 ✔
-Não mexer: Gama (Gustavo assumiu), JC Detailer.
-17 Auto Vip 16:59 ✔
-18 Bela Bartok 17:19 ✔
-19 Belas Patas 17:39 ✔
+# Plano sexta 11/12 — oferta anúncios (sem cidade), máx 30, 09:00–18:00, 15–20 min
+Fila (ordem):
+1 rdez-studio-car-pg 5542998340633 (RDEZ)
+2 estetic-garagem-pg 5543996207854
+3 bella-pele-depilacao-blumenau 5547991435541
+4 jottab-estetica-pg 5542991077711
+5 vieira-lava-car-pg 5542984013829
+6 podologa-eliane-ribeiro-itajai 5547992140830
+7 espaco-do-automovel-pg 5542999540976
+8 ms-lava-car-chapeco 5549920008182
+9 top-car-pg 5542988323148
+10 nice-essencia-da-beleza-blumenau 5547984167983
+11 pedrao-car-detailing-pg 5542999573637
+12 marcia-freitas-massoterapia-itajai 5547996414794
+13 geninho-pg 5542984036452
+14 carla-wash-pg 5542998147777
+15 malu-massoterapia-itajai 5547992750226
+16 brothers-cleaning-car-pg 5542998131455
+17 betel-estetica-pg 5542998206668
+18 sil-depilacao-blumenau 5547996027147
+19 7-estetica-automotiva-pg 5542999871613
+20 flipwash-pg 5542999630153
+21 massagem-eloisa-carvalho-blumenau 5547984039585
+22 alto-padrao-car-detail-pg 5542999701072
+23 auto-expresso-europa-pg 5542999240135
+24 miia-luz-massagens-itajai 5547996659122
+25 mah-padilha-massoterapia-itajai 5547999276804
+26 massoterapeuta-jeannine-itajai 5547991636625
+NÃO: Laura Caetano (luto), Gama (Gustavo), JC Detailer. Usar nome curto na msg (ex.: "a RDEZ").
+Feitos:
