@@ -74,3 +74,4 @@
 - 10/12 13h — PS Detail (13:09) = 5/30. +9 leads Londrina (6 estéticas automotivas, 3 clínicas).
 - 10/12 13h — G.A Lava Car (13:28), Rosane Ciopek (13:47) = 7/30.
 - 10/12 14h — MCC (14:06), Camila Silva (14:25), ambas auto-resposta = 9/30.
+- 10/12 15h — O Especialista (14:44), Alurie (15:03) = 11/30.
