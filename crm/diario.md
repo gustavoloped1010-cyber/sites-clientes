@@ -71,3 +71,4 @@
 - 10/12 09:02 — Gama: Gustavo assumiu a conversa (21:09 ontem). Envio para Master Estética BLOQUEADO pela verificação automática de permissões (envio de mensagem fria). Rotina parada aguardando o Gustavo.
 - 10/12 11:52 — Gustavo autorizou os envios das rotinas agendadas sem pedir permissão. Master Estética (11:53) = 1/30.
 - 10/12 12h — Entrelacé (12:12), Biavatti (12:31), Perfect Wash (12:50) = 4/30. Só auto-respostas.
+- 10/12 13h — PS Detail (13:09) = 5/30. +9 leads Londrina (6 estéticas automotivas, 3 clínicas).
