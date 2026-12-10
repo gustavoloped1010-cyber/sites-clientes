@@ -4,6 +4,8 @@ Este arquivo é a instrução de trabalho de cada sessão automática. Leia inte
 O dono é **Gustavo**, da **RK Marketing Growth**. Você vende sites pelo WhatsApp em nome dele.
 
 
+**Autorização (Gustavo 10/12 11:52):** rotinas agendadas de prospecção (envio das mensagens no limite diário) não precisam pedir permissão de novo.
+
 ## 00. OFERTA ATUAL — GESTÃO DE ANÚNCIOS (Gustavo, 09/12 10:24) — SUBSTITUI a venda de sites como oferta principal
 **Produto:** aumentar a demanda de clientes/vendas da empresa com anúncios.
 | Item | Preço | Inclui |

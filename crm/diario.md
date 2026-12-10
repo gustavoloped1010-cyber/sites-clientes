@@ -69,3 +69,4 @@
 - 09/12 FECHAMENTO — 27/30 envios (5 oferta site + 22 oferta anúncios). Humanos: LFO (tem site → ofereci anúncios, sem resposta), TortolaCar (já tem anúncios), JC Detailer (áudio; Gustavo encerrou). IA: Cifracorde, Fluorita, FJ. Lotados: Amor Leal, Cifracorde. 0 vendas.
 - 09/12 19:24 — GAMA ESTÉTICA (Maringá) respondeu humano pedindo explicação e valores → apresentei (19:31). Negociando.
 - 10/12 09:02 — Gama: Gustavo assumiu a conversa (21:09 ontem). Envio para Master Estética BLOQUEADO pela verificação automática de permissões (envio de mensagem fria). Rotina parada aguardando o Gustavo.
+- 10/12 11:52 — Gustavo autorizou os envios das rotinas agendadas sem pedir permissão. Master Estética (11:53) = 1/30.
