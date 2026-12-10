@@ -4,3 +4,4 @@ Feitos: 1 Master 11:53 2 Entrelacé 12:12 3 Biavatti 12:31 4 Perfect Wash 12:50 
 Não mexer: Gama (Gustavo assumiu), JC Detailer.
 17 Auto Vip 16:59 ✔
 18 Bela Bartok 17:19 ✔
+19 Belas Patas 17:39 ✔
