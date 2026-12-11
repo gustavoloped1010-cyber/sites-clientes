@@ -107,3 +107,4 @@
 - 11/12 15:16 — #20 FlipWash enviado.
 - 11/12 15:35 — #21 Eloisa enviado.
 - 11/12 15:55 — #22 Alto Padrão enviado.
+- 11/12 16:15 — #23 Auto Expresso Europa enviado. Eloisa: já tem anúncio com amigos → agradeci, perdido.
