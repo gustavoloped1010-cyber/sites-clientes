@@ -52,3 +52,4 @@ Feitos:
 22 Alto Padrão 15:55 ✔
 23 Auto Expresso 16:15 ✔
 24 Miia Luz 16:35 ✔ (tântrica — não seguir)
+25 Mah Padilha 16:56 ✔

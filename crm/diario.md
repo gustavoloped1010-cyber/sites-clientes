@@ -109,3 +109,4 @@
 - 11/12 15:55 — #22 Alto Padrão enviado.
 - 11/12 16:15 — #23 Auto Expresso Europa enviado. Eloisa: já tem anúncio com amigos → agradeci, perdido.
 - 11/12 16:35 — #24 Miia Luz enviado; saudação automática revelou massagem tântrica/nuru (anúncio restrito no Meta) → não seguir.
+- 11/12 16:57 — #25 Mah Padilha enviado (saudação automática). Miia Luz pediu 'me chama segunda' → combinei; perguntar ao Gustavo se atende nicho tântrico.
