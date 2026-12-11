@@ -31,3 +31,4 @@ Feitos:
 1 RDEZ 09:03 ✔
 2 Estetic Garagem 09:22 ✔
 3 Bella Pele 09:42 ✔
+4 JottaB 10:01 ✔
