@@ -45,3 +45,4 @@ Feitos:
 15 Malu 13:37 ✔
 16 Brothers 13:57 ✔
 17 Betel 14:16 ✔
+18 Sil 14:35 ✔
