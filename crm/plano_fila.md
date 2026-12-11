@@ -49,3 +49,4 @@ Feitos:
 19 7 Estética 14:55 ✔
 20 FlipWash 15:16 ✔
 21 Eloisa 15:35 ✔
+22 Alto Padrão 15:55 ✔
