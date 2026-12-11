@@ -46,3 +46,4 @@ Feitos:
 16 Brothers 13:57 ✔
 17 Betel 14:16 ✔
 18 Sil 14:35 ✔
+19 7 Estética 14:55 ✔
