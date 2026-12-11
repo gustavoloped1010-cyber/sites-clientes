@@ -40,3 +40,4 @@ Feitos:
 10 Nice Essência 11:59 ✔
 11 Pedrão 12:19 ✔
 12 Márcia 12:39 ✔ (IA)
+13 Geninho 12:59 ✔
