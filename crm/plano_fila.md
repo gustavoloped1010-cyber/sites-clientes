@@ -28,3 +28,4 @@ Fila (ordem):
 26 massoterapeuta-jeannine-itajai 5547991636625
 NÃO: Laura Caetano (luto), Gama (Gustavo), JC Detailer. Usar nome curto na msg (ex.: "a RDEZ").
 Feitos:
+1 RDEZ 09:03 ✔

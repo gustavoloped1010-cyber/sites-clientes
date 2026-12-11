@@ -85,3 +85,4 @@
 - 10/12 17:57 — #20 Amor com Patas enviado. Fim do dia: 20 envios. Belas Patas: saudação automática.
 - 10/12 18:05 — 15 leads novos Ponta Grossa (estética automotiva) + 11 pendentes = fila de 26 pra sexta.
 - 11/12 08:03 — Belas Patas respondeu 'Claro' (19:52 de ontem). Enviei explicação + R$500/mês + verba R$20–30/dia. Negociando.
+- 11/12 09:03 — #1 RDEZ Studio Car enviado. Sem respostas novas de leads; Gustavo ainda não respondeu as pendências.
