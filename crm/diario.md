@@ -89,3 +89,4 @@
 - 11/12 09:22 — #2 Estetic Garagem enviado. RDEZ: saudação automática.
 - 11/12 09:42 — #3 Bella Pele enviado.
 - 11/12 10:01 — #4 JottaB enviado.
+- 11/12 10:22 — #5 Vieira Lava Car enviado.
