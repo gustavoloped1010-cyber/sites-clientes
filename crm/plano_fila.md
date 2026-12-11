@@ -44,3 +44,4 @@ Feitos:
 14 Car'la Wash 13:18 ✔
 15 Malu 13:37 ✔
 16 Brothers 13:57 ✔
+17 Betel 14:16 ✔

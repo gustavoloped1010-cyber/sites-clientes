@@ -101,3 +101,4 @@
 - 11/12 13:18 — #14 Car'la Wash enviado.
 - 11/12 13:37 — #15 Malu enviado. Ligação perdida de 'Victor Henrique' às 13:31 no número de serviço (não é lead da lista) → avisar Gustavo no resumo.
 - 11/12 13:57 — #16 Brothers Cleaning Car enviado.
+- 11/12 14:16 — #17 Betel enviado (saudação automática).
