@@ -47,3 +47,4 @@ Feitos:
 17 Betel 14:16 ✔
 18 Sil 14:35 ✔
 19 7 Estética 14:55 ✔
+20 FlipWash 15:16 ✔
