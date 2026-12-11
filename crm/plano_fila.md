@@ -38,3 +38,4 @@ Feitos:
 8 Ms Lava Car 11:20 ✔
 9 Top Car 11:40 ✔
 10 Nice Essência 11:59 ✔
+11 Pedrão 12:19 ✔

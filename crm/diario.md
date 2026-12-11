@@ -95,3 +95,4 @@
 - 11/12 11:20 — #8 Ms Lava Car enviado.
 - 11/12 11:40 — #9 Top Car enviado.
 - 11/12 11:59 — #10 Nice Essência enviado (saudação automática). Top Car respondeu 'agora não, quem sabe começo do ano' → agradeci e combinei chamar em janeiro (retomar 05/01).
+- 11/12 12:19 — #11 Pedrão Car Detailing enviado.
