@@ -29,3 +29,4 @@ Fila (ordem):
 NÃO: Laura Caetano (luto), Gama (Gustavo), JC Detailer. Usar nome curto na msg (ex.: "a RDEZ").
 Feitos:
 1 RDEZ 09:03 ✔
+2 Estetic Garagem 09:22 ✔
