@@ -90,3 +90,4 @@
 - 11/12 09:42 — #3 Bella Pele enviado.
 - 11/12 10:01 — #4 JottaB enviado.
 - 11/12 10:22 — #5 Vieira Lava Car enviado.
+- 11/12 10:41 — #6 Podóloga Eliane enviado.
