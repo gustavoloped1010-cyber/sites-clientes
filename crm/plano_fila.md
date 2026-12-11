@@ -30,3 +30,4 @@ NÃO: Laura Caetano (luto), Gama (Gustavo), JC Detailer. Usar nome curto na msg 
 Feitos:
 1 RDEZ 09:03 ✔
 2 Estetic Garagem 09:22 ✔
+3 Bella Pele 09:42 ✔
