@@ -111,3 +111,4 @@
 - 11/12 16:35 — #24 Miia Luz enviado; saudação automática revelou massagem tântrica/nuru (anúncio restrito no Meta) → não seguir.
 - 11/12 16:57 — #25 Mah Padilha enviado (saudação automática). Miia Luz pediu 'me chama segunda' → combinei; perguntar ao Gustavo se atende nicho tântrico.
 - 11/12 17:17 — #26 Jeannine enviado; resumo do dia enviado ao Gustavo.
+- 11/12 17:25 — 16 leads novos Cascavel (9 estética automotiva + 7 banho e tosa) → fila de sábado.
