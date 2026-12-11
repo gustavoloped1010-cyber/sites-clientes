@@ -98,3 +98,4 @@
 - 11/12 12:19 — #11 Pedrão Car Detailing enviado.
 - 11/12 12:40 — #12 Márcia enviado (IA respondeu, aguardar humano). PEDRÃO respondeu 'Opa pode sim' → apresentei processo + R$500/mês + verba R$20–30/dia, perguntei serviço foco. NEGOCIANDO.
 - 11/12 12:59 — #13 Geninho enviado. Pedrão e Belas Patas ainda sem resposta.
+- 11/12 13:18 — #14 Car'la Wash enviado.

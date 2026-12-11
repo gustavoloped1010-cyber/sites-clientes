@@ -41,3 +41,4 @@ Feitos:
 11 Pedrão 12:19 ✔
 12 Márcia 12:39 ✔ (IA)
 13 Geninho 12:59 ✔
+14 Car'la Wash 13:18 ✔
