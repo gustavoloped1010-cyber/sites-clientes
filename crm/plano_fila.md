@@ -18,3 +18,4 @@
 17 parana-lava-car-cascavel 5545999007177 (Paraná Lava Car & Estética)
 Segunda 14/12: chamar Miia Luz (se Gustavo aprovar nicho).
 Feitos:
+1 THE BEST 12:14 ✔
