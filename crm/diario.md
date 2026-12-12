@@ -125,3 +125,4 @@
 - 12/12 15:48 — #7 Dahra enviado.
 - 12/12 16:07 — #8 Backstage enviado.
 - 12/12 16:27 — #9 HappyCão enviado. Backstage: saudação automática.
+- 12/12 16:46 — #10 Golden Boys enviado. HappyCão: saudação automática.
