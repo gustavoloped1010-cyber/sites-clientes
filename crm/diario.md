@@ -124,3 +124,4 @@
 - 12/12 15:28 — #6 Blackwhite Detail enviado.
 - 12/12 15:48 — #7 Dahra enviado.
 - 12/12 16:07 — #8 Backstage enviado.
+- 12/12 16:27 — #9 HappyCão enviado. Backstage: saudação automática.
