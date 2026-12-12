@@ -127,3 +127,4 @@
 - 12/12 16:27 — #9 HappyCão enviado. Backstage: saudação automática.
 - 12/12 16:46 — #10 Golden Boys enviado. HappyCão: saudação automática.
 - 12/12 17:07 — #11 Pet Lovers enviado.
+- 12/12 17:28 — #12 UNIQUE enviado; resumo do dia enviado ao Gustavo.

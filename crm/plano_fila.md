@@ -29,3 +29,4 @@ Feitos:
 9 HappyCão 16:27 ✔
 10 Golden Boys 16:46 ✔
 11 Pet Lovers 17:07 ✔
+12 UNIQUE 17:27 ✔ — fim do dia (12). Resumo 17:28.
