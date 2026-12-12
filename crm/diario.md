@@ -113,3 +113,4 @@
 - 11/12 17:17 — #26 Jeannine enviado; resumo do dia enviado ao Gustavo.
 - 11/12 17:25 — 16 leads novos Cascavel (9 estética automotiva + 7 banho e tosa) → fila de sábado.
 - 11/12 17:52 — Mariana Padilha: 'agradeço no momento' → agradeci, perdido. Pedrão/Belas Patas/Sil sem resposta. Fim do dia.
+- 12/12 07:50 — Gustavo: Miia Luz aprovada (chamar segunda); Microtech dez pago, ele mesmo cobra; 'sem fidelidade' só se perguntarem.

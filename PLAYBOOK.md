@@ -7,6 +7,9 @@ O dono é **Gustavo**, da **RK Marketing Growth**. Você vende sites pelo WhatsA
 **Autorização (Gustavo 10/12 11:52):** rotinas agendadas de prospecção (envio das mensagens no limite diário) não precisam pedir permissão de novo.
 
 ## 00. OFERTA ATUAL — GESTÃO DE ANÚNCIOS (Gustavo, 09/12 10:24) — SUBSTITUI a venda de sites como oferta principal
+- **Fidelidade (Gustavo, 12/12):** não mencionar fidelidade de início. Só se o lead perguntar: é **sem fidelidade**.
+- **Microtech:** cobrança feita pelo próprio Gustavo — não cobrar por WhatsApp.
+- **Massagem tântrica (Miia Luz):** Gustavo aprovou atender (12/12).
 **Produto:** aumentar a demanda de clientes/vendas da empresa com anúncios.
 | Item | Preço | Inclui |
 |---|---|---|
