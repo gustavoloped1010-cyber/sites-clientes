@@ -115,3 +115,4 @@
 - 11/12 17:52 — Mariana Padilha: 'agradeço no momento' → agradeci, perdido. Pedrão/Belas Patas/Sil sem resposta. Fim do dia.
 - 12/12 07:50 — Gustavo: Miia Luz aprovada (chamar segunda); Microtech dez pago, ele mesmo cobra; 'sem fidelidade' só se perguntarem.
 - 12/12 07:50 — Gustavo liberou oferecer anúncios à Cinthia Simpson Podologia (contato salvo dele) → #2 da fila de sábado.
+- 12/12 08:00 — Gustavo: Esmalteria Jana Araújo (Londrina, 43 99668-5500) vai fechar o site R$150 em janeiro. Lembrete agendado p/ 05/01/2027.
