@@ -19,3 +19,4 @@
 Segunda 14/12: chamar Miia Luz (se Gustavo aprovar nicho).
 Feitos:
 1 THE BEST 12:14 ✔
+2 Cinthia 13:37 ✔
