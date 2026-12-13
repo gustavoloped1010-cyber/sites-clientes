@@ -129,3 +129,4 @@
 - 12/12 17:07 — #11 Pet Lovers enviado.
 - 12/12 17:28 — #12 UNIQUE enviado; resumo do dia enviado ao Gustavo.
 - 12/12 17:35 — fila de segunda montada (Miia + 5 Cascavel + 4 Foz do Iguaçu).
+- 13/12 18:53 — Jana perguntou valor da hospedagem → respondi (inclusa, sem mensalidade; domínio opcional ~R$40/ano).
