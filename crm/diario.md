@@ -148,3 +148,5 @@
 - 12:26 — #10 Paraná Lava Car enviado (menu automático). Fila de segunda concluída (10). Próximo: levantar leads.
 - 12:35 — levantados 12 leads novos em Toledo (2 estética automotiva + 10 banho e tosa).
 - 12:51 — #11 Peppa (Toledo) enviado.
+- 13:10 — Garbo Pet (Foz) respondeu 'Sim' → apresentei serviço + R$500 + verba; negociando.
+- 13:11 — #12 Star Wash (Toledo) enviado.
