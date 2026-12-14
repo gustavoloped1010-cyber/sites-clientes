@@ -150,3 +150,5 @@
 - 12:51 — #11 Peppa (Toledo) enviado.
 - 13:10 — Garbo Pet (Foz) respondeu 'Sim' → apresentei serviço + R$500 + verba; negociando.
 - 13:11 — #12 Star Wash (Toledo) enviado.
+- 13:17 — Miia Luz mandou ÁUDIO 2s → avisado Gustavo no pessoal 13:30; não respondi.
+- 13:31 — #13 Petiny (Toledo) enviado.
