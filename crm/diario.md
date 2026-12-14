@@ -152,3 +152,5 @@
 - 13:11 — #12 Star Wash (Toledo) enviado.
 - 13:17 — Miia Luz mandou ÁUDIO 2s → avisado Gustavo no pessoal 13:30; não respondi.
 - 13:31 — #13 Petiny (Toledo) enviado.
+- 13:45 — Garbo achou interessante, pediu ideias/exemplos de perfis → mandei ideias 13:50; pedi exemplos ao Gustavo no pessoal 13:52. Universo Animal: saudação automática.
+- 13:53 — #14 Oh My Dog (Toledo) enviado.
