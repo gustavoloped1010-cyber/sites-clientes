@@ -169,3 +169,4 @@
 - 16:12 — Rural Pet: 'não trabalhamos mais com petshop' → perdido.
 - 16:29 — #21 Old Pet Center (Toledo) enviado.
 - 16:48 — #22 Belo Faro (Toledo) enviado. Fila Toledo concluída.
+- 16:55 — levantados 5 leads banho e tosa em Guarapuava (estética automotiva: nenhum no filtro).

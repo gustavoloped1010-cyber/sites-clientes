@@ -25,3 +25,10 @@ NOVOS (Toledo, levantados 14/12 12:35):
 20 rural-pet-toledo 5545999637068 (Rural Pet, 4.8/74)
 21 old-pet-center-toledo 5545999817301 (Old Pet Center, 4.6/52)
 22 belo-faro-pet-store-estetica-animal-toledo 5545984012545 (Belo Faro Pet Store & Estética Animal, 4.8/84)
+
+NOVOS (Guarapuava, 14/12 16:55):
+23 boutique-pet-guarapuava 5542999908405 (Boutique Pet, 5/101)
+24 spa-animal-centro-estetico-pet-guarapuava 5542999063451 (SPA Animal Centro Estético Pet, 4.7/49)
+25 diverticao-pet-park-guarapuava 5542988664906 (Diverticão Pet Park, 5/63)
+26 casa-pet-clinica-veterinaria-e-petshop-guarapuava 5542999170951 (Casa Pet Clínica Veterinária e Petshop, 4.8/69)
+27 cia-dos-bichos-guarapuava 5542998146107 (Cia dos Bichos, 4.9/124)
