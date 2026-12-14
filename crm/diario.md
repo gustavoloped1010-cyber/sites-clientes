@@ -161,3 +161,4 @@
 - 14:33 — Garbo perguntou "quantas vezes viria no pet fazer gravação e quanto tempo" → respondi que confirmo e já retorno; perguntei ao Gustavo como é a captação.
 - 14:39 — vídeo Garbo (Gemini/Veo 9:16, link share.gemini.google/fI40JO3s94uL) + arte Mia enviados ao Gustavo p/ aprovação.
 - 14:52 — #16 Pet Yard (Toledo) enviado. Gustavo ainda não respondeu sobre captação/aprovações.
+- 15:12 — #17 Paraíso dos Pets (Toledo) enviado.
