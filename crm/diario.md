@@ -166,3 +166,5 @@
 - 15:33 — Gustavo respondeu a Garbo direto (sem captação presencial; edição + gestão) → conversa dele. Snout: menu automático.
 - 15:50 — #19 Pet Chow (Toledo) enviado.
 - 16:10 — #20 Rural Pet (Toledo) enviado.
+- 16:12 — Rural Pet: 'não trabalhamos mais com petshop' → perdido.
+- 16:29 — #21 Old Pet Center (Toledo) enviado.
