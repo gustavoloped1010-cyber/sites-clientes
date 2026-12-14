@@ -10,7 +10,7 @@
 9 garbo-pet-foz 5545998444741 (Garbo Pet Banho e Tosa, 4,8/48)
 10 parana-lava-car-cascavel 5545999007177 (Paraná Lava Car & Estética, 4,9/110)
 Depois do #10: levantar mais leads (Google Maps, 40–250 avaliações, ≥4,6; estética automotiva / banho e tosa / clínicas; cidades médias do PR/SC ainda não usadas: Toledo, Guarapuava, Apucarana, Lages, Criciúma) e seguir.
-Feitos: #1 Miia 14/12 09:07 · #2 CucaPet 09:27 · #3 Gear&Care 09:46 · #4 Skull 10:05 · #5 Focinho 10:27 · #6 Universo 10:47 · #7 Mimus 11:28 · #8 Paddock 11:48 · #9 Garbo 12:07 · #10 Paraná 12:26 · #11 Peppa 12:51 · #12 StarWash 13:11 · #13 Petiny 13:31 · #14 OhMyDog 13:53 · #15 Dapata 14:15 · #16 PetYard 14:52 · #17 Paraiso 15:12 · #18 Snout 15:31 · #19 PetChow 15:50 · #20 Rural 16:10 · #21 OldPet 16:29 · #22 BeloFaro 16:48 · #23 Boutique 17:03 · #24 SPA 17:23
+Feitos: #1 Miia 14/12 09:07 · #2 CucaPet 09:27 · #3 Gear&Care 09:46 · #4 Skull 10:05 · #5 Focinho 10:27 · #6 Universo 10:47 · #7 Mimus 11:28 · #8 Paddock 11:48 · #9 Garbo 12:07 · #10 Paraná 12:26 · #11 Peppa 12:51 · #12 StarWash 13:11 · #13 Petiny 13:31 · #14 OhMyDog 13:53 · #15 Dapata 14:15 · #16 PetYard 14:52 · #17 Paraiso 15:12 · #18 Snout 15:31 · #19 PetChow 15:50 · #20 Rural 16:10 · #21 OldPet 16:29 · #22 BeloFaro 16:48 · #23 Boutique 17:03 · #24 SPA 17:23 · #25 Divert 17:34
 
 NOVOS (Toledo, levantados 14/12 12:35):
 11 peppa-estetica-automotiva-toledo 5545998188312 (Peppa Estética Automotiva, 5/68)
