@@ -134,3 +134,5 @@
 ## 14/12 (segunda)
 - 09:05 — checagem: Malu, Pedrão, Belas Patas sem resposta. Sil Depilação: Gustavo encerrou 13/12 → perdido.
 - 09:07 — #1 Miia Luz: retomada enviada (processo + R$500/mês + verba à parte).
+- 09:26 — Quatro Patas (Cascavel) respondeu "Pode sim" → apresentei serviço + R$500 + verba; negociando.
+- 09:27 — #2 CucaPet enviado.
