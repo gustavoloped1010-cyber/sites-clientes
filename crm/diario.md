@@ -146,3 +146,4 @@
 - 11:57 — Gustavo respondeu Golden Boys. Paddock: saudação automática.
 - 12:07 — #9 Garbo Pet enviado.
 - 12:26 — #10 Paraná Lava Car enviado (menu automático). Fila de segunda concluída (10). Próximo: levantar leads.
+- 12:35 — levantados 12 leads novos em Toledo (2 estética automotiva + 10 banho e tosa).

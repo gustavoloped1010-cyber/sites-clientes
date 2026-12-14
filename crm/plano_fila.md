@@ -11,3 +11,17 @@
 10 parana-lava-car-cascavel 5545999007177 (Paraná Lava Car & Estética, 4,9/110)
 Depois do #10: levantar mais leads (Google Maps, 40–250 avaliações, ≥4,6; estética automotiva / banho e tosa / clínicas; cidades médias do PR/SC ainda não usadas: Toledo, Guarapuava, Apucarana, Lages, Criciúma) e seguir.
 Feitos: #1 Miia 14/12 09:07 · #2 CucaPet 09:27 · #3 Gear&Care 09:46 · #4 Skull 10:05 · #5 Focinho 10:27 · #6 Universo 10:47 · #7 Mimus 11:28 · #8 Paddock 11:48 · #9 Garbo 12:07 · #10 Paraná 12:26
+
+NOVOS (Toledo, levantados 14/12 12:35):
+11 peppa-estetica-automotiva-toledo 5545998188312 (Peppa Estética Automotiva, 5/68)
+12 star-wash-full-detail-toledo 5545991440996 (STAR WASH FULL DETAIL, 4.7/100)
+13 petiny-toledo 5545999989893 (Petiny, 5/166)
+14 petshop-oh-my-dog-toledo-toledo 5545991089900 (Petshop Oh My Dog! Toledo, 5/117)
+15 dapata-pet-center-toledo 5545998499037 (Dapata Pet Center, 4.9/142)
+16 pet-yard-boutique-e-spa-toledo 5545991312546 (Pet Yard Boutique e Spa, 4.8/51)
+17 paraiso-dos-pets-toledo 5545988112552 (Paraíso dos Pets, 5/55)
+18 snout-pet-club-toledo 5545999287022 (Snout Pet Club, 4.9/173)
+19 pet-chow-toledo 5545998016880 (Pet Chow, 5/59)
+20 rural-pet-toledo 5545999637068 (Rural Pet, 4.8/74)
+21 old-pet-center-toledo 5545999817301 (Old Pet Center, 4.6/52)
+22 belo-faro-pet-store-estetica-animal-toledo 5545984012545 (Belo Faro Pet Store & Estética Animal, 4.8/84)
