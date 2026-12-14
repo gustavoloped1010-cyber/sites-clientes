@@ -130,3 +130,7 @@
 - 12/12 17:28 — #12 UNIQUE enviado; resumo do dia enviado ao Gustavo.
 - 12/12 17:35 — fila de segunda montada (Miia + 5 Cascavel + 4 Foz do Iguaçu).
 - 13/12 18:53 — Jana perguntou valor da hospedagem → respondi (inclusa, sem mensalidade; domínio opcional ~R$40/ano).
+
+## 14/12 (segunda)
+- 09:05 — checagem: Malu, Pedrão, Belas Patas sem resposta. Sil Depilação: Gustavo encerrou 13/12 → perdido.
+- 09:07 — #1 Miia Luz: retomada enviada (processo + R$500/mês + verba à parte).
