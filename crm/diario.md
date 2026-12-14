@@ -154,3 +154,4 @@
 - 13:31 — #13 Petiny (Toledo) enviado.
 - 13:45 — Garbo achou interessante, pediu ideias/exemplos de perfis → mandei ideias 13:50; pedi exemplos ao Gustavo no pessoal 13:52. Universo Animal: saudação automática.
 - 13:53 — #14 Oh My Dog (Toledo) enviado.
+- 13:54 — Gustavo: produzir demos com fotos do próprio lead e mandar a ele antes. 13:57 — 2 artes Garbo (feed + stories, fotos do Google Maps) enviadas ao Gustavo p/ aprovação (crm/demos/).
