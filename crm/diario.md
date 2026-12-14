@@ -141,3 +141,5 @@
 - 10:27 — #5 Focinho & Afeto enviado.
 - 10:47 — #6 Universo Animal enviado.
 - 11:05–11:27 — Gustavo usando o WhatsApp (pessoais) → envio adiado. 11:28 — #7 Mimus Petshop enviado.
+- 11:42 — Golden Boys (Weslley) mandou ÁUDIO 6s → avisado Gustavo no pessoal 11:47; não respondi.
+- 11:48 — #8 Paddock Garage enviado.
