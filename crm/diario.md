@@ -163,3 +163,5 @@
 - 14:52 — #16 Pet Yard (Toledo) enviado. Gustavo ainda não respondeu sobre captação/aprovações.
 - 15:12 — #17 Paraíso dos Pets (Toledo) enviado.
 - 15:31 — #18 Snout Pet Club (Toledo) enviado. Gustavo leu as aprovações (azul) mas não respondeu.
+- 15:33 — Gustavo respondeu a Garbo direto (sem captação presencial; edição + gestão) → conversa dele. Snout: menu automático.
+- 15:50 — #19 Pet Chow (Toledo) enviado.
