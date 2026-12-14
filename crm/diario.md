@@ -168,3 +168,4 @@
 - 16:10 — #20 Rural Pet (Toledo) enviado.
 - 16:12 — Rural Pet: 'não trabalhamos mais com petshop' → perdido.
 - 16:29 — #21 Old Pet Center (Toledo) enviado.
+- 16:48 — #22 Belo Faro (Toledo) enviado. Fila Toledo concluída.
