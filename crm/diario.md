@@ -140,3 +140,4 @@
 - 10:05 — #4 Skull Garage enviado.
 - 10:27 — #5 Focinho & Afeto enviado.
 - 10:47 — #6 Universo Animal enviado.
+- 11:05–11:27 — Gustavo usando o WhatsApp (pessoais) → envio adiado. 11:28 — #7 Mimus Petshop enviado.
