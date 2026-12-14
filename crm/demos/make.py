@@ -48,10 +48,11 @@ a.paste(photo, (60, 120), mask)
 pill(d, W // 2, 820, 'BANHO & TOSA', SANS(26, 700), NAVY, CREAM, 34, 64)
 center(d, 912, 'Cheirosinho, macio', SERIF(76), NAVY)
 center(d, 1000, 'e lindo de novo.', SERIF(76), NAVY)
-center(d, 1104, 'Banho e tosa com carinho de verdade na Garbo.', SANS(30, 500), (70, 78, 95))
-pill(d, W // 2, 1170, 'Agende pelo WhatsApp  →', SANS(36, 700), GOLD, NAVY, 56, 92)
-center(d, 1290, 'GARBO  ·  ANIMAL DE PODER', SANS(22, 700), NAVY)
-a.save('/home/claude/demos/garbo/garbo_arte1_feed.jpg', quality=92)
+center(d, 1092, 'Banho e tosa com carinho de verdade na Garbo.', SANS(30, 500), (70, 78, 95))
+pill(d, W // 2, 1160, 'Agende pelo WhatsApp', SANS(34, 700), GOLD, NAVY, 56, 80)
+pill(d, W // 2, 1250, '(45) 99844-4741', SANS(34, 800), (37,211,102), WHITE, 48, 66)
+
+a.save('/home/claude/demos/garbo/garbo_arte1_feed.png')
 
 # ---------- Arte 2: stories 9:16, loja + pets ----------
 W, H = 1080, 1920
@@ -71,8 +72,9 @@ for i, (p, box) in enumerate([(YORK, (441, 0, 931, 872)), (HUSK, (289, 0, 1083, 
     ImageDraw.Draw(b).ellipse([x - 8, 1112, x + 448, 1568], fill=GOLD)
     b.paste(im, (x, 1120), m)
 d = ImageDraw.Draw(b)
-center(d, 1620, 'Banho · Tosa · Hidratação · Perfume', SANS(34, 500), CREAM)
-pill(d, W // 2, 1700, 'Chama no WhatsApp e agende', SANS(40, 700), GOLD, NAVY, 60, 104)
+center(d, 1600, 'Banho · Tosa · Hidratação · Perfume', SANS(34, 500), CREAM)
+pill(d, W // 2, 1660, 'Chama no WhatsApp e agende', SANS(38, 700), GOLD, NAVY, 60, 92)
+pill(d, W // 2, 1768, 'WhatsApp (45) 99844-4741', SANS(36, 800), (37,211,102), WHITE, 52, 72)
 stripes(d, 0, 1860, W, 1920, 20)
-b.save('/home/claude/demos/garbo/garbo_arte2_stories.jpg', quality=92)
+b.save('/home/claude/demos/garbo/garbo_arte2_stories.png')
 print('ok')
