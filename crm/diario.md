@@ -162,3 +162,4 @@
 - 14:39 — vídeo Garbo (Gemini/Veo 9:16, link share.gemini.google/fI40JO3s94uL) + arte Mia enviados ao Gustavo p/ aprovação.
 - 14:52 — #16 Pet Yard (Toledo) enviado. Gustavo ainda não respondeu sobre captação/aprovações.
 - 15:12 — #17 Paraíso dos Pets (Toledo) enviado.
+- 15:31 — #18 Snout Pet Club (Toledo) enviado. Gustavo leu as aprovações (azul) mas não respondeu.
