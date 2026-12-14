@@ -202,7 +202,7 @@ data,cidade,nome,slug,telefone,categoria,nota,avaliacoes,url_demo,status,ultimo_
 2026-12-11,Cascavel,HappyCão Espaço Pet,happycao-cascavel,5545998313392,Banho e tosa,4.9,70,,contatado_anuncio,12/12 16:27,aguardar (saudação automática),
 2026-12-11,Cascavel,Pet Lovers Cascavel,pet-lovers-cascavel,5545988217953,Banho e tosa,4.8,45,,contatado_anuncio,12/12 17:07,aguardar resposta,
 2026-12-11,Cascavel,CucaPet Banho e Tosa,cucapet-cascavel,5545999170202,Banho e tosa,4.8,61,,contatado_anuncio,14/12 09:27,aguardar (resposta de IA: encaminhou à equipe),
-2026-12-11,Cascavel,Universo Animal Pet & Resort,universo-animal-cascavel,5545999404557,Banho e tosa,5.0,124,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg (sáb 12/12),
+2026-12-11,Cascavel,Universo Animal Pet & Resort,universo-animal-cascavel,5545999404557,Banho e tosa,5.0,124,,contatado_anuncio,14/12 10:47,aguardar,
 2026-12-12,Foz do Iguaçu,Gear & Care Estética Automotiva,gear-care-foz,5545991534139,Estética automotiva,4.9,88,,contatado_anuncio,14/12 09:46,aguardar,
 2026-12-12,Foz do Iguaçu,Focinho & Afeto Banho e Tosa,focinho-afeto-foz,5545991573083,Banho e tosa,5.0,63,,contatado_anuncio,14/12 10:27,aguardar,
 2026-12-12,Foz do Iguaçu,Mimus Petshop,mimus-petshop-foz,5545998315126,Banho e tosa,5.0,64,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg (seg 14/12),
