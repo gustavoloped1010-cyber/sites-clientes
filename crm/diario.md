@@ -199,3 +199,4 @@
 - 14:22 — #18 Pet Kiss (Rio do Sul) enviado.
 - 14:23 — Pet Kiss: 'já temos um responsável por essa parte' → perdido.
 - 14:41 — #19 Mundo Animal (Rio do Sul) enviado.
+- 15:01 — #20 Armazém dos Bichos (Rio do Sul) enviado.
