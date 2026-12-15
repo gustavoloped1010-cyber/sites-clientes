@@ -202,3 +202,4 @@
 - 15:01 — #20 Armazém dos Bichos (Rio do Sul) enviado.
 - 15:21 — #21 UniversoPet (Campo Mourão) enviado.
 - 15:41 — #22 MiauAu (Campo Mourão) enviado. UniversoPet: automático.
+- 16:03 — #23 Companhia Pet (Campo Mourão) enviado. MiauAu: automático.
