@@ -193,3 +193,4 @@
 - 12:50 — levantados 10 leads (Tubarão 3, Rio do Sul 3, Campo Mourão 4).
 - 13:02 — #14 VetPet (Criciúma) enviado.
 - 13:22 — #15 Gran PalazZoo (Tubarão) enviado. VetPet: saudação automática.
+- 13:42 — #16 Berê Vida Pet (Tubarão) enviado. PalazZoo: automático.
