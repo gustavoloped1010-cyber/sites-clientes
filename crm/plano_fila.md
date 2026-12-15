@@ -13,5 +13,16 @@
 12 quatro-patas-pet-shop-criciuma 5548996375949 (Quatro Patas Pet Shop, 4.8/133)
 13 super-pet-coral-criciuma 5548998024525 (Super Pet Coral, 4.9/250)
 14 vetpet-hotel-e-creche-canina-criciuma 5548996382112 (VetPet Hotel e Creche Canina, 4.8/98)
+NOVOS 15/12 12:50:
+15 gran-palazzoo-centro-pet-tubarao 5548991888717 (Gran PalazZoo Centro Pet, 5/159)
+16 bere-vida-pet-tubarao 5548991952627 (Berê Vida Pet, 4.9/64)
+17 silverio-pet-tubarao 5548996188937 (Silvério Pet, 4.8/179)
+18 pet-kiss-rio-do-sul 5547988847211 (Pet Kiss, 5/44)
+19 pet-shop-mundo-animal-rio-do-sul 5547996227480 (Pet Shop Mundo Animal, 4.7/47)
+20 armazem-dos-bichos-rio-do-sul 5547988104775 (Armazém dos Bichos, 4.6/143)
+21 universopet-campo-mourao 5544991837230 (UniversoPet, 5/43)
+22 clube-dos-animais-miauau-campo-mourao 5544988599449 (Clube dos Animais MiauAu, 4.6/51)
+23 companhia-pet-campo-mourao 5544991091733 (Companhia Pet, 5/70)
+24 aila-pet-resort-campo-mourao 5544991152206 (Aila Pet Resort, 5/40)
 Depois: levantar mais leads (estética automotiva/lava-car em Lages, Criciúma, Apucarana; banho e tosa em Tubarão, Rio do Sul, Caçador, Campo Mourão, Umuarama) e seguir até 30.
-Feitos: #1 CiaBichos 09:04 · #2 PetCentral 09:23 · #3 PetLove 09:42 · #4 PetHair 10:01 · #5 VIP 10:21 · #6 VetSerra 10:41 · #7 GrandesAmigos(sem WhatsApp) · #8 PetsSerra 11:02 · #9 StarPet 11:22 · #10 Lili 11:42 · #11 PetArte 12:02 · #12 4PatasCric 12:23
+Feitos: #1 CiaBichos 09:04 · #2 PetCentral 09:23 · #3 PetLove 09:42 · #4 PetHair 10:01 · #5 VIP 10:21 · #6 VetSerra 10:41 · #7 GrandesAmigos(sem WhatsApp) · #8 PetsSerra 11:02 · #9 StarPet 11:22 · #10 Lili 11:42 · #11 PetArte 12:02 · #12 4PatasCric 12:23 · #13 SuperPet 12:43

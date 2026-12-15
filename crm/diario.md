@@ -189,3 +189,5 @@
 - 11:42 — #10 Cantinho da Lili (Criciúma) enviado. Star Pet: menu automático.
 - 12:02 — #11 PetArte (Criciúma) enviado. Pet Hair: bot ('ainda está por aí?') → ignorar.
 - 12:23 — #12 4 Patas Pet Vet (Criciúma) enviado.
+- 12:43 — #13 Super Pet Coral (Criciúma) enviado (auto).
+- 12:50 — levantados 10 leads (Tubarão 3, Rio do Sul 3, Campo Mourão 4).
