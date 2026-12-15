@@ -205,3 +205,4 @@
 - 16:03 — #23 Companhia Pet (Campo Mourão) enviado. MiauAu: automático.
 - 16:23 — Companhia Pet (Campo Mourão) respondeu 'Sim. Pode mostrar' → apresentei serviço + R$500 + verba; negociando.
 - 16:21 — #24 Aila Pet Resort (Campo Mourão) enviado (automático). Fila de terça concluída.
+- 16:30 — levantados 6 leads em Umuarama.

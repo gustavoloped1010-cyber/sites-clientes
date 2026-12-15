@@ -24,5 +24,12 @@ NOVOS 15/12 12:50:
 22 clube-dos-animais-miauau-campo-mourao 5544988599449 (Clube dos Animais MiauAu, 4.6/51)
 23 companhia-pet-campo-mourao 5544991091733 (Companhia Pet, 5/70)
 24 aila-pet-resort-campo-mourao 5544991152206 (Aila Pet Resort, 5/40)
+NOVOS 15/12 16:30 (Umuarama):
+25 clube-pet-umuarama 5544999599326 (Clube PET, 5/41)
+26 zack-banho-e-tosa-umuarama 5544998072839 (Zack Banho e Tosa, 4.8/46)
+27 porteira-aberta-pet-shop-umuarama 5544998498415 (Porteira Aberta Pet Shop, 5/128)
+28 santa-ines-pet-shop-umuarama 5544999419841 (Santa Ines Pet Shop, 4.8/120)
+29 henricao-pet-park-umuarama 5544998806727 (Henricão Pet Park, 4.9/45)
+30 agro-pet-belvedere-umuarama 5544984473721 (Agro Pet Belvedere, 5/52)
 Depois: levantar mais leads (estética automotiva/lava-car em Lages, Criciúma, Apucarana; banho e tosa em Tubarão, Rio do Sul, Caçador, Campo Mourão, Umuarama) e seguir até 30.
 Feitos: #1 CiaBichos 09:04 · #2 PetCentral 09:23 · #3 PetLove 09:42 · #4 PetHair 10:01 · #5 VIP 10:21 · #6 VetSerra 10:41 · #7 GrandesAmigos(sem WhatsApp) · #8 PetsSerra 11:02 · #9 StarPet 11:22 · #10 Lili 11:42 · #11 PetArte 12:02 · #12 4PatasCric 12:23 · #13 SuperPet 12:43 · #14 VetPet 13:02 · #15 PalazZoo 13:22 · #16 Bere 13:42 · #17 Silverio 14:02 · #18 PetKiss 14:22 · #19 MundoAnimal 14:41 · #20 Armazem 15:01 · #21 UniversoPet 15:21 · #22 MiauAu 15:41 · #23 CompanhiaPet 16:03 · #24 Aila 16:21
