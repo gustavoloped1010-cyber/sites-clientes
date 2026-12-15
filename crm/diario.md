@@ -201,3 +201,4 @@
 - 14:41 — #19 Mundo Animal (Rio do Sul) enviado.
 - 15:01 — #20 Armazém dos Bichos (Rio do Sul) enviado.
 - 15:21 — #21 UniversoPet (Campo Mourão) enviado.
+- 15:41 — #22 MiauAu (Campo Mourão) enviado. UniversoPet: automático.
