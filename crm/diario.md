@@ -210,3 +210,4 @@
 - 16:55 — #26 Zack (Umuarama) enviado.
 - 17:15 — #27 Porteira Aberta (Umuarama) enviado.
 - 17:35 — #28 Santa Ines (Umuarama) enviado. Último do dia (28 envios).
+- Após 17:35: levantados 22 leads novos (Caçador 3, Paranavaí 2, Maringá estética automotiva 17). Fila de quarta montada.

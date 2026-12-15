@@ -1,35 +1,22 @@
-# Plano terça 15/12 — anúncios (sem cidade), 09:00–18:00, 15–20 min, máx 30
-1 cia-dos-bichos-guarapuava 5542998146107 (Cia dos Bichos, 4.9/124)
-2 pet-central-apucarana 5543996093085 (Pet Central, 4.9/195)
-3 pet-love-estetica-animal-lages 5549998043219 (Pet Love Estética Animal, 5/163)
-4 pet-hair-salao-e-boutique-lages 5549991587857 (Pet Hair Salão e Boutique, 4.8/88)
-5 banho-e-tosa-vip-lages 5549999111058 (Banho e Tosa VIP, 5/43)
-6 vetserra-petshop-lages 5549984054667 (VetSerra Petshop, 4.8/172)
-7 pet-shop-grandes-amigos-lages 5549991547608 (Pet Shop Grandes Amigos, 4.6/68)
-8 pets-da-serra-lages 5549999220434 (Pets da Serra, 5/49)
-9 star-pet-criciuma 5548999341651 (Star Pet, 4.9/169)
-10 cantinho-do-banho-da-lili-criciuma 5548999026115 (Cantinho do Banho da Lili, 4.9/52)
-11 petarte-criciuma 5548991524546 (PetArte, 4.9/60)
-12 quatro-patas-pet-shop-criciuma 5548996375949 (Quatro Patas Pet Shop, 4.8/133)
-13 super-pet-coral-criciuma 5548998024525 (Super Pet Coral, 4.9/250)
-14 vetpet-hotel-e-creche-canina-criciuma 5548996382112 (VetPet Hotel e Creche Canina, 4.8/98)
-NOVOS 15/12 12:50:
-15 gran-palazzoo-centro-pet-tubarao 5548991888717 (Gran PalazZoo Centro Pet, 5/159)
-16 bere-vida-pet-tubarao 5548991952627 (Berê Vida Pet, 4.9/64)
-17 silverio-pet-tubarao 5548996188937 (Silvério Pet, 4.8/179)
-18 pet-kiss-rio-do-sul 5547988847211 (Pet Kiss, 5/44)
-19 pet-shop-mundo-animal-rio-do-sul 5547996227480 (Pet Shop Mundo Animal, 4.7/47)
-20 armazem-dos-bichos-rio-do-sul 5547988104775 (Armazém dos Bichos, 4.6/143)
-21 universopet-campo-mourao 5544991837230 (UniversoPet, 5/43)
-22 clube-dos-animais-miauau-campo-mourao 5544988599449 (Clube dos Animais MiauAu, 4.6/51)
-23 companhia-pet-campo-mourao 5544991091733 (Companhia Pet, 5/70)
-24 aila-pet-resort-campo-mourao 5544991152206 (Aila Pet Resort, 5/40)
-NOVOS 15/12 16:30 (Umuarama):
-25 clube-pet-umuarama 5544999599326 (Clube PET, 5/41)
-26 zack-banho-e-tosa-umuarama 5544998072839 (Zack Banho e Tosa, 4.8/46)
-27 porteira-aberta-pet-shop-umuarama 5544998498415 (Porteira Aberta Pet Shop, 5/128)
-28 santa-ines-pet-shop-umuarama 5544999419841 (Santa Ines Pet Shop, 4.8/120)
-29 henricao-pet-park-umuarama 5544998806727 (Henricão Pet Park, 4.9/45)
-30 agro-pet-belvedere-umuarama 5544984473721 (Agro Pet Belvedere, 5/52)
-Depois: levantar mais leads (estética automotiva/lava-car em Lages, Criciúma, Apucarana; banho e tosa em Tubarão, Rio do Sul, Caçador, Campo Mourão, Umuarama) e seguir até 30.
-Feitos: #1 CiaBichos 09:04 · #2 PetCentral 09:23 · #3 PetLove 09:42 · #4 PetHair 10:01 · #5 VIP 10:21 · #6 VetSerra 10:41 · #7 GrandesAmigos(sem WhatsApp) · #8 PetsSerra 11:02 · #9 StarPet 11:22 · #10 Lili 11:42 · #11 PetArte 12:02 · #12 4PatasCric 12:23 · #13 SuperPet 12:43 · #14 VetPet 13:02 · #15 PalazZoo 13:22 · #16 Bere 13:42 · #17 Silverio 14:02 · #18 PetKiss 14:22 · #19 MundoAnimal 14:41 · #20 Armazem 15:01 · #21 UniversoPet 15:21 · #22 MiauAu 15:41 · #23 CompanhiaPet 16:03 · #24 Aila 16:21 · #25 ClubePet 16:37 · #26 Zack 16:55 · #27 Porteira 17:15 · #28 Santa Ines 17:35
+# Fila quarta 16/12 (máx 30, 15–20 min, 09–18h)
+1. henricao-pet-park-umuarama 5544998806727
+2. agro-pet-belvedere-umuarama 5544984473721
+3. pet-shop-sao-francisco-cacador 5549999909193
+4. clinica-veterinaria-sete-vidas-cacador 5549998318777
+5. agropecuaria-heranca-de-campo-cacador 5549991481847
+6. gemeas-agro-pet-paranavai 5544998503939
+7. pet-shop-raca-fort-paranavai 5544997040048
+8. detalhamento-automotivo-esthetic-car-maringa 5544998109649
+9. inove-estetica-automotiva-maringa 5544998418847
+10. garage7-estetica-automotiva-maringa 5544991698192
+11. mag-detail-estetica-automotiva-maringa 5544997717336
+12. igneos-lab-detail-maringa 5544998926175
+13. mcar-estetica-automotiva-maringa 5544999462330
+14. favoreto-estetica-automotiva-maringa 5544999921061
+15. tenda-estetica-automotiva-maringa 5544991084545
+16. 44-car-service-maringa 5544999709186
+17. nd-car-detail-maringa 5544998826611
+18. ms-detailer-maringa 5544991355368
+19. wr-car-estetica-automotiva-maringa 5544988026714
+20. embeleze-car-maringa 5544998401187
+Feitos:
