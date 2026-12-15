@@ -197,3 +197,5 @@
 - 14:02 — #17 Silvério Pet (Tubarão) enviado (menu automático).
 - 14:03 — Silvério Pet: 'não tenho interesse no momento' → perdido.
 - 14:22 — #18 Pet Kiss (Rio do Sul) enviado.
+- 14:23 — Pet Kiss: 'já temos um responsável por essa parte' → perdido.
+- 14:41 — #19 Mundo Animal (Rio do Sul) enviado.
