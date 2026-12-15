@@ -203,3 +203,5 @@
 - 15:21 — #21 UniversoPet (Campo Mourão) enviado.
 - 15:41 — #22 MiauAu (Campo Mourão) enviado. UniversoPet: automático.
 - 16:03 — #23 Companhia Pet (Campo Mourão) enviado. MiauAu: automático.
+- 16:23 — Companhia Pet (Campo Mourão) respondeu 'Sim. Pode mostrar' → apresentei serviço + R$500 + verba; negociando.
+- 16:21 — #24 Aila Pet Resort (Campo Mourão) enviado (automático). Fila de terça concluída.
