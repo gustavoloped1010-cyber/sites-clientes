@@ -179,3 +179,4 @@
 ## 15/12 (terça)
 - 09:03 — checagem: sem respostas novas de leads; Gustavo não respondeu as aprovações.
 - 09:04 — #1 Cia dos Bichos (Guarapuava) enviado.
+- 09:23 — #2 Pet Central (Apucarana) enviado.

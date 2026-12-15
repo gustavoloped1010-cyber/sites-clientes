@@ -224,7 +224,7 @@ data,cidade,nome,slug,telefone,categoria,nota,avaliacoes,url_demo,status,ultimo_
 2026-12-14,Guarapuava,Diverticão Pet Park,diverticao-pet-park-guarapuava,5542988664906,Banho e tosa,5,63,,contatado_anuncio,14/12 17:34,aguardar,
 2026-12-14,Guarapuava,Casa Pet Clínica Veterinária e Petshop,casa-pet-clinica-veterinaria-e-petshop-guarapuava,5542999170951,Banho e tosa,4.8,69,,contatado_anuncio,14/12 17:52,aguardar,
 2026-12-14,Guarapuava,Cia dos Bichos,cia-dos-bichos-guarapuava,5542998146107,Banho e tosa,4.9,124,,contatado_anuncio,15/12 09:04,aguardar,
-2026-12-14,Apucarana,Pet Central,pet-central-apucarana,5543996093085,Banho e tosa,4.9,195,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
+2026-12-14,Apucarana,Pet Central,pet-central-apucarana,5543996093085,Banho e tosa,4.9,195,,contatado_anuncio,15/12 09:23,aguardar,
 2026-12-14,Lages,Pet Love Estética Animal,pet-love-estetica-animal-lages,5549998043219,Banho e tosa,5,163,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
 2026-12-14,Lages,Pet Hair Salão e Boutique,pet-hair-salao-e-boutique-lages,5549991587857,Banho e tosa,4.8,88,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
 2026-12-14,Lages,Banho e Tosa VIP,banho-e-tosa-vip-lages,5549999111058,Banho e tosa,5,43,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
