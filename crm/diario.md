@@ -175,3 +175,7 @@
 - 17:33 — resumo do dia enviado ao Gustavo (pessoal). 17:34 — #25 Diverticão (Guarapuava) enviado. SPA Animal: IA.
 - 17:52 — #26 Casa Pet (Guarapuava) enviado. Fim dos envios: 26 hoje (Miia + 25 primeiras).
 - 18:00 — levantados 13 leads (Apucarana 1, Lages 6, Criciúma 6); plano de terça montado (crm/plano_fila.md).
+
+## 15/12 (terça)
+- 09:03 — checagem: sem respostas novas de leads; Gustavo não respondeu as aprovações.
+- 09:04 — #1 Cia dos Bichos (Guarapuava) enviado.

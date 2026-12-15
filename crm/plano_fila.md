@@ -14,4 +14,4 @@
 13 super-pet-coral-criciuma 5548998024525 (Super Pet Coral, 4.9/250)
 14 vetpet-hotel-e-creche-canina-criciuma 5548996382112 (VetPet Hotel e Creche Canina, 4.8/98)
 Depois: levantar mais leads (estética automotiva/lava-car em Lages, Criciúma, Apucarana; banho e tosa em Tubarão, Rio do Sul, Caçador, Campo Mourão, Umuarama) e seguir até 30.
-Feitos:
+Feitos: #1 CiaBichos 09:04
