@@ -187,3 +187,4 @@
 - 11:01 — #7 Grandes Amigos: número não está no WhatsApp. 11:02 — #8 Pets da Serra (Lages) enviado (saudação automática).
 - 11:22 — #9 Star Pet (Criciúma) enviado.
 - 11:42 — #10 Cantinho da Lili (Criciúma) enviado. Star Pet: menu automático.
+- 12:02 — #11 PetArte (Criciúma) enviado. Pet Hair: bot ('ainda está por aí?') → ignorar.
