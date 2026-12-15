@@ -239,7 +239,7 @@ data,cidade,nome,slug,telefone,categoria,nota,avaliacoes,url_demo,status,ultimo_
 2026-12-14,Criciúma,VetPet Hotel e Creche Canina,vetpet-hotel-e-creche-canina-criciuma,5548996382112,Banho e tosa,4.8,98,,contatado_anuncio,15/12 13:02,aguardar (saudação automática),
 2026-12-15,Tubarão,Gran PalazZoo Centro Pet,gran-palazzoo-centro-pet-tubarao,5548991888717,Banho e tosa,5,159,,contatado_anuncio,15/12 13:22,aguardar (saudação automática),
 2026-12-15,Tubarão,Berê Vida Pet,bere-vida-pet-tubarao,5548991952627,Banho e tosa,4.9,64,,contatado_anuncio,15/12 13:42,aguardar,
-2026-12-15,Tubarão,Silvério Pet,silverio-pet-tubarao,5548996188937,Banho e tosa,4.8,179,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
+2026-12-15,Tubarão,Silvério Pet,silverio-pet-tubarao,5548996188937,Banho e tosa,4.8,179,,contatado_anuncio,15/12 14:02,aguardar (menu automático),
 2026-12-15,Rio do Sul,Pet Kiss,pet-kiss-rio-do-sul,5547988847211,Banho e tosa,5,44,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
 2026-12-15,Rio do Sul,Pet Shop Mundo Animal,pet-shop-mundo-animal-rio-do-sul,5547996227480,Banho e tosa,4.7,47,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
 2026-12-15,Rio do Sul,Armazém dos Bichos,armazem-dos-bichos-rio-do-sul,5547988104775,Banho e tosa,4.6,143,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,

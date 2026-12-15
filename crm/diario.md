@@ -194,3 +194,4 @@
 - 13:02 — #14 VetPet (Criciúma) enviado.
 - 13:22 — #15 Gran PalazZoo (Tubarão) enviado. VetPet: saudação automática.
 - 13:42 — #16 Berê Vida Pet (Tubarão) enviado. PalazZoo: automático.
+- 14:02 — #17 Silvério Pet (Tubarão) enviado (menu automático).
