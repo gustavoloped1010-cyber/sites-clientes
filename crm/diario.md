@@ -183,3 +183,4 @@
 - 09:42 — #3 Pet Love (Lages) enviado. Cia dos Bichos e Pet Central: aviso automático Meta.
 - 10:01 — #4 Pet Hair (Lages) enviado.
 - 10:21 — #5 Banho e Tosa VIP (Lages) enviado. Pet Hair: saudação automática.
+- 10:41 — #6 Vet Serra (Lages) enviado.
