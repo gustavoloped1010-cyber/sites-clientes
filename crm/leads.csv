@@ -236,7 +236,7 @@ data,cidade,nome,slug,telefone,categoria,nota,avaliacoes,url_demo,status,ultimo_
 2026-12-14,Criciúma,PetArte,petarte-criciuma,5548991524546,Banho e tosa,4.9,60,,contatado_anuncio,15/12 12:02,aguardar,
 2026-12-14,Criciúma,Quatro Patas Pet Shop,quatro-patas-pet-shop-criciuma,5548996375949,Banho e tosa,4.8,133,,contatado_anuncio,15/12 12:23,aguardar,
 2026-12-14,Criciúma,Super Pet Coral,super-pet-coral-criciuma,5548998024525,Banho e tosa,4.9,250,,contatado_anuncio,15/12 12:43,aguardar (mensagem automática),
-2026-12-14,Criciúma,VetPet Hotel e Creche Canina,vetpet-hotel-e-creche-canina-criciuma,5548996382112,Banho e tosa,4.8,98,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
+2026-12-14,Criciúma,VetPet Hotel e Creche Canina,vetpet-hotel-e-creche-canina-criciuma,5548996382112,Banho e tosa,4.8,98,,contatado_anuncio,15/12 13:02,aguardar,
 2026-12-15,Tubarão,Gran PalazZoo Centro Pet,gran-palazzoo-centro-pet-tubarao,5548991888717,Banho e tosa,5,159,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
 2026-12-15,Tubarão,Berê Vida Pet,bere-vida-pet-tubarao,5548991952627,Banho e tosa,4.9,64,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,
 2026-12-15,Tubarão,Silvério Pet,silverio-pet-tubarao,5548996188937,Banho e tosa,4.8,179,,novo_anuncio,,ANÚNCIOS: enviar 1ª msg,

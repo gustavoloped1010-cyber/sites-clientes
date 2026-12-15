@@ -191,3 +191,4 @@
 - 12:23 — #12 4 Patas Pet Vet (Criciúma) enviado.
 - 12:43 — #13 Super Pet Coral (Criciúma) enviado (auto).
 - 12:50 — levantados 10 leads (Tubarão 3, Rio do Sul 3, Campo Mourão 4).
+- 13:02 — #14 VetPet (Criciúma) enviado.
