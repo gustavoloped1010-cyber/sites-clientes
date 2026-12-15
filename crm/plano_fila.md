@@ -25,4 +25,4 @@ NOVOS 15/12 12:50:
 23 companhia-pet-campo-mourao 5544991091733 (Companhia Pet, 5/70)
 24 aila-pet-resort-campo-mourao 5544991152206 (Aila Pet Resort, 5/40)
 Depois: levantar mais leads (estética automotiva/lava-car em Lages, Criciúma, Apucarana; banho e tosa em Tubarão, Rio do Sul, Caçador, Campo Mourão, Umuarama) e seguir até 30.
-Feitos: #1 CiaBichos 09:04 · #2 PetCentral 09:23 · #3 PetLove 09:42 · #4 PetHair 10:01 · #5 VIP 10:21 · #6 VetSerra 10:41 · #7 GrandesAmigos(sem WhatsApp) · #8 PetsSerra 11:02 · #9 StarPet 11:22 · #10 Lili 11:42 · #11 PetArte 12:02 · #12 4PatasCric 12:23 · #13 SuperPet 12:43 · #14 VetPet 13:02 · #15 PalazZoo 13:22 · #16 Bere 13:42 · #17 Silverio 14:02
+Feitos: #1 CiaBichos 09:04 · #2 PetCentral 09:23 · #3 PetLove 09:42 · #4 PetHair 10:01 · #5 VIP 10:21 · #6 VetSerra 10:41 · #7 GrandesAmigos(sem WhatsApp) · #8 PetsSerra 11:02 · #9 StarPet 11:22 · #10 Lili 11:42 · #11 PetArte 12:02 · #12 4PatasCric 12:23 · #13 SuperPet 12:43 · #14 VetPet 13:02 · #15 PalazZoo 13:22 · #16 Bere 13:42 · #17 Silverio 14:02 · #18 PetKiss 14:22
