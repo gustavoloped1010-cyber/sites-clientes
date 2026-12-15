@@ -207,3 +207,4 @@
 - 16:21 — #24 Aila Pet Resort (Campo Mourão) enviado (automático). Fila de terça concluída.
 - 16:30 — levantados 6 leads em Umuarama.
 - 16:37 — #25 Clube PET (Umuarama) enviado.
+- 16:55 — #26 Zack (Umuarama) enviado.
