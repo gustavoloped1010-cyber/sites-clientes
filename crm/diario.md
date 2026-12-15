@@ -209,3 +209,4 @@
 - 16:37 — #25 Clube PET (Umuarama) enviado.
 - 16:55 — #26 Zack (Umuarama) enviado.
 - 17:15 — #27 Porteira Aberta (Umuarama) enviado.
+- 17:35 — #28 Santa Ines (Umuarama) enviado. Último do dia (28 envios).
