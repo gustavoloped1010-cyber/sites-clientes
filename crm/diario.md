@@ -208,3 +208,4 @@
 - 16:30 — levantados 6 leads em Umuarama.
 - 16:37 — #25 Clube PET (Umuarama) enviado.
 - 16:55 — #26 Zack (Umuarama) enviado.
+- 17:15 — #27 Porteira Aberta (Umuarama) enviado.
