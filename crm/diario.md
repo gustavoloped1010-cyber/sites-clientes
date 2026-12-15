@@ -192,3 +192,4 @@
 - 12:43 — #13 Super Pet Coral (Criciúma) enviado (auto).
 - 12:50 — levantados 10 leads (Tubarão 3, Rio do Sul 3, Campo Mourão 4).
 - 13:02 — #14 VetPet (Criciúma) enviado.
+- 13:22 — #15 Gran PalazZoo (Tubarão) enviado. VetPet: saudação automática.
