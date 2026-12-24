@@ -211,3 +211,8 @@
 - 17:15 — #27 Porteira Aberta (Umuarama) enviado.
 - 17:35 — #28 Santa Ines (Umuarama) enviado. Último do dia (28 envios).
 - Após 17:35: levantados 18 leads novos (Caçador 3, Paranavaí 2, Maringá estética automotiva 13; 4 já estavam no CRM). Fila de quarta montada.
+
+## 24/12 (quinta)
+- 16/12 a 24/12 manhã: Chrome desconectado, sem envios. Voltou 24/12 ~12:07.
+- Conferi lista: nenhum lead respondeu desde 15/12 (Companhia Pet, Quatro Patas etc. sem retorno).
+- 12:13 — #1 Henricão Pet Park enviado.
