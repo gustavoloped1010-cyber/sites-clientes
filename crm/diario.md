@@ -216,3 +216,4 @@
 - 16/12 a 24/12 manhã: Chrome desconectado, sem envios. Voltou 24/12 ~12:07.
 - Conferi lista: nenhum lead respondeu desde 15/12 (Companhia Pet, Quatro Patas etc. sem retorno).
 - 12:13 — #1 Henricão Pet Park enviado.
+- 12:34 — #2 Agro Pet Belvedere enviado. Henricão: só resposta automática.
