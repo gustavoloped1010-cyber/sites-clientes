@@ -218,3 +218,6 @@
 - 12:13 — #1 Henricão Pet Park enviado.
 - 12:34 — #2 Agro Pet Belvedere enviado. Henricão: só resposta automática.
 - 12:52–14:26: Chrome desconectado de novo. Dia encerrado com 2 envios. Próxima rotina: segunda 28/12 09:02 (a partir do #3).
+
+## 30/12 (quarta)
+- Gustavo pediu para PARAR a operação de prospecção (09:07). Tarefas de tentativa canceladas. Fila parada no #3 (pet-shop-sao-francisco-cacador).
